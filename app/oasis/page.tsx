@@ -306,7 +306,7 @@ export default function OasisWorkplace() {
     registrationMode: 'Auto',
     marksEntryLocked: false,
     eventDate: 'Current Session',
-    eventVenue: 'ASBMU, India',
+    eventVenue: 'Bhubaneswar, India',
     eventDuration: '2-Day Conference',
     attendanceTarget: '300+ Delegates',
     transport: {
@@ -2743,12 +2743,12 @@ export default function OasisWorkplace() {
 
   if (authLoading) {
     return (
-      <div className="oasis-shell min-h-screen bg-[#F9FAFB] flex flex-col items-center justify-center">
+      <div className="oasis-shell min-h-screen bg-[#F2F4F7] flex flex-col items-center justify-center">
         <motion.div
           animate={{ rotate: 360 }}
           transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
         >
-          <Loader2 className="w-10 h-10 text-[#3B82F6]" />
+          <Loader2 className="w-10 h-10 text-[#124191]" />
         </motion.div>
         <motion.span
           initial={{ opacity: 0 }}
@@ -2764,14 +2764,14 @@ export default function OasisWorkplace() {
 
   if (!accessGranted || !user) {
     return (
-      <div className="oasis-shell min-h-screen bg-[#F9FAFB] flex items-center justify-center p-4">
+      <div className="oasis-shell min-h-screen bg-[#F2F4F7] flex items-center justify-center p-4">
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.2 }}
-          className="max-w-md w-full bg-[#FFFFFF] border border-[#E5E7EB] rounded-[12px] p-8 shadow-[0_8px_24px_rgba(0,0,0,0.08),0_2px_8px_rgba(0,0,0,0.04)] text-center space-y-6"
+          className="max-w-md w-full bg-[#FFFFFF] border border-[#CBD5E1] rounded-none p-8 shadow-[0_8px_24px_rgba(0,0,0,0.08),0_2px_8px_rgba(0,0,0,0.04)] text-center space-y-6"
         >
-          <div className="mx-auto w-14 h-14 bg-[#3B82F6] rounded-[12px] flex items-center justify-center shadow-[0_2px_8px_rgba(59,130,246,0.28)]">
+          <div className="mx-auto w-14 h-14 bg-[#124191] rounded-none flex items-center justify-center shadow-[0_2px_8px_rgba(59,130,246,0.28)]">
             <ShieldCheck className="w-7 h-7 text-white" />
           </div>
 
@@ -2779,7 +2779,7 @@ export default function OasisWorkplace() {
             <span className="mp-chip-status mp-chip-info mx-auto">
               OASIS ENTERPRISE PORTAL
             </span>
-            <h1 className="mp-headline text-[#111827]">Executive Control Centre</h1>
+            <h1 className="mp-headline text-[#001135]">Executive Control Centre</h1>
             <p className="text-[13px] text-[#6B7280] max-w-sm mx-auto leading-relaxed">
               Sign in with your authorized Secretariat or Organizing Committee Google account to access operations.
             </p>
@@ -2789,7 +2789,7 @@ export default function OasisWorkplace() {
             <motion.div
               initial={{ opacity: 0, y: -6 }}
               animate={{ opacity: 1, y: 0 }}
-              className="p-3 bg-[#FEF2F2] border border-[#FECACA] rounded-[12px] text-[#EF4444] text-[12px] font-medium text-left flex items-start gap-2"
+              className="p-3 bg-[#FEF2F2] border border-[#FECACA] rounded-none text-[#EF4444] text-[12px] font-medium text-left flex items-start gap-2"
             >
               <AlertCircle className="w-4 h-4 text-[#EF4444] shrink-0 mt-0.5" />
               <span>{loginError}</span>
@@ -2804,7 +2804,7 @@ export default function OasisWorkplace() {
             Sign in with Google
           </button>
 
-          <footer className="mp-caption text-[#9CA3AF] pt-4 border-t border-[#E5E7EB]">
+          <footer className="mp-caption text-[#9CA3AF] pt-4 border-t border-[#CBD5E1]">
             © Kalinga International MUN Secretariat · Oasis Operations Suite
           </footer>
         </motion.div>
@@ -2844,16 +2844,16 @@ export default function OasisWorkplace() {
   const activeMenuItem = menuItems.find(m => m.id === activeMenuTab);
 
   return (
-    <div className="oasis-shell h-screen w-full flex overflow-hidden bg-[#F9FAFB] text-[#111827]">
+    <div className="oasis-shell h-screen w-full flex overflow-hidden bg-[#F2F4F7] text-[#001135]">
       <SidebarProvider className="h-full min-h-0 w-full flex">
-        <Sidebar className="h-full border-r border-[#E5E7EB] bg-[#FFFFFF]">
-          <ShadcnSidebarHeader className="h-14 flex items-center justify-between px-4 border-b border-[#E5E7EB] bg-[#FFFFFF]">
+        <Sidebar className="h-full border-r border-[#CBD5E1] bg-[#FFFFFF]">
+          <ShadcnSidebarHeader className="h-14 flex items-center justify-between px-4 border-b border-[#CBD5E1] bg-[#FFFFFF]">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-[10px] bg-[#3B82F6] flex items-center justify-center shadow-[0_1px_2px_rgba(59,130,246,0.3)]">
+              <div className="w-8 h-8 rounded-none bg-[#124191] flex items-center justify-center shadow-[0_1px_2px_rgba(59,130,246,0.3)]">
                 <Building className="w-4 h-4 text-white" />
               </div>
               <div className="leading-none">
-                <span className="mp-font-display font-bold text-[15px] tracking-tight text-[#111827] block">OASIS</span>
+                <span className="mp-font-display font-bold text-[15px] tracking-tight text-[#001135] block">OASIS</span>
                 <span className="mp-overline text-[#6B7280] text-[9px]">KIMUN ERP</span>
               </div>
             </div>
@@ -2872,13 +2872,13 @@ export default function OasisWorkplace() {
                         <SidebarMenuButton
                           isActive={isActive}
                           onClick={() => { setActiveMenuTab(item.id as 'dashboard'); setSearchQuery(''); setSidebarOpen(false); }}
-                          className={`h-9 px-2.5 rounded-[12px] text-[13px] font-medium transition-colors flex items-center gap-2.5 ${
+                          className={`h-9 px-2.5 rounded-none text-[13px] font-medium transition-colors flex items-center gap-2.5 ${
                             isActive
-                              ? 'bg-[#EFF6FF] text-[#3B82F6] font-semibold'
-                              : 'text-[#374151] hover:bg-[#F3F4F6] hover:text-[#111827]'
+                              ? 'bg-[#EEF2F8] text-[#124191] font-semibold'
+                              : 'text-[#374151] hover:bg-[#F3F4F6] hover:text-[#001135]'
                           }`}
                         >
-                          <Icon className={`w-4 h-4 shrink-0 ${isActive ? 'text-[#3B82F6]' : 'text-[#6B7280]'}`} />
+                          <Icon className={`w-4 h-4 shrink-0 ${isActive ? 'text-[#124191]' : 'text-[#6B7280]'}`} />
                           <span className="truncate">{item.label}</span>
                         </SidebarMenuButton>
                       </SidebarMenuItem>
@@ -2890,10 +2890,10 @@ export default function OasisWorkplace() {
           </SidebarContent>
         </Sidebar>
 
-        <main className="flex-1 flex flex-col min-w-0 bg-[#F9FAFB] text-[#111827] h-full overflow-hidden">
-          <header className="flex h-14 shrink-0 items-center gap-3 border-b border-[#E5E7EB] px-4 sm:px-6 bg-[#FFFFFF] shadow-[0_1px_2px_rgba(0,0,0,0.04)] z-10">
-            <SidebarTrigger className="-ml-1 text-[#6B7280] hover:text-[#111827] hover:bg-[#F3F4F6] rounded-[8px]" />
-            <Separator orientation="vertical" className="h-4 bg-[#E5E7EB]" />
+        <main className="flex-1 flex flex-col min-w-0 bg-[#F2F4F7] text-[#001135] h-full overflow-hidden">
+          <header className="flex h-14 shrink-0 items-center gap-3 border-b border-[#CBD5E1] px-4 sm:px-6 bg-[#FFFFFF] shadow-[0_1px_2px_rgba(0,0,0,0.04)] z-10">
+            <SidebarTrigger className="-ml-1 text-[#6B7280] hover:text-[#001135] hover:bg-[#F3F4F6] rounded-[8px]" />
+            <Separator orientation="vertical" className="h-4 bg-[#CBD5E1]" />
             <Breadcrumb>
               <BreadcrumbList>
                 <BreadcrumbItem className="hidden sm:inline-flex">
@@ -2903,7 +2903,7 @@ export default function OasisWorkplace() {
                 </BreadcrumbItem>
                 <ChevronRight className="w-3.5 h-3.5 text-[#9CA3AF] hidden sm:inline-flex" />
                 <BreadcrumbItem>
-                  <BreadcrumbPage className="mp-font-display font-semibold text-[14px] text-[#111827]">
+                  <BreadcrumbPage className="mp-font-display font-semibold text-[14px] text-[#001135]">
                     {activeMenuItem?.label || 'Overview'}
                   </BreadcrumbPage>
                 </BreadcrumbItem>
@@ -2920,16 +2920,16 @@ export default function OasisWorkplace() {
                 rel="noopener noreferrer"
                 className="hidden sm:inline-flex mp-btn-secondary text-[12px] h-8 px-3"
               >
-                <Sparkles className="w-3.5 h-3.5 text-[#3B82F6]" />
+                <Sparkles className="w-3.5 h-3.5 text-[#124191]" />
                 Form Builder
               </a>
-              <Separator orientation="vertical" className="h-5 bg-[#E5E7EB] hidden sm:block" />
+              <Separator orientation="vertical" className="h-5 bg-[#CBD5E1] hidden sm:block" />
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-full bg-[#3B82F6] text-white flex items-center justify-center text-[12px] font-bold shrink-0">
+                <div className="w-8 h-8 rounded-full bg-[#124191] text-white flex items-center justify-center text-[12px] font-bold shrink-0">
                   {(user.displayName || user.email || 'U')[0].toUpperCase()}
                 </div>
                 <div className="text-left hidden sm:block leading-tight">
-                  <span className="text-[13px] font-semibold text-[#111827] block">{user.displayName?.split(' ')[0]}</span>
+                  <span className="text-[13px] font-semibold text-[#001135] block">{user.displayName?.split(' ')[0]}</span>
                   <span className="mp-caption text-[#6B7280] block">{role === 'admin' ? 'Administrator' : 'OC Member'}</span>
                 </div>
               </div>
@@ -2954,9 +2954,9 @@ export default function OasisWorkplace() {
               <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="space-y-5">
                 <div className="mp-card p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                   <div>
-                    <span className="mp-overline text-[#3B82F6] block mb-1">Collaboration & Governance</span>
-                    <h2 className="mp-headline text-[#111827] flex items-center gap-2">
-                      <Video className="w-5 h-5 text-[#3B82F6]" />
+                    <span className="mp-overline text-[#124191] block mb-1">Collaboration & Governance</span>
+                    <h2 className="mp-headline text-[#001135] flex items-center gap-2">
+                      <Video className="w-5 h-5 text-[#124191]" />
                       Meetings & Minutes of Meeting (MoM)
                     </h2>
                     <p className="text-[13px] text-[#6B7280] mt-0.5">
@@ -2979,8 +2979,8 @@ export default function OasisWorkplace() {
               <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="space-y-4 flex flex-col h-[calc(100vh-120px)]">
                 <div className="mp-card px-5 py-3.5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 shrink-0">
                   <div>
-                    <span className="mp-overline text-[#3B82F6] block">Internal Channels</span>
-                    <h2 className="mp-headline text-[#111827]">Communications</h2>
+                    <span className="mp-overline text-[#124191] block">Internal Channels</span>
+                    <h2 className="mp-headline text-[#001135]">Communications</h2>
                   </div>
                   <span className="mp-chip-status mp-chip-success">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-pulse" />
@@ -2990,8 +2990,8 @@ export default function OasisWorkplace() {
 
                 <div className="flex-1 mp-card flex overflow-hidden min-h-0">
                   {/* Left Sidebar (Groups) */}
-                  <div className="w-1/3 max-w-[260px] border-r border-[#E5E7EB] bg-[#FFFFFF] flex flex-col">
-                    <div className="px-4 py-3 border-b border-[#E5E7EB]">
+                  <div className="w-1/3 max-w-[260px] border-r border-[#CBD5E1] bg-[#FFFFFF] flex flex-col">
+                    <div className="px-4 py-3 border-b border-[#CBD5E1]">
                       <h3 className="mp-overline text-[#6B7280]">Channels</h3>
                     </div>
                     <div className="flex-1 overflow-y-auto divide-y divide-[#F3F4F6]">
@@ -3002,16 +3002,16 @@ export default function OasisWorkplace() {
                             key={group}
                             onClick={() => setChatGroup(group as any)}
                             className={`w-full text-left px-4 py-3 transition-colors flex items-center gap-3 border-l-2 ${
-                              active ? 'bg-[#EFF6FF] border-l-[#3B82F6]' : 'hover:bg-[#F9FAFB] border-l-transparent'
+                              active ? 'bg-[#EEF2F8] border-l-[#124191]' : 'hover:bg-[#F2F4F7] border-l-transparent'
                             }`}
                           >
                             <div className={`w-8 h-8 rounded-full flex items-center justify-center text-[12px] font-bold shrink-0 ${
-                              active ? 'bg-[#3B82F6] text-white' : 'bg-[#F3F4F6] text-[#6B7280]'
+                              active ? 'bg-[#124191] text-white' : 'bg-[#F3F4F6] text-[#6B7280]'
                             }`}>
                               {group.charAt(0)}
                             </div>
                             <div className="min-w-0">
-                              <p className={`text-[13px] font-semibold truncate ${active ? 'text-[#3B82F6]' : 'text-[#111827]'}`}>{group} Channel</p>
+                              <p className={`text-[13px] font-semibold truncate ${active ? 'text-[#124191]' : 'text-[#001135]'}`}>{group} Channel</p>
                               <p className="mp-caption text-[#9CA3AF]">Tap to open feed</p>
                             </div>
                           </button>
@@ -3021,15 +3021,15 @@ export default function OasisWorkplace() {
                   </div>
 
                   {/* Main Chat Area */}
-                  <div className="flex-1 flex flex-col bg-[#F9FAFB] relative min-w-0">
+                  <div className="flex-1 flex flex-col bg-[#F2F4F7] relative min-w-0">
                     {/* Chat Header */}
-                    <div className="h-14 px-5 bg-[#FFFFFF] border-b border-[#E5E7EB] flex items-center justify-between shrink-0">
+                    <div className="h-14 px-5 bg-[#FFFFFF] border-b border-[#CBD5E1] flex items-center justify-between shrink-0">
                       <div className="flex items-center gap-3">
-                        <div className="w-8 h-8 rounded-full bg-[#3B82F6] flex items-center justify-center text-white text-[12px] font-bold">
+                        <div className="w-8 h-8 rounded-full bg-[#124191] flex items-center justify-center text-white text-[12px] font-bold">
                           {chatGroup.charAt(0)}
                         </div>
                         <div>
-                          <h3 className="text-[14px] font-semibold text-[#111827]">{chatGroup} Channel</h3>
+                          <h3 className="text-[14px] font-semibold text-[#001135]">{chatGroup} Channel</h3>
                           <p className="mp-caption text-[#10B981] flex items-center gap-1">
                             <span className="w-1.5 h-1.5 rounded-full bg-[#10B981]" /> Active
                           </p>
@@ -3051,12 +3051,12 @@ export default function OasisWorkplace() {
                           const isMe = msg.senderUid === user?.uid
                           return (
                             <div key={msg.id} className={`flex ${isMe ? 'justify-end' : 'justify-start'}`}>
-                              <div className={`max-w-[75%] rounded-[12px] px-3.5 py-2.5 border ${
+                              <div className={`max-w-[75%] rounded-none px-3.5 py-2.5 border ${
                                 isMe
-                                  ? 'bg-[#3B82F6] text-white border-[#3B82F6] shadow-[0_1px_2px_rgba(59,130,246,0.2)]'
-                                  : 'bg-[#FFFFFF] text-[#111827] border-[#E5E7EB] shadow-[0_1px_2px_rgba(0,0,0,0.04)]'
+                                  ? 'bg-[#124191] text-white border-[#124191] shadow-[0_1px_2px_rgba(59,130,246,0.2)]'
+                                  : 'bg-[#FFFFFF] text-[#001135] border-[#CBD5E1] shadow-[0_1px_2px_rgba(0,0,0,0.04)]'
                               }`}>
-                                {!isMe && <p className="text-[11px] font-semibold text-[#3B82F6] mb-0.5">{msg.senderName}</p>}
+                                {!isMe && <p className="text-[11px] font-semibold text-[#124191] mb-0.5">{msg.senderName}</p>}
                                 <p className="text-[13px] leading-relaxed">{msg.text}</p>
                                 <p className={`mp-caption mp-mono text-right mt-1 ${isMe ? 'text-white/80' : 'text-[#9CA3AF]'}`}>
                                   {new Date(msg.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
@@ -3070,7 +3070,7 @@ export default function OasisWorkplace() {
                     </div>
 
                     {/* Chat Input */}
-                    <div className="p-3 bg-[#FFFFFF] border-t border-[#E5E7EB] flex items-center gap-2.5 shrink-0">
+                    <div className="p-3 bg-[#FFFFFF] border-t border-[#CBD5E1] flex items-center gap-2.5 shrink-0">
                       <input
                         type="text"
                         value={chatInput}
@@ -3153,7 +3153,7 @@ export default function OasisWorkplace() {
                         </span>
                       )}
                     </div>
-                    <h2 className="mp-headline text-[#111827]">
+                    <h2 className="mp-headline text-[#001135]">
                       Good {new Date().getHours() < 12 ? 'morning' : new Date().getHours() < 17 ? 'afternoon' : 'evening'}, {user.displayName?.split(' ')[0]}.
                     </h2>
                     <p className="text-[13px] text-[#6B7280]">
@@ -3188,7 +3188,7 @@ export default function OasisWorkplace() {
                   <div className="mp-card p-4 sm:p-5">
                     <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
                       <div className="relative shrink-0">
-                        <div className="w-10 h-10 rounded-full bg-[#3B82F6] flex items-center justify-center text-white text-[15px] font-bold">
+                        <div className="w-10 h-10 rounded-full bg-[#124191] flex items-center justify-center text-white text-[15px] font-bold">
                           {(myApp.name || user.displayName || '?')[0].toUpperCase()}
                         </div>
                         <div className="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-[#10B981] border-2 border-white flex items-center justify-center">
@@ -3197,13 +3197,13 @@ export default function OasisWorkplace() {
                       </div>
                       <div className="flex-1 min-w-0">
                         <div className="flex flex-wrap items-center gap-2 mb-0.5">
-                          <h3 className="mp-subhead text-[#111827] truncate">{myApp.name || user.displayName}</h3>
+                          <h3 className="mp-subhead text-[#001135] truncate">{myApp.name || user.displayName}</h3>
                           <span className="mp-chip-status mp-chip-info">OC Member</span>
                           {myApp.pref1 && <span className="mp-chip-status bg-[#F3F4F6] text-[#374151] truncate max-w-[160px]">{myApp.pref1}</span>}
                         </div>
                         <p className="text-[12px] text-[#6B7280]">{user.email} · {myApp.college || 'KIMUN OC'}</p>
                       </div>
-                      <div className="shrink-0 flex items-center gap-4 bg-[#FFFBEB] border border-[#FDE68A] rounded-[12px] px-4 py-2.5">
+                      <div className="shrink-0 flex items-center gap-4 bg-[#FFFBEB] border border-[#FDE68A] rounded-none px-4 py-2.5">
                         <div>
                           <span className="mp-overline text-[#B45309] block">Points Earned</span>
                           <span className="mp-headline mp-mono text-[#F59E0B]">{myApp.earnedPoints || 0}</span>
@@ -3226,14 +3226,14 @@ export default function OasisWorkplace() {
                       const pending = myTasks.filter(t => t.status === 'todo').length
                       if (myTasks.length === 0) return null
                       return (
-                        <div className="border-t border-[#E5E7EB] mt-4 pt-3 grid grid-cols-4 gap-3">
+                        <div className="border-t border-[#CBD5E1] mt-4 pt-3 grid grid-cols-4 gap-3">
                           {[
-                            { label: 'My Tasks', value: myTasks.length, color: 'text-[#111827]', bg: 'bg-[#F3F4F6]' },
+                            { label: 'My Tasks', value: myTasks.length, color: 'text-[#001135]', bg: 'bg-[#F3F4F6]' },
                             { label: 'Done', value: done, color: 'text-[#10B981]', bg: 'bg-[#ECFDF5]' },
-                            { label: 'Active', value: inProg, color: 'text-[#3B82F6]', bg: 'bg-[#EFF6FF]' },
+                            { label: 'Active', value: inProg, color: 'text-[#124191]', bg: 'bg-[#EEF2F8]' },
                             { label: 'Todo', value: pending, color: 'text-[#F59E0B]', bg: 'bg-[#FFFBEB]' },
                           ].map(s => (
-                            <div key={s.label} className={`${s.bg} rounded-[12px] p-2.5 text-center`}>
+                            <div key={s.label} className={`${s.bg} rounded-none p-2.5 text-center`}>
                               <p className={`text-[18px] font-bold mp-mono ${s.color}`}>{s.value}</p>
                               <p className="mp-overline text-[#6B7280] mt-0.5">{s.label}</p>
                             </div>
@@ -3248,17 +3248,17 @@ export default function OasisWorkplace() {
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                   {[
                     { title: 'Total Delegates', value: dbDelegates.length, sub: `${dbDelegates.filter(d => d.isCheckedIn).length} checked in · ${dbDelegates.length > 0 ? Math.round(dbDelegates.filter(d=>d.isCheckedIn).length/dbDelegates.length*100) : 0}% rate`, icon: UserCheck, bg: 'bg-[#ECFDF5]', tc: 'text-[#10B981]' },
-                    { title: 'OC Strength', value: dbApplications.filter((a:any)=>a.status==='welcomed').length, sub: `${dbApplications.length} total · ${dbApplications.filter((a:any)=>a.status==='accepted').length} accepted`, icon: Users, bg: 'bg-[#EFF6FF]', tc: 'text-[#3B82F6]' },
+                    { title: 'OC Strength', value: dbApplications.filter((a:any)=>a.status==='welcomed').length, sub: `${dbApplications.length} total · ${dbApplications.filter((a:any)=>a.status==='accepted').length} accepted`, icon: Users, bg: 'bg-[#EEF2F8]', tc: 'text-[#124191]' },
                     { title: 'Task Completion', value: `${dbTasks.length > 0 ? Math.round(dbTasks.filter(t => t.status === 'completed').length / dbTasks.length * 100) : 0}%`, sub: `${dbTasks.filter(t => t.status === 'completed').length} done · ${dbTasks.filter(t=>t.status==='in_progress').length} active`, icon: ClipboardList, bg: 'bg-[#FFFBEB]', tc: 'text-[#F59E0B]' },
                     { title: 'Asset Portfolio', value: formatINR(dbAssets.reduce((s, a) => s + a.quantity * a.cost, 0)), sub: `${dbAssets.length} items tracked`, icon: Package, bg: 'bg-[#F3F4F6]', tc: 'text-[#374151]' },
                   ].map((kpi) => (
                     <div key={kpi.title} className="mp-card p-4 flex items-start justify-between gap-3">
                       <div className="min-w-0 flex-1">
                         <p className="mp-overline text-[#6B7280]">{kpi.title}</p>
-                        <p className="mp-headline mp-mono text-[#111827] mt-1 truncate">{kpi.value}</p>
+                        <p className="mp-headline mp-mono text-[#001135] mt-1 truncate">{kpi.value}</p>
                         <p className="mp-caption text-[#6B7280] mt-1 truncate">{kpi.sub}</p>
                       </div>
-                      <div className={`p-2.5 rounded-[12px] ${kpi.bg} shrink-0`}>
+                      <div className={`p-2.5 rounded-none ${kpi.bg} shrink-0`}>
                         <kpi.icon className={`w-4 h-4 ${kpi.tc}`} />
                       </div>
                     </div>
@@ -3273,9 +3273,9 @@ export default function OasisWorkplace() {
 
                     {/* Department Performance */}
                     <div className="mp-card overflow-hidden">
-                      <div className="px-4 py-3 border-b border-[#E5E7EB] flex items-center justify-between">
+                      <div className="px-4 py-3 border-b border-[#CBD5E1] flex items-center justify-between">
                         <div className="flex items-center gap-2">
-                          <BarChart3 className="w-4 h-4 text-[#3B82F6]" />
+                          <BarChart3 className="w-4 h-4 text-[#124191]" />
                           <span className="mp-overline text-[#374151]">Department Performance</span>
                         </div>
                         <span className="mp-caption mp-mono text-[#6B7280]">{dbTasks.length} tasks</span>
@@ -3293,16 +3293,16 @@ export default function OasisWorkplace() {
                                 <div className="w-6 h-6 rounded-[6px] bg-[#F3F4F6] flex items-center justify-center shrink-0">
                                   <IconC className="w-3.5 h-3.5 text-[#374151]" />
                                 </div>
-                                <span className="text-[13px] font-semibold text-[#111827] flex-1 truncate">{d.name}</span>
+                                <span className="text-[13px] font-semibold text-[#001135] flex-1 truncate">{d.name}</span>
                                 <span className="mp-caption mp-mono text-[#6B7280] shrink-0">{done}/{deptTasks.length} ({rate}%)</span>
                               </div>
                               <div className="w-full bg-[#F3F4F6] h-1.5 rounded-full overflow-hidden">
                                 <motion.div initial={{ width: 0 }} animate={{ width: `${rate}%` }} transition={{ delay: idx * 0.04, duration: 0.5 }}
-                                  className="h-full rounded-full bg-[#3B82F6]" />
+                                  className="h-full rounded-full bg-[#124191]" />
                               </div>
                               <div className="flex gap-3 mp-caption text-[#6B7280]">
                                 <span className="text-[#10B981]">✓ {done} done</span>
-                                {inProg > 0 && <span className="text-[#3B82F6]">● {inProg} active</span>}
+                                {inProg > 0 && <span className="text-[#124191]">● {inProg} active</span>}
                                 <span>○ {deptTasks.filter(t=>t.status==='todo').length} todo</span>
                               </div>
                             </div>
@@ -3313,9 +3313,9 @@ export default function OasisWorkplace() {
 
                     {/* Recent Tasks (MicroPost compact feed with thread connector) */}
                     <div className="mp-card overflow-hidden">
-                      <div className="px-4 py-3 border-b border-[#E5E7EB] flex items-center justify-between">
+                      <div className="px-4 py-3 border-b border-[#CBD5E1] flex items-center justify-between">
                         <div className="flex items-center gap-2">
-                          <ClipboardList className="w-4 h-4 text-[#3B82F6]" />
+                          <ClipboardList className="w-4 h-4 text-[#124191]" />
                           <span className="mp-overline text-[#374151]">Recent Task Feed</span>
                         </div>
                         <button onClick={() => setActiveMenuTab('dept_boards')} className="mp-btn-ghost text-[12px] h-7 px-2.5">
@@ -3324,10 +3324,10 @@ export default function OasisWorkplace() {
                       </div>
                       <div className="divide-y divide-[#F3F4F6]">
                         {dbTasks.slice(0, 7).map((task, i) => (
-                          <div key={task.id || i} className="px-4 py-3 flex items-center gap-3 hover:bg-[#F9FAFB] transition-colors">
-                            <div className={`w-2 h-2 rounded-full shrink-0 ${task.status === 'completed' ? 'bg-[#10B981]' : task.status === 'in_progress' ? 'bg-[#3B82F6]' : 'bg-[#9CA3AF]'}`} />
+                          <div key={task.id || i} className="px-4 py-3 flex items-center gap-3 hover:bg-[#F2F4F7] transition-colors">
+                            <div className={`w-2 h-2 rounded-full shrink-0 ${task.status === 'completed' ? 'bg-[#10B981]' : task.status === 'in_progress' ? 'bg-[#124191]' : 'bg-[#9CA3AF]'}`} />
                             <div className="flex-1 min-w-0">
-                              <p className="text-[13px] font-semibold text-[#111827] truncate">{task.title}</p>
+                              <p className="text-[13px] font-semibold text-[#001135] truncate">{task.title}</p>
                               <p className="mp-caption text-[#6B7280] truncate">{task.department} · {task.assignee === 'ALL' ? 'Whole Dept' : task.assignee || 'Unassigned'}</p>
                             </div>
                             <div className="flex items-center gap-2 shrink-0">
@@ -3352,7 +3352,7 @@ export default function OasisWorkplace() {
 
                     {/* Delegate Pipeline */}
                     <div className="mp-card overflow-hidden">
-                      <div className="px-4 py-3 border-b border-[#E5E7EB] flex items-center justify-between">
+                      <div className="px-4 py-3 border-b border-[#CBD5E1] flex items-center justify-between">
                         <div className="flex items-center gap-2">
                           <Users className="w-4 h-4 text-[#10B981]" />
                           <span className="mp-overline text-[#374151]">Delegate Check-In Pipeline</span>
@@ -3364,11 +3364,11 @@ export default function OasisWorkplace() {
                       <div className="p-4">
                         <div className="grid grid-cols-3 gap-3 mb-3">
                           {[
-                            { label: 'Registered', value: dbDelegates.length, color: 'text-[#111827]', bg: 'bg-[#F3F4F6]' },
+                            { label: 'Registered', value: dbDelegates.length, color: 'text-[#001135]', bg: 'bg-[#F3F4F6]' },
                             { label: 'Checked In', value: dbDelegates.filter(d=>d.isCheckedIn).length, color: 'text-[#10B981]', bg: 'bg-[#ECFDF5]' },
                             { label: 'Awaiting', value: dbDelegates.filter(d=>!d.isCheckedIn).length, color: 'text-[#F59E0B]', bg: 'bg-[#FFFBEB]' },
                           ].map(s => (
-                            <div key={s.label} className={`${s.bg} rounded-[12px] p-3 text-center`}>
+                            <div key={s.label} className={`${s.bg} rounded-none p-3 text-center`}>
                               <p className={`mp-headline mp-mono ${s.color}`}>{s.value}</p>
                               <p className="mp-overline text-[#6B7280] mt-0.5">{s.label}</p>
                             </div>
@@ -3390,7 +3390,7 @@ export default function OasisWorkplace() {
 
                     {/* Quick Actions */}
                     <div className="mp-card overflow-hidden">
-                      <div className="px-4 py-3 border-b border-[#E5E7EB] flex items-center gap-2">
+                      <div className="px-4 py-3 border-b border-[#CBD5E1] flex items-center gap-2">
                         <Zap className="w-4 h-4 text-[#F59E0B]" />
                         <span className="mp-overline text-[#374151]">Quick Actions</span>
                       </div>
@@ -3404,8 +3404,8 @@ export default function OasisWorkplace() {
                           { label: 'Settings', icon: Settings, action: () => setActiveMenuTab('site_settings') },
                         ].map((a) => (
                           <button key={a.label} onClick={a.action}
-                            className="flex items-center gap-2 px-3 py-2.5 rounded-[12px] border border-[#E5E7EB] bg-[#FFFFFF] hover:bg-[#F3F4F6] text-[#111827] transition-colors min-h-[36px] text-left">
-                            <a.icon className="w-4 h-4 text-[#3B82F6] shrink-0" />
+                            className="flex items-center gap-2 px-3 py-2.5 rounded-none border border-[#CBD5E1] bg-[#FFFFFF] hover:bg-[#F3F4F6] text-[#001135] transition-colors min-h-[36px] text-left">
+                            <a.icon className="w-4 h-4 text-[#124191] shrink-0" />
                             <span className="text-[12px] font-semibold truncate">{a.label}</span>
                           </button>
                         ))}
@@ -3414,8 +3414,8 @@ export default function OasisWorkplace() {
 
                     {/* Globe Widget */}
                     <div className="mp-card overflow-hidden" style={{ minHeight: 240 }}>
-                      <div className="px-4 py-3 border-b border-[#E5E7EB] flex items-center gap-2">
-                        <Globe className="w-4 h-4 text-[#3B82F6]" />
+                      <div className="px-4 py-3 border-b border-[#CBD5E1] flex items-center gap-2">
+                        <Globe className="w-4 h-4 text-[#124191]" />
                         <span className="mp-overline text-[#374151]">Delegate Distribution</span>
                       </div>
                       <div className="relative" style={{ height: 190 }}>
@@ -3426,7 +3426,7 @@ export default function OasisWorkplace() {
                     {/* Points Leaderboard (admin only) */}
                     {role === 'admin' && (
                       <div className="mp-card overflow-hidden">
-                        <div className="px-4 py-3 border-b border-[#E5E7EB] flex items-center justify-between">
+                        <div className="px-4 py-3 border-b border-[#CBD5E1] flex items-center justify-between">
                           <div className="flex items-center gap-2">
                             <Crown className="w-4 h-4 text-[#F59E0B]" />
                             <span className="mp-overline text-[#374151]">Points Leaderboard</span>
@@ -3439,15 +3439,15 @@ export default function OasisWorkplace() {
                             .sort((a:any, b:any) => (b.earnedPoints||0) - (a.earnedPoints||0))
                             .slice(0, 5)
                             .map((a:any, i:number) => (
-                              <div key={a.uid} className="px-4 py-2.5 flex items-center gap-2.5 hover:bg-[#F9FAFB]">
+                              <div key={a.uid} className="px-4 py-2.5 flex items-center gap-2.5 hover:bg-[#F2F4F7]">
                                 <span className="text-[12px] mp-mono font-bold text-[#6B7280] w-5 text-center shrink-0">
                                   #{i+1}
                                 </span>
-                                <div className="w-8 h-8 rounded-full bg-[#3B82F6] flex items-center justify-center text-white text-[11px] font-bold shrink-0">
+                                <div className="w-8 h-8 rounded-full bg-[#124191] flex items-center justify-center text-white text-[11px] font-bold shrink-0">
                                   {(a.name||'?')[0]}
                                 </div>
                                 <div className="flex-1 min-w-0">
-                                  <p className="text-[13px] font-semibold text-[#111827] truncate">{a.name}</p>
+                                  <p className="text-[13px] font-semibold text-[#001135] truncate">{a.name}</p>
                                   <p className="mp-caption text-[#6B7280] truncate">{a.pref1 || 'OC'}</p>
                                 </div>
                                 <span className="mp-chip-status mp-chip-warning mp-mono shrink-0">{a.earnedPoints} PT</span>
@@ -3462,19 +3462,19 @@ export default function OasisWorkplace() {
 
                     {/* Live Delegate Feed */}
                     <div className="mp-card overflow-hidden">
-                      <div className="px-4 py-3 border-b border-[#E5E7EB] flex items-center gap-2">
-                        <Activity className="w-4 h-4 text-[#3B82F6]" />
+                      <div className="px-4 py-3 border-b border-[#CBD5E1] flex items-center gap-2">
+                        <Activity className="w-4 h-4 text-[#124191]" />
                         <span className="mp-overline text-[#374151]">Live Delegate Feed</span>
                       </div>
                       <div className="p-3 space-y-2 max-h-60 overflow-y-auto">
                         <AnimatedList delay={1500}>
                           {dbDelegates.slice(0, 8).map((d, i) => (
-                            <div key={i} className="flex items-center gap-2.5 bg-[#F9FAFB] rounded-[12px] px-3 py-2 border border-[#E5E7EB]">
-                              <div className="w-8 h-8 rounded-full bg-[#3B82F6] flex items-center justify-center text-white text-[11px] font-bold shrink-0">
+                            <div key={i} className="flex items-center gap-2.5 bg-[#F2F4F7] rounded-none px-3 py-2 border border-[#CBD5E1]">
+                              <div className="w-8 h-8 rounded-full bg-[#124191] flex items-center justify-center text-white text-[11px] font-bold shrink-0">
                                 {(d.name || '?')[0]}
                               </div>
                               <div className="min-w-0 flex-1">
-                                <p className="text-[13px] font-semibold text-[#111827] truncate">{d.name}</p>
+                                <p className="text-[13px] font-semibold text-[#001135] truncate">{d.name}</p>
                                 <p className="mp-caption text-[#6B7280] truncate">{d.institution || 'Registered'}</p>
                               </div>
                               <span className={`mp-chip-status shrink-0 ${d.isCheckedIn ? 'mp-chip-success' : 'bg-[#F3F4F6] text-[#6B7280]'}`}>
@@ -3509,22 +3509,22 @@ export default function OasisWorkplace() {
                 {/* Header */}
                 <div className="mp-card p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                   <div>
-                    <span className="mp-overline text-[#3B82F6] block mb-1">Enterprise Treasury</span>
-                    <h2 className="mp-headline text-[#111827]">Financial Operations Workstation</h2>
+                    <span className="mp-overline text-[#124191] block mb-1">Enterprise Treasury</span>
+                    <h2 className="mp-headline text-[#001135]">Financial Operations Workstation</h2>
                     <p className="text-[13px] text-[#6B7280] mt-0.5">Simulate turnout models, review outlays, calculate break-evens, and commit baseline configurations.</p>
                   </div>
                   <div className="flex items-center gap-2.5 shrink-0 flex-wrap">
-                    <label htmlFor="exclude-sponsors-header" className="mp-chip-filter cursor-pointer select-none border border-[#E5E7EB] bg-[#FFFFFF]">
+                    <label htmlFor="exclude-sponsors-header" className="mp-chip-filter cursor-pointer select-none border border-[#CBD5E1] bg-[#FFFFFF]">
                       <input
                         type="checkbox"
                         id="exclude-sponsors-header"
                         checked={excludeSponsors}
                         onChange={(e) => setExcludeSponsors(e.target.checked)}
-                        className="w-4 h-4 accent-[#3B82F6] rounded-[4px] cursor-pointer"
+                        className="w-4 h-4 accent-[#124191] rounded-[4px] cursor-pointer"
                       />
                       <span className="text-[12px] font-semibold text-[#374151]">No Sponsors Mode</span>
                     </label>
-                    <div className="flex bg-[#F3F4F6] p-1 rounded-full border border-[#E5E7EB]">
+                    <div className="flex bg-[#F3F4F6] p-1 rounded-full border border-[#CBD5E1]">
                       {[
                         { id: 'dashboard', label: 'Models' },
                         { id: 'expenses', label: 'Outlays' },
@@ -3535,8 +3535,8 @@ export default function OasisWorkplace() {
                           onClick={() => setWorkstationTab(tab.id)}
                           className={`px-4 py-1.5 rounded-full text-[12px] font-semibold transition-all min-h-[32px] ${
                             workstationTab === tab.id
-                              ? 'bg-[#3B82F6] text-white shadow-[0_1px_2px_rgba(0,0,0,0.06)]'
-                              : 'text-[#6B7280] hover:text-[#111827]'
+                              ? 'bg-[#124191] text-white shadow-[0_1px_2px_rgba(0,0,0,0.06)]'
+                              : 'text-[#6B7280] hover:text-[#001135]'
                           }`}
                         >
                           {tab.label}
@@ -3554,18 +3554,18 @@ export default function OasisWorkplace() {
                         <div className="flex-1 space-y-2">
                           <h3 className="mp-overline text-[#6B7280]">Global Break-Even Analysis</h3>
                           <div className="flex items-baseline gap-2.5">
-                            <span className="mp-display mp-mono text-[#3B82F6]">{totals.breakEvenSeats}</span>
+                            <span className="mp-display mp-mono text-[#124191]">{totals.breakEvenSeats}</span>
                             <span className="text-[14px] font-semibold text-[#6B7280]">delegates required</span>
                           </div>
                           <p className="text-[13px] text-[#6B7280] mt-1 max-w-lg leading-relaxed">
-                            With fixed costs of <span className="font-semibold mp-mono text-[#111827]">{formatINR(totals.totalFixedCosts)}</span> and variable costs of <span className="font-semibold mp-mono text-[#111827]">{formatINR(totals.totalVariableUnitCost)}/delegate</span>, you need {totals.breakEvenSeats} delegates to break even at a <span className="mp-mono font-semibold text-[#111827]">{formatINR(globalRegFee)}</span> fee.
+                            With fixed costs of <span className="font-semibold mp-mono text-[#001135]">{formatINR(totals.totalFixedCosts)}</span> and variable costs of <span className="font-semibold mp-mono text-[#001135]">{formatINR(totals.totalVariableUnitCost)}/delegate</span>, you need {totals.breakEvenSeats} delegates to break even at a <span className="mp-mono font-semibold text-[#001135]">{formatINR(globalRegFee)}</span> fee.
                           </p>
                         </div>
 
-                        <div className="w-full md:w-80 space-y-3 bg-[#F9FAFB] p-4 rounded-[12px] border border-[#E5E7EB]">
+                        <div className="w-full md:w-80 space-y-3 bg-[#F2F4F7] p-4 rounded-none border border-[#CBD5E1]">
                           <div className="flex justify-between items-center">
                             <span className="mp-overline text-[#374151]">Global Delegate Fee</span>
-                            <span className="mp-subhead mp-mono text-[#3B82F6]">{formatINR(globalRegFee)}</span>
+                            <span className="mp-subhead mp-mono text-[#124191]">{formatINR(globalRegFee)}</span>
                           </div>
                           <input
                             type="range"
@@ -3574,7 +3574,7 @@ export default function OasisWorkplace() {
                             step="100"
                             value={globalRegFee} 
                             onChange={(e) => setGlobalRegFee(Number(e.target.value))}
-                            className="w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-[#3B82F6] hover:accent-indigo-700 transition-all"
+                            className="w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-[#124191] hover:accent-indigo-700 transition-all"
                           />
                           <div className="flex justify-between text-[10px] font-bold text-[#6B7280]">
                             <span>₹500</span>
@@ -3587,23 +3587,23 @@ export default function OasisWorkplace() {
                     {/* Financial Analytics Summary */}
                     <AnimatedCard>
                       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                        <div className="bg-white p-5 rounded-[12px] border border-[#E5E7EB] shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all hover:shadow-md">
+                        <div className="bg-white p-5 rounded-none border border-[#CBD5E1] shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all hover:shadow-md">
                           <p className="text-[10px] font-bold text-[#6B7280] uppercase tracking-widest mb-1.5 flex items-center gap-1.5">
                             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                             Total Target Inflow
                           </p>
-                          <p className="text-2xl font-black text-[#111827]">{formatINR(totals.totalTargetRevenue)}</p>
+                          <p className="text-2xl font-black text-[#001135]">{formatINR(totals.totalTargetRevenue)}</p>
                           <p className="text-[10px] font-bold text-[#10B981] mt-1">Based on 100% capacity</p>
                         </div>
-                        <div className="bg-white p-5 rounded-[12px] border border-[#E5E7EB] shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all hover:shadow-md">
+                        <div className="bg-white p-5 rounded-none border border-[#CBD5E1] shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all hover:shadow-md">
                           <p className="text-[10px] font-bold text-[#6B7280] uppercase tracking-widest mb-1.5 flex items-center gap-1.5">
                             <span className="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
                             Total Target Outflow
                           </p>
-                          <p className="text-2xl font-black text-[#111827]">{formatINR(totals.budgetedExpenses)}</p>
+                          <p className="text-2xl font-black text-[#001135]">{formatINR(totals.budgetedExpenses)}</p>
                           <p className="text-[10px] font-bold text-[#6B7280] mt-1">Includes contingencies</p>
                         </div>
-                        <div className="bg-white p-5 rounded-[12px] border border-[#E5E7EB] shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all hover:shadow-md relative overflow-hidden group">
+                        <div className="bg-white p-5 rounded-none border border-[#CBD5E1] shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all hover:shadow-md relative overflow-hidden group">
                           <div className={`absolute top-0 right-0 w-1.5 h-full transition-all duration-500 ${totals.projectedProfit >= 0 ? 'bg-emerald-500 group-hover:w-2' : 'bg-rose-500 group-hover:w-2'}`}></div>
                           <p className="text-[10px] font-bold text-[#6B7280] uppercase tracking-widest mb-1.5">Projected Net Profit</p>
                           <p className={`text-2xl font-black ${totals.projectedProfit >= 0 ? 'text-[#10B981]' : 'text-[#EF4444]'}`}>
@@ -3611,7 +3611,7 @@ export default function OasisWorkplace() {
                           </p>
                           <p className="text-[10px] font-bold text-[#6B7280] mt-1">Best case scenario</p>
                         </div>
-                        <div className="bg-gradient-to-br from-indigo-600 to-indigo-700 p-5 rounded-[12px] border border-indigo-500 shadow-lg text-white relative overflow-hidden hover:shadow-indigo-500/25 transition-all">
+                        <div className="bg-gradient-to-br from-indigo-600 to-indigo-700 p-5 rounded-none border border-indigo-500 shadow-lg text-white relative overflow-hidden hover:shadow-indigo-500/25 transition-all">
                           <div className="absolute -right-4 -bottom-4 w-24 h-24 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
                           <p className="text-[10px] font-bold text-indigo-200 uppercase tracking-widest mb-1.5 flex items-center gap-1.5">
                             <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
@@ -3626,7 +3626,7 @@ export default function OasisWorkplace() {
                     <AnimatedCard>
                       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                         {dbCommittees.map(c => (
-                          <div key={c.id} className="group relative bg-white rounded-[12px] overflow-hidden border border-[#E5E7EB] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                          <div key={c.id} className="group relative bg-white rounded-none overflow-hidden border border-[#CBD5E1] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
                             {/* Hero Image Section */}
                             <div className="h-48 w-full relative overflow-hidden bg-[#F3F4F6]">
                               <img 
@@ -3638,7 +3638,7 @@ export default function OasisWorkplace() {
                               
                               {/* Category Badge */}
                               <div className="absolute top-4 left-4">
-                                <span className="bg-white/95 backdrop-blur-sm text-[#111827] px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider shadow-sm">
+                                <span className="bg-white/95 backdrop-blur-sm text-[#001135] px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider shadow-sm">
                                   {c.category}
                                 </span>
                               </div>
@@ -3647,7 +3647,7 @@ export default function OasisWorkplace() {
                               <div className="absolute top-4 right-4 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity translate-y-1 group-hover:translate-y-0 duration-200">
                                 <button
                                   onClick={() => openEditCommitteeModal(c)}
-                                  className="w-8 h-8 rounded-full bg-white/90 backdrop-blur text-slate-700 hover:text-[#3B82F6] flex items-center justify-center shadow-sm transition-colors"
+                                  className="w-8 h-8 rounded-full bg-white/90 backdrop-blur text-slate-700 hover:text-[#124191] flex items-center justify-center shadow-sm transition-colors"
                                 >
                                   <Edit2 className="w-3.5 h-3.5" />
                                 </button>
@@ -3671,15 +3671,15 @@ export default function OasisWorkplace() {
                               <div className="grid grid-cols-2 gap-4 mb-4">
                                 <div className="space-y-1">
                                   <p className="text-[10px] uppercase font-bold text-[#6B7280] tracking-wider">Target Seats</p>
-                                  <p className="text-lg font-black text-[#111827]">{c.target}</p>
+                                  <p className="text-lg font-black text-[#001135]">{c.target}</p>
                                 </div>
                                 <div className="space-y-1">
                                   <p className="text-[10px] uppercase font-bold text-[#6B7280] tracking-wider">Global Fee</p>
-                                  <p className="text-lg font-black text-[#3B82F6]">{formatINR(globalRegFee)}</p>
+                                  <p className="text-lg font-black text-[#124191]">{formatINR(globalRegFee)}</p>
                                 </div>
                               </div>
                               
-                              <div className="pt-3 border-t border-[#E5E7EB] space-y-2">
+                              <div className="pt-3 border-t border-[#CBD5E1] space-y-2">
                                 <div className="flex items-center justify-between">
                                   <span className="text-[10px] font-bold uppercase text-[#6B7280]">Proj. Inflow</span>
                                   <span className="text-xs font-black text-[#10B981]">{formatINR(totals.committeeCashFlows?.[c.id]?.inflow || 0)}</span>
@@ -3708,8 +3708,8 @@ export default function OasisWorkplace() {
                 {/* Expenses Tab */}
                 {workstationTab === 'expenses' && (
                   <AnimatedCard>
-                    <div className="bg-white rounded-xl border border-[#E5E7EB] overflow-hidden shadow-sm">
-                      <div className="p-4 bg-[#F9FAFB] border-b border-[#E5E7EB] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div className="bg-white rounded-none border border-[#CBD5E1] overflow-hidden shadow-sm">
+                      <div className="p-4 bg-[#F2F4F7] border-b border-[#CBD5E1] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                         <span className="text-xs font-bold uppercase tracking-wider text-[#6B7280]">Operational Expenditure Ledger</span>
                         <div className="flex flex-wrap gap-1.5">
                           {DEPARTMENTS.map(d => (
@@ -3717,8 +3717,8 @@ export default function OasisWorkplace() {
                               key={d.name}
                               onClick={() => setSelectedDeptFilter(d.name)}
                               className={`px-3 py-1 rounded-lg text-[9px] font-bold uppercase tracking-wider border transition-all ${selectedDeptFilter === d.name
-                                ? 'bg-[#3B82F6] border-indigo-600 text-white'
-                                : 'bg-white border-[#E5E7EB] text-slate-600 hover:bg-[#F9FAFB]'
+                                ? 'bg-[#124191] border-indigo-600 text-white'
+                                : 'bg-white border-[#CBD5E1] text-slate-600 hover:bg-[#F2F4F7]'
                                 }`}
                             >
                               {d.name.replace('Delegate Relations', 'Del Rel')}
@@ -3729,7 +3729,7 @@ export default function OasisWorkplace() {
                       <div className="overflow-x-auto">
                         <Table className="w-full text-left border-collapse text-xs">
                           <TableHeader>
-                            <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider">
+                            <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider">
                               <TableHead className="py-3 px-4">Item</TableHead>
                               <TableHead className="py-3 px-4">Department</TableHead>
                               <TableHead className="py-3 px-4 text-right">Budgeted</TableHead>
@@ -3750,10 +3750,10 @@ export default function OasisWorkplace() {
                                   'Partially Paid': 'bg-violet-50 text-violet-700',
                                 }
                                 return (
-                                  <TableRow key={item.id} className="hover:bg-[#EFF6FF] transition-all group">
-                                    <TableCell className="py-3 px-4 font-medium text-[#111827]">{item.item}</TableCell>
+                                  <TableRow key={item.id} className="hover:bg-[#EEF2F8] transition-all group">
+                                    <TableCell className="py-3 px-4 font-medium text-[#001135]">{item.item}</TableCell>
                                     <TableCell className="py-3 px-4 text-slate-600">{item.dept}</TableCell>
-                                    <TableCell className="py-3 px-4 text-right font-bold text-[#3B82F6]">{formatINR(budgetedVal)}</TableCell>
+                                    <TableCell className="py-3 px-4 text-right font-bold text-[#124191]">{formatINR(budgetedVal)}</TableCell>
                                     <TableCell className="py-3 px-4 text-right font-bold text-slate-700">{formatINR(item.actualCost)}</TableCell>
                                     <TableCell className="py-3 px-4 text-center">
                                       <span className={`inline-block px-2 py-0.5 rounded-full text-[9px] font-bold ${statusColors[item.status] || 'bg-[#F3F4F6] text-slate-600'}`}>
@@ -3764,13 +3764,13 @@ export default function OasisWorkplace() {
                                       <div className="flex items-center justify-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
                                         <button
                                           onClick={() => openEditExpenseModal(item)}
-                                          className="p-1.5 bg-white border border-[#E5E7EB] text-slate-600 hover:bg-[#EFF6FF] rounded-lg transition-all"
+                                          className="p-1.5 bg-white border border-[#CBD5E1] text-slate-600 hover:bg-[#EEF2F8] rounded-lg transition-all"
                                         >
                                           <Edit2 className="w-3.5 h-3.5" />
                                         </button>
                                         <button
                                           onClick={() => setDeleteConfirm({ type: 'expenses', id: item.id, name: item.item })}
-                                          className="p-1.5 bg-white border border-[#E5E7EB] text-[#6B7280] hover:bg-[#FEF2F2] hover:text-[#EF4444] rounded-lg transition-all"
+                                          className="p-1.5 bg-white border border-[#CBD5E1] text-[#6B7280] hover:bg-[#FEF2F2] hover:text-[#EF4444] rounded-lg transition-all"
                                         >
                                           <Trash2 className="w-3.5 h-3.5" />
                                         </button>
@@ -3782,10 +3782,10 @@ export default function OasisWorkplace() {
                           </TableBody>
                         </Table>
                       </div>
-                      <div className="p-4 bg-[#F9FAFB] border-t border-[#E5E7EB] flex justify-end">
+                      <div className="p-4 bg-[#F2F4F7] border-t border-[#CBD5E1] flex justify-end">
                         <button
                           onClick={openAddExpenseModal}
-                          className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2 rounded-lg flex items-center gap-2 cursor-pointer transition-all"
+                          className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2 rounded-lg flex items-center gap-2 cursor-pointer transition-all"
                         >
                           <Plus className="w-3.5 h-3.5" />
                           Add Expense
@@ -3798,12 +3798,12 @@ export default function OasisWorkplace() {
                 {/* Revenue Tab */}
                 {workstationTab === 'revenue' && (
                   <AnimatedCard>
-                    <div className="bg-white rounded-xl border border-[#E5E7EB] overflow-hidden shadow-sm">
-                      <div className="p-4 bg-[#F9FAFB] border-b border-[#E5E7EB] flex items-center justify-between">
+                    <div className="bg-white rounded-none border border-[#CBD5E1] overflow-hidden shadow-sm">
+                      <div className="p-4 bg-[#F2F4F7] border-b border-[#CBD5E1] flex items-center justify-between">
                         <span className="text-xs font-bold uppercase tracking-wider text-[#6B7280]">Partnerships & Inflows</span>
                         <button
                           onClick={openAddRevenueModal}
-                          className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-3 py-1.5 rounded-lg flex items-center gap-1.5 cursor-pointer transition-all"
+                          className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-3 py-1.5 rounded-lg flex items-center gap-1.5 cursor-pointer transition-all"
                         >
                           <Plus className="w-3.5 h-3.5" />
                           Add Partnership
@@ -3812,7 +3812,7 @@ export default function OasisWorkplace() {
                       <div className="overflow-x-auto">
                         <Table className="w-full text-left border-collapse text-xs">
                           <TableHeader>
-                            <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider">
+                            <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider">
                               <TableHead className="py-3 px-4">Source</TableHead>
                               <TableHead className="py-3 px-4">Category</TableHead>
                               <TableHead className="py-3 px-4 text-right">Target</TableHead>
@@ -3823,8 +3823,8 @@ export default function OasisWorkplace() {
                           </TableHeader>
                           <TableBody className="divide-y divide-slate-100">
                             {workstationRevenues.map(r => (
-                              <TableRow key={r.id} className="hover:bg-[#EFF6FF] transition-all group">
-                                <TableCell className="py-3 px-4 font-semibold text-[#111827]">{r.source}</TableCell>
+                              <TableRow key={r.id} className="hover:bg-[#EEF2F8] transition-all group">
+                                <TableCell className="py-3 px-4 font-semibold text-[#001135]">{r.source}</TableCell>
                                 <TableCell className="py-3 px-4">
                                   <span className="bg-[#F3F4F6] text-slate-700 px-2 py-0.5 rounded text-[9px] font-bold">
                                     {r.category}
@@ -3844,13 +3844,13 @@ export default function OasisWorkplace() {
                                   <div className="flex items-center justify-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
                                     <button
                                       onClick={() => openEditRevenueModal(r)}
-                                      className="p-1.5 bg-white border border-[#E5E7EB] text-slate-600 hover:bg-[#EFF6FF] rounded-lg transition-all"
+                                      className="p-1.5 bg-white border border-[#CBD5E1] text-slate-600 hover:bg-[#EEF2F8] rounded-lg transition-all"
                                     >
                                       <Edit2 className="w-3.5 h-3.5" />
                                     </button>
                                     <button
                                       onClick={() => setDeleteConfirm({ type: 'revenue', id: r.id, name: r.source })}
-                                      className="p-1.5 bg-white border border-[#E5E7EB] text-[#6B7280] hover:bg-[#FEF2F2] hover:text-[#EF4444] rounded-lg transition-all"
+                                      className="p-1.5 bg-white border border-[#CBD5E1] text-[#6B7280] hover:bg-[#FEF2F2] hover:text-[#EF4444] rounded-lg transition-all"
                                     >
                                       <Trash2 className="w-3.5 h-3.5" />
                                     </button>
@@ -3868,7 +3868,7 @@ export default function OasisWorkplace() {
                 {/* Scenario Tab */}
                 {workstationTab === 'scenario' && (
                   <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                    <AnimatedCard className="lg:col-span-2 bg-white p-6 rounded-xl border border-[#E5E7EB] shadow-sm">
+                    <AnimatedCard className="lg:col-span-2 bg-white p-6 rounded-none border border-[#CBD5E1] shadow-sm">
                       <h3 className="text-xs font-bold uppercase tracking-wider text-[#6B7280] flex items-center gap-2 mb-6">
                         <Sliders className="w-4 h-4 text-indigo-500" />
                         Variable Controls
@@ -3877,7 +3877,7 @@ export default function OasisWorkplace() {
                         <div>
                           <div className="flex justify-between text-xs font-bold text-slate-700 mb-2">
                             <span>Attendance Realization</span>
-                            <span className="text-[#3B82F6]">{attendanceRealizationRate}%</span>
+                            <span className="text-[#124191]">{attendanceRealizationRate}%</span>
                           </div>
                           <input
                             type="range"
@@ -3885,14 +3885,14 @@ export default function OasisWorkplace() {
                             max="100"
                             value={attendanceRealizationRate}
                             onChange={(e) => setAttendanceRealizationRate(Number(e.target.value))}
-                            className="w-full accent-[#3B82F6] cursor-pointer"
+                            className="w-full accent-[#124191] cursor-pointer"
                           />
                           <p className="text-[10px] text-[#6B7280] mt-1">Affects seat-fill and registration revenue</p>
                         </div>
                         <div>
                           <div className="flex justify-between text-xs font-bold text-slate-700 mb-2">
                             <span>Sponsorship Realization</span>
-                            <span className="text-[#3B82F6]">{sponsorRealizationRate}%</span>
+                            <span className="text-[#124191]">{sponsorRealizationRate}%</span>
                           </div>
                           <input
                             type="range"
@@ -3900,11 +3900,11 @@ export default function OasisWorkplace() {
                             max="100"
                             value={sponsorRealizationRate}
                             onChange={(e) => setSponsorRealizationRate(Number(e.target.value))}
-                            className="w-full accent-[#3B82F6] cursor-pointer"
+                            className="w-full accent-[#124191] cursor-pointer"
                           />
                           <p className="text-[10px] text-[#6B7280] mt-1">Scales non-registration revenue</p>
                         </div>
-                        <div className="p-4 bg-slate-950/40 border border-slate-800/80 rounded-xl flex items-center justify-between">
+                        <div className="p-4 bg-slate-950/40 border border-slate-800/80 rounded-none flex items-center justify-between">
                           <div>
                             <span className="text-xs font-bold text-slate-200 block">No Sponsors Mode</span>
                             <span className="text-[9px] text-[#6B7280]">Exclude all sponsorship inflows from operations budgets</span>
@@ -3913,13 +3913,13 @@ export default function OasisWorkplace() {
                             type="checkbox"
                             checked={excludeSponsors}
                             onChange={(e) => setExcludeSponsors(e.target.checked)}
-                            className="w-5 h-5 accent-[#3B82F6] rounded cursor-pointer"
+                            className="w-5 h-5 accent-[#124191] rounded cursor-pointer"
                           />
                         </div>
                         <div>
                           <div className="flex justify-between text-xs font-bold text-slate-700 mb-2">
                             <span>Contingency Buffer</span>
-                            <span className="text-[#3B82F6]">{contingencyRate}%</span>
+                            <span className="text-[#124191]">{contingencyRate}%</span>
                           </div>
                           <input
                             type="range"
@@ -3927,16 +3927,16 @@ export default function OasisWorkplace() {
                             max="50"
                             value={contingencyRate}
                             onChange={(e) => setContingencyRate(Number(e.target.value))}
-                            className="w-full accent-[#3B82F6] cursor-pointer"
+                            className="w-full accent-[#124191] cursor-pointer"
                           />
                           <p className="text-[10px] text-[#6B7280] mt-1">Emergency allocation on expenditures</p>
                         </div>
                       </div>
                     </AnimatedCard>
 
-                    <AnimatedCard className="bg-gradient-to-br from-indigo-50 to-indigo-100/50 p-6 rounded-xl border border-[#DBEAFE] shadow-sm" delay={0.1}>
+                    <AnimatedCard className="bg-gradient-to-br from-indigo-50 to-indigo-100/50 p-6 rounded-none border border-[#DBEAFE] shadow-sm" delay={0.1}>
                       <h3 className="text-xs font-bold uppercase tracking-wider text-[#6B7280] flex items-center gap-2 mb-4">
-                        <Target className="w-4 h-4 text-[#3B82F6]" />
+                        <Target className="w-4 h-4 text-[#124191]" />
                         Break-Even Analysis
                       </h3>
                       <div className="space-y-3">
@@ -3955,7 +3955,7 @@ export default function OasisWorkplace() {
                         <div className="border-t border-[#BFDBFE] pt-3 mt-2">
                           <div className="text-center">
                             <span className="text-[9px] font-bold text-[#6B7280] uppercase tracking-wider">Required Seats</span>
-                            <div className="text-3xl font-black text-[#2563EB]">{totals.breakEvenSeats}</div>
+                            <div className="text-3xl font-black text-[#0c2d6b]">{totals.breakEvenSeats}</div>
                             <p className="text-[9px] text-[#6B7280] mt-1">to offset fixed costs</p>
                           </div>
                         </div>
@@ -4014,13 +4014,13 @@ export default function OasisWorkplace() {
                 </div>
 
                 <div className="mp-card overflow-hidden">
-                  <div className="px-4 py-3 bg-[#F9FAFB] border-b border-[#E5E7EB] flex items-center justify-between">
+                  <div className="px-4 py-3 bg-[#F2F4F7] border-b border-[#CBD5E1] flex items-center justify-between">
                     <h3 className="mp-overline text-[#6B7280]">Delegate Registry ({filteredLiveDelegates.length})</h3>
                   </div>
                   <div className="overflow-x-auto">
                     <Table className="w-full text-left border-collapse text-[13px]">
                       <TableHeader>
-                        <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] mp-overline">
+                        <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] mp-overline">
                           <TableHead className="py-3 px-4">Name</TableHead>
                           <TableHead className="py-3 px-4">Allocation</TableHead>
                           <TableHead className="py-3 px-4">Institution</TableHead>
@@ -4035,8 +4035,8 @@ export default function OasisWorkplace() {
                           const isBlacklisted = !!dbBlacklisted[del.id] || !!dbBlacklisted[`${del.id}_delegate1`] || !!dbBlacklisted[`${del.id}_delegate2`]
 
                           return (
-                            <TableRow key={del.id} className="hover:bg-[#F9FAFB] transition-all">
-                              <TableCell className="py-3 px-4 font-semibold text-[#111827]">{del.name}</TableCell>
+                            <TableRow key={del.id} className="hover:bg-[#F2F4F7] transition-all">
+                              <TableCell className="py-3 px-4 font-semibold text-[#001135]">{del.name}</TableCell>
                               <TableCell className="py-3 px-4">
                                 {(() => {
                                   const comm = dbCommittees.find(c => c.id === del.committeeId)
@@ -4120,11 +4120,11 @@ export default function OasisWorkplace() {
                         initial={{ scale: 0.9, opacity: 0 }}
                         animate={{ scale: 1, opacity: 1 }}
                         exit={{ scale: 0.9, opacity: 0 }}
-                        className="bg-white p-6 rounded-[16px] shadow-2xl flex flex-col items-center w-full max-w-md"
+                        className="bg-white p-6 rounded-none shadow-2xl flex flex-col items-center w-full max-w-md"
                         onClick={(e) => e.stopPropagation()}
                       >
-                        <h3 className="font-bold text-xl text-[#111827] mb-4">Scan Delegate QR</h3>
-                        <div className="w-full aspect-square bg-black rounded-xl overflow-hidden relative">
+                        <h3 className="font-bold text-xl text-[#001135] mb-4">Scan Delegate QR</h3>
+                        <div className="w-full aspect-square bg-black rounded-none overflow-hidden relative">
                           <Scanner 
                             onScan={async (detectedCodes) => {
                               if (detectedCodes && detectedCodes.length > 0) {
@@ -4175,7 +4175,7 @@ export default function OasisWorkplace() {
                 exit={{ opacity: 0, y: -20 }}
                 className="grid grid-cols-1 lg:grid-cols-2 gap-6"
               >
-                <AnimatedCard className="bg-white rounded-xl border border-[#E5E7EB] shadow-sm p-6">
+                <AnimatedCard className="bg-white rounded-none border border-[#CBD5E1] shadow-sm p-6">
                   <h3 className="text-xs font-bold uppercase tracking-wider text-[#6B7280] flex items-center gap-2 mb-4">
                     <BookOpen className="w-4 h-4 text-indigo-500" />
                     Study Guides & Resources
@@ -4185,9 +4185,9 @@ export default function OasisWorkplace() {
                       <p className="text-center text-[#6B7280] py-8 text-sm">No resources available</p>
                     ) : (
                       dbResources.map(res => (
-                        <div key={res.id} className="flex items-center justify-between p-3 bg-[#F9FAFB] rounded-xl border border-[#E5E7EB]">
+                        <div key={res.id} className="flex items-center justify-between p-3 bg-[#F2F4F7] rounded-none border border-[#CBD5E1]">
                           <div>
-                            <span className="font-semibold text-[#111827] text-sm">{res.title}</span>
+                            <span className="font-semibold text-[#001135] text-sm">{res.title}</span>
                             <span className="block text-[10px] text-[#6B7280] mt-0.5">{res.type}</span>
                           </div>
                           <div className="flex items-center gap-2">
@@ -4200,7 +4200,7 @@ export default function OasisWorkplace() {
                                 {res.isApproved ? 'Approved' : 'Approve'}
                               </button>
                             )}
-                            <a href={res.url} target="_blank" rel="noopener noreferrer" className="p-2 bg-white border border-[#E5E7EB] rounded-lg hover:text-[#3B82F6] transition-all">
+                            <a href={res.url} target="_blank" rel="noopener noreferrer" className="p-2 bg-white border border-[#CBD5E1] rounded-lg hover:text-[#124191] transition-all">
                               <Eye className="w-3.5 h-3.5" />
                             </a>
                           </div>
@@ -4210,7 +4210,7 @@ export default function OasisWorkplace() {
                   </div>
                 </AnimatedCard>
 
-                <AnimatedCard className="bg-white rounded-xl border border-[#E5E7EB] shadow-sm p-6" delay={0.1}>
+                <AnimatedCard className="bg-white rounded-none border border-[#CBD5E1] shadow-sm p-6" delay={0.1}>
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-xs font-bold uppercase tracking-wider text-[#6B7280] flex items-center gap-2">
                       <FileCheck className="w-4 h-4 text-indigo-500" />
@@ -4227,16 +4227,16 @@ export default function OasisWorkplace() {
                       const commMarks = dbMarksheets.filter(m => m.committeeId === comm.id)
                       const pendingMarks = commMarks.filter(m => !m.isApproved).length
                       return (
-                        <div key={comm.id} className="flex items-center justify-between p-3 bg-[#F9FAFB] rounded-xl border border-[#E5E7EB]">
+                        <div key={comm.id} className="flex items-center justify-between p-3 bg-[#F2F4F7] rounded-none border border-[#CBD5E1]">
                           <div>
-                            <span className="font-semibold text-[#111827] text-sm">{comm.name}</span>
+                            <span className="font-semibold text-[#001135] text-sm">{comm.name}</span>
                             <span className="block text-[10px] text-[#6B7280]">{commMarks.length} records</span>
                           </div>
                           <div className="flex items-center gap-2">
                             {pendingMarks > 0 && role === 'admin' && (
                               <button
                                 onClick={() => handleBulkApproveMarksheets(comm.id)}
-                                className="px-2.5 py-1.5 rounded-lg text-[10px] font-bold bg-indigo-100 text-[#2563EB] hover:bg-indigo-200 transition-all"
+                                className="px-2.5 py-1.5 rounded-lg text-[10px] font-bold bg-indigo-100 text-[#0c2d6b] hover:bg-indigo-200 transition-all"
                               >
                                 Approve All
                               </button>
@@ -4265,37 +4265,37 @@ export default function OasisWorkplace() {
               >
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                   <div>
-                    <h2 className="text-xl font-bold text-[#111827] tracking-tight">Application Vetting</h2>
+                    <h2 className="text-xl font-bold text-[#001135] tracking-tight">Application Vetting</h2>
                     <p className="text-xs text-[#6B7280] mt-1">Manage applications and staff onboarding</p>
                   </div>
                   <div className="flex items-center gap-2">
                     <div className="bg-[#F3F4F6] p-1 rounded-lg flex gap-1">
                       <button
                         onClick={() => setRecruitmentView('oc')}
-                        className={`px-3 py-1.5 text-xs font-bold rounded-md transition-all ${recruitmentView === 'oc' ? 'bg-white text-[#111827] shadow-sm' : 'text-[#6B7280] hover:text-slate-700'}`}
+                        className={`px-3 py-1.5 text-xs font-bold rounded-md transition-all ${recruitmentView === 'oc' ? 'bg-white text-[#001135] shadow-sm' : 'text-[#6B7280] hover:text-slate-700'}`}
                       >
                         OC Applications
                       </button>
                       <button
                         onClick={() => setRecruitmentView('eb')}
-                        className={`px-3 py-1.5 text-xs font-bold rounded-md transition-all ${recruitmentView === 'eb' ? 'bg-white text-[#111827] shadow-sm' : 'text-[#6B7280] hover:text-slate-700'}`}
+                        className={`px-3 py-1.5 text-xs font-bold rounded-md transition-all ${recruitmentView === 'eb' ? 'bg-white text-[#001135] shadow-sm' : 'text-[#6B7280] hover:text-slate-700'}`}
                       >
                         EB Applications
                       </button>
                     </div>
                     <button 
                       onClick={handleExportApplicationsCSV}
-                      className="bg-[#10B981] hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all cursor-pointer">
+                      className="bg-[#10B981] hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all cursor-pointer">
                       <Download className="w-3.5 h-3.5" /> Export Excel
                     </button>
                   </div>
                 </div>
 
-                <div className="bg-white rounded-xl border border-[#E5E7EB] overflow-hidden shadow-sm">
+                <div className="bg-white rounded-none border border-[#CBD5E1] overflow-hidden shadow-sm">
                   <div className="overflow-x-auto">
                     <Table className="w-full text-left border-collapse text-sm">
                       <TableHeader>
-                        <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider">
+                        <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider">
                           <TableHead className="py-3 px-4">Applicant</TableHead>
                           <TableHead className="py-3 px-4">College</TableHead>
                           <TableHead className="py-3 px-4">Preferences</TableHead>
@@ -4312,9 +4312,9 @@ export default function OasisWorkplace() {
                           </TableRow>
                         ) : (
                           (recruitmentView === 'oc' ? dbApplications : dbEbApplications).map(app => (
-                            <TableRow key={app.uid} className="hover:bg-[#F9FAFB] transition-all">
+                            <TableRow key={app.uid} className="hover:bg-[#F2F4F7] transition-all">
                               <TableCell className="py-3 px-4">
-                                <span className="font-semibold text-[#111827]">{app.name}</span>
+                                <span className="font-semibold text-[#001135]">{app.name}</span>
                                 <span className="block text-[10px] text-[#6B7280]">{app.email}</span>
                               </TableCell>
                               <TableCell className="py-3 px-4">
@@ -4338,7 +4338,7 @@ export default function OasisWorkplace() {
                               <TableCell className="py-3 px-4 text-center">
                                 <button
                                   onClick={() => handleOpenAppDetailsModal(app)}
-                                  className="bg-[#EFF6FF] hover:bg-indigo-100 text-[#3B82F6] font-semibold text-xs px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition-all cursor-pointer"
+                                  className="bg-[#EEF2F8] hover:bg-indigo-100 text-[#124191] font-semibold text-xs px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition-all cursor-pointer"
                                 >
                                   <Eye className="w-3.5 h-3.5" /> View
                                 </button>
@@ -4347,7 +4347,7 @@ export default function OasisWorkplace() {
                                 <select
                                   value={app.status}
                                   onChange={(e) => handleUpdateApplicationStatus(app.uid, e.target.value, app.email, app.name, recruitmentView === 'eb')}
-                                  className="bg-white border border-[#E5E7EB] rounded-lg px-2 py-1.5 text-xs text-slate-700 outline-none cursor-pointer"
+                                  className="bg-white border border-[#CBD5E1] rounded-lg px-2 py-1.5 text-xs text-slate-700 outline-none cursor-pointer"
                                 >
                                   <option value="pending">Pending</option>
                                   <option value="interview">Interview</option>
@@ -4378,7 +4378,7 @@ export default function OasisWorkplace() {
                 {!selectedDeptWorkspace ? (
                   <>
                     <div>
-                      <h2 className="text-xl font-black text-[#111827] tracking-tight">Department Boards</h2>
+                      <h2 className="text-xl font-black text-[#001135] tracking-tight">Department Boards</h2>
                       <p className="text-xs text-[#6B7280] mt-1">Select an operational unit to access its dedicated Kanban board, asset ledger, and notices.</p>
                     </div>
 
@@ -4395,14 +4395,14 @@ export default function OasisWorkplace() {
                           <motion.div
                             key={d.name}
                             whileHover={{ y: -4, scale: 1.01 }}
-                            className="bg-white rounded-[12px] border border-[#E5E7EB] shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-all duration-300"
+                            className="bg-white rounded-none border border-[#CBD5E1] shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-all duration-300"
                           >
                             <div className="p-6 space-y-4">
                               <div className="flex items-center gap-3">
-                                <div className={`${d.color} p-2.5 rounded-xl text-white shadow-sm`}>
+                                <div className={`${d.color} p-2.5 rounded-none text-white shadow-sm`}>
                                   <IconComponent className="w-5 h-5" />
                                 </div>
-                                <h3 className="font-extrabold text-[#111827] text-base">{d.name}</h3>
+                                <h3 className="font-extrabold text-[#001135] text-base">{d.name}</h3>
                               </div>
 
                               <div className="space-y-2">
@@ -4415,7 +4415,7 @@ export default function OasisWorkplace() {
                                 </div>
                               </div>
 
-                              <div className="grid grid-cols-2 gap-4 pt-2 text-xs border-t border-[#E5E7EB]">
+                              <div className="grid grid-cols-2 gap-4 pt-2 text-xs border-t border-[#CBD5E1]">
                                 <div>
                                   <span className="text-[10px] uppercase font-bold text-[#6B7280] block">Assets</span>
                                   <span className="font-black text-slate-700">{formatINR(deptAssetCost)}</span>
@@ -4427,10 +4427,10 @@ export default function OasisWorkplace() {
                               </div>
                             </div>
 
-                            <div className="p-4 bg-[#F9FAFB] border-t border-[#E5E7EB] flex">
+                            <div className="p-4 bg-[#F2F4F7] border-t border-[#CBD5E1] flex">
                               <button
                                 onClick={() => { setSelectedDeptWorkspace(d.name); setDeptSubTab('tasks') }}
-                                className={`w-full py-2.5 rounded-xl text-xs font-bold text-white shadow-sm flex items-center justify-center gap-1.5 transition-all cursor-pointer ${d.color} hover:brightness-95`}
+                                className={`w-full py-2.5 rounded-none text-xs font-bold text-white shadow-sm flex items-center justify-center gap-1.5 transition-all cursor-pointer ${d.color} hover:brightness-95`}
                               >
                                 Enter Workspace <ChevronRight className="w-4 h-4" />
                               </button>
@@ -4458,17 +4458,17 @@ export default function OasisWorkplace() {
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                           <button
                             onClick={() => setSelectedDeptWorkspace(null)}
-                            className="bg-white hover:bg-[#F9FAFB] border border-[#E5E7EB] text-slate-600 font-bold text-xs px-3.5 py-2 rounded-xl flex items-center gap-1.5 transition-all shadow-sm max-w-max cursor-pointer"
+                            className="bg-white hover:bg-[#F2F4F7] border border-[#CBD5E1] text-slate-600 font-bold text-xs px-3.5 py-2 rounded-none flex items-center gap-1.5 transition-all shadow-sm max-w-max cursor-pointer"
                           >
                             <ChevronLeft className="w-4 h-4" /> Back to Boards
                           </button>
 
                           <div className="flex items-center gap-3">
-                            <div className={`${deptInfo.color} p-2 rounded-xl text-white`}>
+                            <div className={`${deptInfo.color} p-2 rounded-none text-white`}>
                               <IconComponent className="w-5 h-5" />
                             </div>
                             <div>
-                              <h2 className="text-xl font-black text-[#111827] tracking-tight">{selectedDeptWorkspace} Workspace</h2>
+                              <h2 className="text-xl font-black text-[#001135] tracking-tight">{selectedDeptWorkspace} Workspace</h2>
                               <p className="text-xs text-[#6B7280]">Autonomous department operations terminal</p>
                             </div>
                           </div>
@@ -4476,42 +4476,42 @@ export default function OasisWorkplace() {
 
                         {/* Mini Dashboard Metrics */}
                         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                          <div className="bg-white border border-[#E5E7EB] rounded-[12px] p-4 shadow-sm flex items-center justify-between">
+                          <div className="bg-white border border-[#CBD5E1] rounded-none p-4 shadow-sm flex items-center justify-between">
                             <div>
                               <span className="text-[10px] font-bold text-[#6B7280] uppercase tracking-wider block">Tasks Completed</span>
-                              <span className="text-lg font-black text-[#111827] block mt-1">{completedTasks} / {deptTasks.length}</span>
+                              <span className="text-lg font-black text-[#001135] block mt-1">{completedTasks} / {deptTasks.length}</span>
                               <span className="text-[10px] text-[#6B7280] font-semibold block">{completionRate}% Completion Rate</span>
                             </div>
-                            <div className={`p-2.5 rounded-xl ${deptInfo.color} bg-opacity-10 text-slate-700`}>
-                              <CheckCircle2 className="w-6 h-6 text-[#3B82F6]" />
+                            <div className={`p-2.5 rounded-none ${deptInfo.color} bg-opacity-10 text-slate-700`}>
+                              <CheckCircle2 className="w-6 h-6 text-[#124191]" />
                             </div>
                           </div>
 
-                          <div className="bg-white border border-[#E5E7EB] rounded-[12px] p-4 shadow-sm flex items-center justify-between">
+                          <div className="bg-white border border-[#CBD5E1] rounded-none p-4 shadow-sm flex items-center justify-between">
                             <div>
                               <span className="text-[10px] font-bold text-[#6B7280] uppercase tracking-wider block">Capital Valuation</span>
-                              <span className="text-lg font-black text-[#111827] block mt-1">{formatINR(deptAssetCost)}</span>
+                              <span className="text-lg font-black text-[#001135] block mt-1">{formatINR(deptAssetCost)}</span>
                               <span className="text-[10px] text-[#6B7280] font-semibold block">Infrastructural Value</span>
                             </div>
-                            <div className="p-2.5 rounded-xl bg-teal-50 text-teal-700">
+                            <div className="p-2.5 rounded-none bg-teal-50 text-teal-700">
                               <Package className="w-6 h-6" />
                             </div>
                           </div>
 
-                          <div className="bg-white border border-[#E5E7EB] rounded-[12px] p-4 shadow-sm flex items-center justify-between">
+                          <div className="bg-white border border-[#CBD5E1] rounded-none p-4 shadow-sm flex items-center justify-between">
                             <div>
                               <span className="text-[10px] font-bold text-[#6B7280] uppercase tracking-wider block">Notices Feed</span>
-                              <span className="text-lg font-black text-[#111827] block mt-1">{annCount} Broadcasts</span>
+                              <span className="text-lg font-black text-[#001135] block mt-1">{annCount} Broadcasts</span>
                               <span className="text-[10px] text-[#6B7280] font-semibold block">Team Communications</span>
                             </div>
-                            <div className="p-2.5 rounded-xl bg-orange-50 text-orange-600">
+                            <div className="p-2.5 rounded-none bg-orange-50 text-orange-600">
                               <Megaphone className="w-6 h-6" />
                             </div>
                           </div>
                         </div>
 
                         {/* Workspace Navigation Tabs */}
-                        <div className="flex border-b border-[#E5E7EB] gap-1.5 pt-2">
+                        <div className="flex border-b border-[#CBD5E1] gap-1.5 pt-2">
                           {[
                             { id: 'tasks', label: 'Kanban Tasks', icon: ClipboardList },
                             { id: 'assets', label: 'Asset Ledger', icon: Package },
@@ -4524,8 +4524,8 @@ export default function OasisWorkplace() {
                                 key={tab.id}
                                 onClick={() => setDeptSubTab(tab.id as any)}
                                 className={`px-4.5 py-3 border-b-2 text-xs font-bold transition-all flex items-center gap-2 cursor-pointer ${isTabActive
-                                  ? 'border-indigo-600 text-[#2563EB] bg-[#EFF6FF]'
-                                  : 'border-transparent text-[#6B7280] hover:text-slate-700 hover:bg-[#F9FAFB]'
+                                  ? 'border-indigo-600 text-[#0c2d6b] bg-[#EEF2F8]'
+                                  : 'border-transparent text-[#6B7280] hover:text-slate-700 hover:bg-[#F2F4F7]'
                                   }`}
                               >
                                 <TabIcon className="w-4 h-4" />
@@ -4541,10 +4541,10 @@ export default function OasisWorkplace() {
                           {deptSubTab === 'tasks' && (
                             <div className="space-y-6">
                               <div className="flex justify-between items-center">
-                                <h3 className="text-sm font-extrabold text-[#111827] uppercase tracking-wider">Department Kanban</h3>
+                                <h3 className="text-sm font-extrabold text-[#001135] uppercase tracking-wider">Department Kanban</h3>
                                 <button
                                   onClick={() => openAddTaskModal(selectedDeptWorkspace)}
-                                  className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all shadow-sm"
+                                  className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all shadow-sm"
                                 >
                                   <PlusCircle className="w-3.5 h-3.5" /> New Task
                                 </button>
@@ -4557,7 +4557,7 @@ export default function OasisWorkplace() {
                                   { title: 'Completed', status: 'completed', color: 'bg-emerald-100', textColor: 'text-[#10B981]' }
                                 ].map(column => (
                                   <div key={column.status} className="space-y-4">
-                                    <div className={`${column.color} rounded-xl px-4 py-2.5 flex justify-between items-center`}>
+                                    <div className={`${column.color} rounded-none px-4 py-2.5 flex justify-between items-center`}>
                                       <span className={`text-xs font-black uppercase tracking-wider ${column.textColor}`}>{column.title}</span>
                                       <span className="text-[10px] font-bold bg-white/50 px-2 py-0.5 rounded-full">
                                         {column.count}
@@ -4565,7 +4565,7 @@ export default function OasisWorkplace() {
                                     </div>
                                     <div className="space-y-3">
                                       {deptTasks.filter(t => t.status === column.status).length === 0 ? (
-                                        <div className="text-center py-8 bg-[#F9FAFB] rounded-xl border border-dashed border-[#E5E7EB] text-[#6B7280] text-xs">
+                                        <div className="text-center py-8 bg-[#F2F4F7] rounded-none border border-dashed border-[#CBD5E1] text-[#6B7280] text-xs">
                                           No tasks in {column.title}
                                         </div>
                                       ) : (
@@ -4574,11 +4574,11 @@ export default function OasisWorkplace() {
                                             key={task.id}
                                             initial={{ opacity: 0, y: 10 }}
                                             animate={{ opacity: 1, y: 0 }}
-                                            className="bg-white p-4 rounded-xl border border-[#E5E7EB] shadow-sm hover:shadow-md transition-all group"
+                                            className="bg-white p-4 rounded-none border border-[#CBD5E1] shadow-sm hover:shadow-md transition-all group"
                                           >
                                             <div className="flex justify-between items-start gap-2">
                                               <div className="flex-1 min-w-0">
-                                                <span className="font-bold text-[#111827] text-sm block truncate">{task.title}</span>
+                                                <span className="font-bold text-[#001135] text-sm block truncate">{task.title}</span>
                                               </div>
                                               <div className="flex gap-1.5 items-center">
                                                 <span className={`text-[8px] font-black uppercase px-2 py-0.5 rounded shrink-0 ${task.priority === 'high' ? 'bg-rose-100 text-[#EF4444]' :
@@ -4587,7 +4587,7 @@ export default function OasisWorkplace() {
                                                   {task.priority}
                                                 </span>
                                                 {task.maxPoints > 0 && (
-                                                  <span className="text-[8px] font-black uppercase px-2 py-0.5 rounded shrink-0 bg-indigo-100 text-[#2563EB] border border-[#BFDBFE]">
+                                                  <span className="text-[8px] font-black uppercase px-2 py-0.5 rounded shrink-0 bg-indigo-100 text-[#0c2d6b] border border-[#BFDBFE]">
                                                     {task.maxPoints} PT
                                                   </span>
                                                 )}
@@ -4605,11 +4605,11 @@ export default function OasisWorkplace() {
                                             </div>
                                             <p className="text-[11px] text-[#6B7280] mt-2 line-clamp-3">{task.description}</p>
                                             {(task.attachments || task.notes || task.remarks) && (
-                                              <div className="mt-2.5 space-y-1.5 border-t border-[#E5E7EB] pt-2.5">
+                                              <div className="mt-2.5 space-y-1.5 border-t border-[#CBD5E1] pt-2.5">
                                                 {task.attachments && (
                                                   <div className="text-[10px]">
                                                     <span className="font-bold text-[#6B7280] block mb-0.5">Attachments:</span>
-                                                    <a href={task.attachments.startsWith('http') ? task.attachments : `https://${task.attachments}`} target="_blank" rel="noopener noreferrer" className="text-[#3B82F6] hover:underline break-all block max-w-full truncate">{task.attachments}</a>
+                                                    <a href={task.attachments.startsWith('http') ? task.attachments : `https://${task.attachments}`} target="_blank" rel="noopener noreferrer" className="text-[#124191] hover:underline break-all block max-w-full truncate">{task.attachments}</a>
                                                   </div>
                                                 )}
                                                 {task.notes && (
@@ -4626,10 +4626,10 @@ export default function OasisWorkplace() {
                                                 )}
                                               </div>
                                             )}
-                                            <div className="flex justify-between items-center text-[9px] text-[#6B7280] border-t border-[#E5E7EB] pt-2.5 mt-2.5">
+                                            <div className="flex justify-between items-center text-[9px] text-[#6B7280] border-t border-[#CBD5E1] pt-2.5 mt-2.5">
                                               <span>Due: {task.dueDate}</span>
                                             </div>
-                                            <div className="flex flex-wrap gap-2 mt-2 pt-2 border-t border-[#E5E7EB]">
+                                            <div className="flex flex-wrap gap-2 mt-2 pt-2 border-t border-[#CBD5E1]">
                                               {column.status === 'todo' && (
                                                 <button onClick={() => handleUpdateTaskStatus(task.id, 'in_progress')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#FFFBEB] text-[#F59E0B] border border-amber-100 rounded-lg text-[9px] font-bold hover:bg-amber-100 transition-all text-center">
                                                   Start Progress
@@ -4637,7 +4637,7 @@ export default function OasisWorkplace() {
                                               )}
                                               {column.status === 'in_progress' && (
                                                 <>
-                                                  <button onClick={() => handleUpdateTaskStatus(task.id, 'todo')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#F9FAFB] text-slate-600 border border-[#E5E7EB] rounded-lg text-[9px] font-bold hover:bg-[#F3F4F6] transition-all text-center">
+                                                  <button onClick={() => handleUpdateTaskStatus(task.id, 'todo')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#F2F4F7] text-slate-600 border border-[#CBD5E1] rounded-lg text-[9px] font-bold hover:bg-[#F3F4F6] transition-all text-center">
                                                     Revert to To Do
                                                   </button>
                                                   <button onClick={() => handleUpdateTaskStatus(task.id, 'completed')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#ECFDF5] text-[#10B981] border border-emerald-100 rounded-lg text-[9px] font-bold hover:bg-emerald-100 transition-all text-center">
@@ -4647,24 +4647,24 @@ export default function OasisWorkplace() {
                                               )}
                                               {column.status === 'completed' && (
                                                 <>
-                                                  <button onClick={() => handleUpdateTaskStatus(task.id, 'in_progress')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#F9FAFB] text-slate-600 border border-[#E5E7EB] rounded-lg text-[9px] font-bold hover:bg-[#F3F4F6] transition-all text-center">
+                                                  <button onClick={() => handleUpdateTaskStatus(task.id, 'in_progress')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#F2F4F7] text-slate-600 border border-[#CBD5E1] rounded-lg text-[9px] font-bold hover:bg-[#F3F4F6] transition-all text-center">
                                                     Reopen Task
                                                   </button>
                                                   {role === 'admin' && !task.verified && (
-                                                    <button onClick={() => setAwardingPointsTask(task)} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#EFF6FF] text-[#2563EB] border border-[#BFDBFE] rounded-lg text-[9px] font-bold hover:bg-indigo-100 transition-all text-center">
+                                                    <button onClick={() => setAwardingPointsTask(task)} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#EEF2F8] text-[#0c2d6b] border border-[#BFDBFE] rounded-lg text-[9px] font-bold hover:bg-indigo-100 transition-all text-center">
                                                       Verify & Award
                                                     </button>
                                                   )}
                                                 </>
                                               )}
                                             </div>
-                                            <div className="flex items-center justify-between mt-4 border-t border-[#E5E7EB] pt-3">
+                                            <div className="flex items-center justify-between mt-4 border-t border-[#CBD5E1] pt-3">
                                               <div className="flex items-center gap-1.5 text-[9px] font-bold text-[#6B7280] uppercase tracking-wider">
                                                 <UserCheck className="w-3.5 h-3.5 text-indigo-400" />
                                                 <span>Assignee: <span className="font-semibold text-slate-600 truncate max-w-[120px] inline-block align-bottom">{task.assignee === 'ALL' ? 'Whole Department' : (task.assignee ? task.assignee.split(',').join(', ') : 'Unassigned')}</span></span>
                                               </div>
                                               <div className="flex gap-2">
-                                                <button onClick={() => openEditTaskModal(task)} className="p-1.5 text-[#6B7280] hover:text-[#3B82F6] hover:bg-[#EFF6FF] rounded-lg transition-colors"><PenTool className="w-3.5 h-3.5" /></button>
+                                                <button onClick={() => openEditTaskModal(task)} className="p-1.5 text-[#6B7280] hover:text-[#124191] hover:bg-[#EEF2F8] rounded-lg transition-colors"><PenTool className="w-3.5 h-3.5" /></button>
                                                 {role === 'admin' && (
                                                   <button onClick={() => setDeleteConfirm({ type: 'tasks', id: task.id, name: task.title })} className="p-1.5 text-[#6B7280] hover:text-[#EF4444] hover:bg-[#FEF2F2] rounded-lg transition-colors"><Trash2 className="w-3.5 h-3.5" /></button>
                                                 )}
@@ -4684,20 +4684,20 @@ export default function OasisWorkplace() {
                           {deptSubTab === 'assets' && (
                             <div className="space-y-6">
                               <div className="flex justify-between items-center">
-                                <h3 className="text-sm font-extrabold text-[#111827] uppercase tracking-wider">Asset Registry</h3>
+                                <h3 className="text-sm font-extrabold text-[#001135] uppercase tracking-wider">Asset Registry</h3>
                                 <button
                                   onClick={() => openAddAssetModal(selectedDeptWorkspace)}
-                                  className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all shadow-sm"
+                                  className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all shadow-sm"
                                 >
                                   <PlusCircle className="w-3.5 h-3.5" /> Add Asset
                                 </button>
                               </div>
 
-                              <div className="bg-white rounded-xl border border-[#E5E7EB] overflow-hidden shadow-sm">
+                              <div className="bg-white rounded-none border border-[#CBD5E1] overflow-hidden shadow-sm">
                                 <div className="overflow-x-auto">
                                   <Table className="w-full text-left border-collapse text-xs">
                                     <TableHeader>
-                                      <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider font-semibold">
+                                      <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider font-semibold">
                                         <TableHead className="py-3 px-4 font-bold">Asset Name</TableHead>
                                         <TableHead className="py-3 px-4 text-center font-bold">Qty</TableHead>
                                         <TableHead className="py-3 px-4 text-right font-bold">Unit Cost</TableHead>
@@ -4713,11 +4713,11 @@ export default function OasisWorkplace() {
                                         </TableRow>
                                       ) : (
                                         dbAssets.filter(a => a.department === selectedDeptWorkspace).map(asset => (
-                                          <TableRow key={asset.id} className="hover:bg-[#EFF6FF] transition-all group">
-                                            <TableCell className="py-3 px-4 font-bold text-[#111827]">{asset.name}</TableCell>
+                                          <TableRow key={asset.id} className="hover:bg-[#EEF2F8] transition-all group">
+                                            <TableCell className="py-3 px-4 font-bold text-[#001135]">{asset.name}</TableCell>
                                             <TableCell className="py-3 px-4 text-center font-bold">{asset.quantity}</TableCell>
                                             <TableCell className="py-3 px-4 text-right font-bold text-slate-700">{formatINR(asset.cost)}</TableCell>
-                                            <TableCell className="py-3 px-4 text-right font-bold text-[#3B82F6]">{formatINR(asset.quantity * asset.cost)}</TableCell>
+                                            <TableCell className="py-3 px-4 text-right font-bold text-[#124191]">{formatINR(asset.quantity * asset.cost)}</TableCell>
                                             <TableCell className="py-3 px-4 text-center">
                                               <span className={`inline-block px-2 py-0.5 rounded-full text-[9px] font-bold ${asset.status === 'acquired' ? 'bg-[#ECFDF5] text-[#10B981] border border-emerald-100' :
                                                 asset.status === 'ordered' ? 'bg-sky-50 text-sky-700 border border-sky-100' :
@@ -4730,13 +4730,13 @@ export default function OasisWorkplace() {
                                               <div className="flex items-center justify-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
                                                 <button
                                                   onClick={() => openEditAssetModal(asset)}
-                                                  className="p-1.5 bg-white border border-[#E5E7EB] text-slate-600 hover:bg-[#EFF6FF] hover:border-indigo-300 rounded-lg transition-all"
+                                                  className="p-1.5 bg-white border border-[#CBD5E1] text-slate-600 hover:bg-[#EEF2F8] hover:border-indigo-300 rounded-lg transition-all"
                                                 >
                                                   <Edit2 className="w-3.5 h-3.5" />
                                                 </button>
                                                 <button
                                                   onClick={() => handleDeleteAsset(asset.id, asset.name)}
-                                                  className="p-1.5 bg-white border border-[#E5E7EB] text-[#6B7280] hover:bg-[#FEF2F2] hover:border-rose-200 hover:text-[#EF4444] rounded-lg transition-all"
+                                                  className="p-1.5 bg-white border border-[#CBD5E1] text-[#6B7280] hover:bg-[#FEF2F2] hover:border-rose-200 hover:text-[#EF4444] rounded-lg transition-all"
                                                 >
                                                   <Trash2 className="w-3.5 h-3.5" />
                                                 </button>
@@ -4756,10 +4756,10 @@ export default function OasisWorkplace() {
                           {deptSubTab === 'bulletins' && (
                             <div className="space-y-6">
                               <div className="flex justify-between items-center">
-                                <h3 className="text-sm font-extrabold text-[#111827] uppercase tracking-wider">Broadcast bulletins</h3>
+                                <h3 className="text-sm font-extrabold text-[#001135] uppercase tracking-wider">Broadcast bulletins</h3>
                                 <button
                                   onClick={() => openAddAnnouncementModal(selectedDeptWorkspace)}
-                                  className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all shadow-sm"
+                                  className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all shadow-sm"
                                 >
                                   <PlusCircle className="w-3.5 h-3.5" /> New Broadcast
                                 </button>
@@ -4767,7 +4767,7 @@ export default function OasisWorkplace() {
 
                               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                                 {dbAnnouncements.filter(a => a.department === selectedDeptWorkspace).length === 0 ? (
-                                  <div className="col-span-2 bg-white rounded-xl border border-[#E5E7EB] py-12 text-center text-[#6B7280]">
+                                  <div className="col-span-2 bg-white rounded-none border border-[#CBD5E1] py-12 text-center text-[#6B7280]">
                                     <Bell className="w-12 h-12 mx-auto mb-3 text-slate-300" />
                                     No broadcasts published in this department feed.
                                   </div>
@@ -4777,16 +4777,16 @@ export default function OasisWorkplace() {
                                       key={ann.id}
                                       initial={{ opacity: 0, scale: 0.95 }}
                                       animate={{ opacity: 1, scale: 1 }}
-                                      className="bg-white p-5 rounded-xl border border-[#E5E7EB] shadow-sm hover:shadow-md transition-all group animate-fade-in"
+                                      className="bg-white p-5 rounded-none border border-[#CBD5E1] shadow-sm hover:shadow-md transition-all group animate-fade-in"
                                     >
                                       <div className="flex justify-between items-start">
                                         <div className="flex items-center gap-2">
                                           {ann.isPinned && <Star className="w-4 h-4 text-amber-500 fill-amber-500" />}
-                                          <h4 className="font-bold text-[#111827]">{ann.title}</h4>
+                                          <h4 className="font-bold text-[#001135]">{ann.title}</h4>
                                         </div>
                                       </div>
                                       <p className="text-xs text-slate-600 mt-3 leading-relaxed">{ann.content}</p>
-                                      <div className="flex justify-between items-center mt-4 pt-3 border-t border-[#E5E7EB]">
+                                      <div className="flex justify-between items-center mt-4 pt-3 border-t border-[#CBD5E1]">
                                         <span className="text-[9px] text-[#6B7280]">by {ann.createdBy?.split('@')[0]}</span>
                                         <div className="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
                                           <button
@@ -4831,7 +4831,7 @@ export default function OasisWorkplace() {
                     <select
                       value={selectedDeptFilter}
                       onChange={(e) => setSelectedDeptFilter(e.target.value)}
-                      className="bg-white border border-[#E5E7EB] rounded-xl px-3 py-2 text-sm font-semibold cursor-pointer outline-none"
+                      className="bg-white border border-[#CBD5E1] rounded-none px-3 py-2 text-sm font-semibold cursor-pointer outline-none"
                     >
                       {DEPARTMENTS.map(d => (
                         <option key={d.name} value={d.name}>{d.name}</option>
@@ -4844,18 +4844,18 @@ export default function OasisWorkplace() {
                         placeholder="Search tasks..."
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
-                        className="pl-9 pr-4 py-2 bg-white border border-[#E5E7EB] rounded-xl text-sm outline-none focus:border-[#3B82F6] w-48 font-medium"
+                        className="pl-9 pr-4 py-2 bg-white border border-[#CBD5E1] rounded-none text-sm outline-none focus:border-[#124191] w-48 font-medium"
                       />
                     </div>
                   </div>
                   <div className="flex items-center gap-2">
-                    <label className="bg-white border border-[#BFDBFE] hover:bg-[#EFF6FF] text-[#2563EB] font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all shadow-sm cursor-pointer">
+                    <label className="bg-white border border-[#BFDBFE] hover:bg-[#EEF2F8] text-[#0c2d6b] font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all shadow-sm cursor-pointer">
                       <Upload className="w-3.5 h-3.5" /> Import CSV
                       <input type="file" accept=".csv" className="hidden" onChange={handleImportTasksCsv} />
                     </label>
                     <button
                       onClick={() => openAddTaskModal(selectedDeptFilter !== 'All Departments' ? selectedDeptFilter : 'Business Relations & Corporate Strategy')}
-                      className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all shadow-sm"
+                      className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all shadow-sm"
                     >
                       <PlusCircle className="w-3.5 h-3.5" /> New Task
                     </button>
@@ -4869,26 +4869,26 @@ export default function OasisWorkplace() {
                     { title: 'Completed', status: 'completed', color: 'bg-emerald-100', textColor: 'text-[#10B981]' }
                   ].map(column => (
                     <div key={column.status} className="space-y-4">
-                      <div className={`${column.color} rounded-xl px-4 py-2.5 flex justify-between items-center`}>
+                      <div className={`${column.color} rounded-none px-4 py-2.5 flex justify-between items-center`}>
                         <span className={`text-xs font-black uppercase tracking-wider ${column.textColor}`}>{column.title}</span>
                         <span className="text-[10px] font-bold bg-white/50 px-2 py-0.5 rounded-full">
                           {filteredTasks.filter(t => t.status === column.status).length}
                         </span>
                       </div>
-                      <div className="space-y-3 min-h-[100px] transition-colors rounded-xl">
+                      <div className="space-y-3 min-h-[100px] transition-colors rounded-none">
                         {filteredTasks.filter(t => t.status === column.status).length === 0 ? (
-                          <div className="text-center py-8 bg-[#F9FAFB] rounded-xl border border-dashed border-[#E5E7EB] text-[#6B7280] text-xs">
+                          <div className="text-center py-8 bg-[#F2F4F7] rounded-none border border-dashed border-[#CBD5E1] text-[#6B7280] text-xs">
                             No tasks
                           </div>
                         ) : (
                           filteredTasks.filter(t => t.status === column.status).map(task => (
                             <div
                               key={task.id}
-                              className="bg-white p-4 rounded-xl border border-[#E5E7EB] shadow-sm hover:shadow-md transition-all group animate-in fade-in slide-in-from-bottom-2 duration-300 relative"
+                              className="bg-white p-4 rounded-none border border-[#CBD5E1] shadow-sm hover:shadow-md transition-all group animate-in fade-in slide-in-from-bottom-2 duration-300 relative"
                             >
                               <div className="flex justify-between items-start gap-2">
                                 <div className="flex-1 min-w-0">
-                                  <span className="font-bold text-[#111827] text-sm block truncate">{task.title}</span>
+                                  <span className="font-bold text-[#001135] text-sm block truncate">{task.title}</span>
                                   <span className="text-[9px] bg-[#F3F4F6] text-slate-600 px-1.5 py-0.5 rounded font-bold uppercase mt-1 inline-block">{task.department}</span>
                                 </div>
                                 <div className="flex gap-1.5 items-center">
@@ -4898,7 +4898,7 @@ export default function OasisWorkplace() {
                                     {task.priority}
                                   </span>
                                   {task.maxPoints > 0 && (
-                                    <span className="text-[8px] font-black uppercase px-2 py-0.5 rounded shrink-0 bg-indigo-100 text-[#2563EB] border border-[#BFDBFE]">
+                                    <span className="text-[8px] font-black uppercase px-2 py-0.5 rounded shrink-0 bg-indigo-100 text-[#0c2d6b] border border-[#BFDBFE]">
                                       {task.maxPoints} PT
                                     </span>
                                   )}
@@ -4916,11 +4916,11 @@ export default function OasisWorkplace() {
                               </div>
                               <p className="text-[11px] text-[#6B7280] mt-2 line-clamp-3">{task.description}</p>
                               {(task.attachments || task.notes || task.remarks) && (
-                                <div className="mt-2.5 space-y-1.5 border-t border-[#E5E7EB] pt-2.5">
+                                <div className="mt-2.5 space-y-1.5 border-t border-[#CBD5E1] pt-2.5">
                                   {task.attachments && (
                                     <div className="text-[10px]">
                                       <span className="font-bold text-[#6B7280] block mb-0.5">Attachments:</span>
-                                      <a href={task.attachments.startsWith('http') ? task.attachments : `https://${task.attachments}`} target="_blank" rel="noopener noreferrer" className="text-[#3B82F6] hover:underline break-all block max-w-full truncate">{task.attachments}</a>
+                                      <a href={task.attachments.startsWith('http') ? task.attachments : `https://${task.attachments}`} target="_blank" rel="noopener noreferrer" className="text-[#124191] hover:underline break-all block max-w-full truncate">{task.attachments}</a>
                                     </div>
                                   )}
                                   {task.notes && (
@@ -4937,10 +4937,10 @@ export default function OasisWorkplace() {
                                   )}
                                 </div>
                               )}
-                              <div className="flex justify-between items-center text-[9px] text-[#6B7280] border-t border-[#E5E7EB] pt-2.5 mt-2.5">
+                              <div className="flex justify-between items-center text-[9px] text-[#6B7280] border-t border-[#CBD5E1] pt-2.5 mt-2.5">
                                 <span>Due: {task.dueDate}</span>
                               </div>
-                              <div className="flex flex-wrap gap-2 mt-2 pt-2 border-t border-[#E5E7EB]">
+                              <div className="flex flex-wrap gap-2 mt-2 pt-2 border-t border-[#CBD5E1]">
                                 {column.status === 'todo' && (
                                   <button onClick={() => handleUpdateTaskStatus(task.id, 'in_progress')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#FFFBEB] text-[#F59E0B] border border-amber-100 rounded-lg text-[9px] font-bold hover:bg-amber-100 transition-all text-center">
                                     Start Progress
@@ -4948,7 +4948,7 @@ export default function OasisWorkplace() {
                                 )}
                                 {column.status === 'in_progress' && (
                                   <>
-                                    <button onClick={() => handleUpdateTaskStatus(task.id, 'todo')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#F9FAFB] text-slate-600 border border-[#E5E7EB] rounded-lg text-[9px] font-bold hover:bg-[#F3F4F6] transition-all text-center">
+                                    <button onClick={() => handleUpdateTaskStatus(task.id, 'todo')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#F2F4F7] text-slate-600 border border-[#CBD5E1] rounded-lg text-[9px] font-bold hover:bg-[#F3F4F6] transition-all text-center">
                                       Revert to To Do
                                     </button>
                                     <button onClick={() => handleUpdateTaskStatus(task.id, 'completed')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#ECFDF5] text-[#10B981] border border-emerald-100 rounded-lg text-[9px] font-bold hover:bg-emerald-100 transition-all text-center">
@@ -4958,29 +4958,29 @@ export default function OasisWorkplace() {
                                 )}
                                 {column.status === 'completed' && (
                                   <>
-                                    <button onClick={() => handleUpdateTaskStatus(task.id, 'in_progress')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#F9FAFB] text-slate-600 border border-[#E5E7EB] rounded-lg text-[9px] font-bold hover:bg-[#F3F4F6] transition-all text-center">
+                                    <button onClick={() => handleUpdateTaskStatus(task.id, 'in_progress')} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#F2F4F7] text-slate-600 border border-[#CBD5E1] rounded-lg text-[9px] font-bold hover:bg-[#F3F4F6] transition-all text-center">
                                       Reopen Task
                                     </button>
                                     {role === 'admin' && !task.verified && (
-                                      <button onClick={() => setAwardingPointsTask(task)} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#EFF6FF] text-[#2563EB] border border-[#BFDBFE] rounded-lg text-[9px] font-bold hover:bg-indigo-100 transition-all text-center">
+                                      <button onClick={() => setAwardingPointsTask(task)} className="flex-1 min-w-[70px] px-2.5 py-1.5 bg-[#EEF2F8] text-[#0c2d6b] border border-[#BFDBFE] rounded-lg text-[9px] font-bold hover:bg-indigo-100 transition-all text-center">
                                         Verify & Award
                                       </button>
                                     )}
                                   </>
                                 )}
                               </div>
-                              <div className="flex items-center justify-between mt-4 border-t border-[#E5E7EB] pt-3">
+                              <div className="flex items-center justify-between mt-4 border-t border-[#CBD5E1] pt-3">
                                 <div className="flex items-center gap-1.5 text-[9px] font-bold text-[#6B7280] uppercase tracking-wider">
                                   <UserCheck className="w-3.5 h-3.5 text-indigo-400" />
                                   <span>Assignee: <span className="font-semibold text-slate-600 truncate max-w-[120px] inline-block align-bottom">{task.assignee === 'ALL' ? 'Whole Department' : (task.assignee ? task.assignee.split(',').join(', ') : 'Unassigned')}</span></span>
                                 </div>
                                 <div className="flex gap-2">
-                                  <button onClick={() => openEditTaskModal(task)} className="p-1.5 text-[#6B7280] hover:text-[#3B82F6] hover:bg-[#EFF6FF] rounded-lg transition-colors"><PenTool className="w-3.5 h-3.5" /></button>
+                                  <button onClick={() => openEditTaskModal(task)} className="p-1.5 text-[#6B7280] hover:text-[#124191] hover:bg-[#EEF2F8] rounded-lg transition-colors"><PenTool className="w-3.5 h-3.5" /></button>
                                   {role === 'admin' && (
                                     <button onClick={() => setDeleteConfirm({ type: 'tasks', id: task.id, name: task.title })} className="p-1.5 text-[#6B7280] hover:text-[#EF4444] hover:bg-[#FEF2F2] rounded-lg transition-colors"><Trash2 className="w-3.5 h-3.5" /></button>
                                   )}
                                   {(!task.assignee || (task.assignee !== 'ALL' && !task.assignee.includes(','))) && (
-                                    <button onClick={() => claimLiveTask(task.id, task.assignee)} className={`px-2.5 py-1 border rounded-lg text-[9px] font-bold transition-all ${task.assignee === (user?.displayName || user?.email || 'Admin') ? 'bg-[#FEF2F2] text-[#EF4444] border-rose-100 hover:bg-rose-100' : 'bg-[#EFF6FF] text-[#2563EB] border-[#DBEAFE] hover:bg-indigo-100'}`}>
+                                    <button onClick={() => claimLiveTask(task.id, task.assignee)} className={`px-2.5 py-1 border rounded-lg text-[9px] font-bold transition-all ${task.assignee === (user?.displayName || user?.email || 'Admin') ? 'bg-[#FEF2F2] text-[#EF4444] border-rose-100 hover:bg-rose-100' : 'bg-[#EEF2F8] text-[#0c2d6b] border-[#DBEAFE] hover:bg-indigo-100'}`}>
                                       {task.assignee === (user?.displayName || user?.email || 'Admin') ? 'Unclaim' : 'Claim Task'}
                                     </button>
                                   )}
@@ -5010,7 +5010,7 @@ export default function OasisWorkplace() {
                     <select
                       value={selectedDeptFilter}
                       onChange={(e) => setSelectedDeptFilter(e.target.value)}
-                      className="bg-white border border-[#E5E7EB] rounded-xl px-3 py-2 text-sm font-semibold cursor-pointer outline-none"
+                      className="bg-white border border-[#CBD5E1] rounded-none px-3 py-2 text-sm font-semibold cursor-pointer outline-none"
                     >
                       {DEPARTMENTS.map(d => (
                         <option key={d.name} value={d.name}>{d.name}</option>
@@ -5023,23 +5023,23 @@ export default function OasisWorkplace() {
                         placeholder="Search assets..."
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
-                        className="pl-9 pr-4 py-2 bg-white border border-[#E5E7EB] rounded-xl text-sm outline-none focus:border-[#3B82F6] w-48 font-medium"
+                        className="pl-9 pr-4 py-2 bg-white border border-[#CBD5E1] rounded-none text-sm outline-none focus:border-[#124191] w-48 font-medium"
                       />
                     </div>
                   </div>
                   <button
                     onClick={() => openAddAssetModal(selectedDeptFilter !== 'All Departments' ? selectedDeptFilter : 'Business Relations & Corporate Strategy')}
-                    className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all shadow-sm"
+                    className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all shadow-sm"
                   >
                     <PlusCircle className="w-3.5 h-3.5" /> Add Asset
                   </button>
                 </div>
 
-                <div className="bg-white rounded-xl border border-[#E5E7EB] overflow-hidden shadow-sm">
+                <div className="bg-white rounded-none border border-[#CBD5E1] overflow-hidden shadow-sm">
                   <div className="overflow-x-auto">
                     <Table className="w-full text-left border-collapse text-xs">
                       <TableHeader>
-                        <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider font-semibold">
+                        <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider font-semibold">
                           <TableHead className="py-3 px-4 font-bold">Asset Name</TableHead>
                           <TableHead className="py-3 px-4 font-bold">Department</TableHead>
                           <TableHead className="py-3 px-4 text-center font-bold">Qty</TableHead>
@@ -5056,12 +5056,12 @@ export default function OasisWorkplace() {
                           </TableRow>
                         ) : (
                           filteredAssets.map(asset => (
-                            <TableRow key={asset.id} className="hover:bg-[#EFF6FF] transition-all group">
-                              <TableCell className="py-3 px-4 font-bold text-[#111827]">{asset.name}</TableCell>
+                            <TableRow key={asset.id} className="hover:bg-[#EEF2F8] transition-all group">
+                              <TableCell className="py-3 px-4 font-bold text-[#001135]">{asset.name}</TableCell>
                               <TableCell className="py-3 px-4 text-slate-600 font-semibold">{asset.department}</TableCell>
                               <TableCell className="py-3 px-4 text-center font-bold">{asset.quantity}</TableCell>
                               <TableCell className="py-3 px-4 text-right font-bold text-slate-700">{formatINR(asset.cost)}</TableCell>
-                              <TableCell className="py-3 px-4 text-right font-bold text-[#3B82F6]">{formatINR(asset.quantity * asset.cost)}</TableCell>
+                              <TableCell className="py-3 px-4 text-right font-bold text-[#124191]">{formatINR(asset.quantity * asset.cost)}</TableCell>
                               <TableCell className="py-3 px-4 text-center">
                                 <span className={`inline-block px-2 py-0.5 rounded-full text-[9px] font-bold ${asset.status === 'acquired' ? 'bg-[#ECFDF5] text-[#10B981] border border-emerald-100' :
                                   asset.status === 'ordered' ? 'bg-sky-50 text-sky-700 border border-sky-100' :
@@ -5074,13 +5074,13 @@ export default function OasisWorkplace() {
                                 <div className="flex items-center justify-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
                                   <button
                                     onClick={() => openEditAssetModal(asset)}
-                                    className="p-1.5 bg-white border border-[#E5E7EB] text-slate-600 hover:bg-[#EFF6FF] hover:border-indigo-300 rounded-lg transition-all"
+                                    className="p-1.5 bg-white border border-[#CBD5E1] text-slate-600 hover:bg-[#EEF2F8] hover:border-indigo-300 rounded-lg transition-all"
                                   >
                                     <Edit2 className="w-3.5 h-3.5" />
                                   </button>
                                   <button
                                     onClick={() => handleDeleteAsset(asset.id, asset.name)}
-                                    className="p-1.5 bg-white border border-[#E5E7EB] text-[#6B7280] hover:bg-[#FEF2F2] hover:border-rose-200 hover:text-[#EF4444] rounded-lg transition-all"
+                                    className="p-1.5 bg-white border border-[#CBD5E1] text-[#6B7280] hover:bg-[#FEF2F2] hover:border-rose-200 hover:text-[#EF4444] rounded-lg transition-all"
                                   >
                                     <Trash2 className="w-3.5 h-3.5" />
                                   </button>
@@ -5104,12 +5104,12 @@ export default function OasisWorkplace() {
               >
                 <div className="flex justify-between items-center">
                   <div>
-                    <h2 className="text-xl font-bold text-[#111827] tracking-tight">Bulletin Board</h2>
+                    <h2 className="text-xl font-bold text-[#001135] tracking-tight">Bulletin Board</h2>
                     <p className="text-xs text-[#6B7280] mt-1">Broadcast announcements to the team</p>
                   </div>
                   <button
                     onClick={() => openAddAnnouncementModal(selectedDeptFilter !== 'All Departments' ? selectedDeptFilter : 'Business Relations & Corporate Strategy')}
-                    className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all shadow-sm"
+                    className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all shadow-sm"
                   >
                     <PlusCircle className="w-3.5 h-3.5" /> New Broadcast
                   </button>
@@ -5117,7 +5117,7 @@ export default function OasisWorkplace() {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {dbAnnouncements.length === 0 ? (
-                    <div className="col-span-2 bg-white rounded-xl border border-[#E5E7EB] py-12 text-center text-[#6B7280]">
+                    <div className="col-span-2 bg-white rounded-none border border-[#CBD5E1] py-12 text-center text-[#6B7280]">
                       <Bell className="w-12 h-12 mx-auto mb-3 text-slate-300" />
                       No announcements yet
                     </div>
@@ -5127,24 +5127,24 @@ export default function OasisWorkplace() {
                         key={ann.id}
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
-                        className="bg-white p-5 rounded-xl border border-[#E5E7EB] shadow-sm hover:shadow-md transition-all group"
+                        className="bg-white p-5 rounded-none border border-[#CBD5E1] shadow-sm hover:shadow-md transition-all group"
                       >
                         <div className="flex justify-between items-start">
                           <div className="flex items-center gap-2">
                             {ann.isPinned && <Star className="w-4 h-4 text-amber-500 fill-amber-500" />}
-                            <h4 className="font-bold text-[#111827]">{ann.title}</h4>
+                            <h4 className="font-bold text-[#001135]">{ann.title}</h4>
                           </div>
-                          <span className="text-[9px] bg-[#EFF6FF] text-[#3B82F6] px-2 py-0.5 rounded-full font-bold">
+                          <span className="text-[9px] bg-[#EEF2F8] text-[#124191] px-2 py-0.5 rounded-full font-bold">
                             {ann.department}
                           </span>
                         </div>
                         <p className="text-xs text-slate-600 mt-3 leading-relaxed">{ann.content}</p>
-                        <div className="flex justify-between items-center mt-4 pt-3 border-t border-[#E5E7EB]">
+                        <div className="flex justify-between items-center mt-4 pt-3 border-t border-[#CBD5E1]">
                           <span className="text-[9px] text-[#6B7280]">by {ann.createdBy?.split('@')[0]}</span>
                           <div className="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
                             <button
                               onClick={() => openEditAnnouncementModal(ann)}
-                              className="text-[#6B7280] hover:text-[#3B82F6] text-xs font-semibold"
+                              className="text-[#6B7280] hover:text-[#124191] text-xs font-semibold"
                             >
                               Edit
                             </button>
@@ -5173,22 +5173,22 @@ export default function OasisWorkplace() {
               >
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                   <div>
-                    <h2 className="text-xl font-bold text-[#111827] tracking-tight">Prize Payouts</h2>
+                    <h2 className="text-xl font-bold text-[#001135] tracking-tight">Prize Payouts</h2>
                     <p className="text-xs text-[#6B7280] mt-1">Process delegate awards and cash prizes</p>
                   </div>
                   <button
                     onClick={() => setShowPayoutModal(true)}
-                    className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all"
+                    className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all"
                   >
                     <Award className="w-3.5 h-3.5" /> New Payout
                   </button>
                 </div>
 
-                <div className="bg-white rounded-xl border border-[#E5E7EB] overflow-hidden shadow-sm">
+                <div className="bg-white rounded-none border border-[#CBD5E1] overflow-hidden shadow-sm">
                   <div className="overflow-x-auto">
                     <Table className="w-full text-left border-collapse text-sm">
                       <TableHeader>
-                        <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider">
+                        <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider">
                           <TableHead className="py-3 px-4">Recipient</TableHead>
                           <TableHead className="py-3 px-4">Award</TableHead>
                           <TableHead className="py-3 px-4 text-right">Amount</TableHead>
@@ -5204,9 +5204,9 @@ export default function OasisWorkplace() {
                           </TableRow>
                         ) : (
                           dbPayouts.map(p => (
-                            <TableRow key={p.id} className="hover:bg-[#F9FAFB] transition-all">
+                            <TableRow key={p.id} className="hover:bg-[#F2F4F7] transition-all">
                               <TableCell className="py-3 px-4">
-                                <span className="font-semibold text-[#111827]">{p.name}</span>
+                                <span className="font-semibold text-[#001135]">{p.name}</span>
                                 <span className="block text-[10px] text-[#6B7280]">{p.bankName}</span>
                               </TableCell>
                               <TableCell className="py-3 px-4 text-slate-600">{p.award}</TableCell>
@@ -5235,15 +5235,15 @@ export default function OasisWorkplace() {
                       initial={{ scale: 0.9, opacity: 0 }}
                       animate={{ scale: 1, opacity: 1 }}
                       exit={{ scale: 0.9, opacity: 0 }}
-                      className="bg-white rounded-[12px] p-6 max-w-md w-full shadow-2xl"
+                      className="bg-white rounded-none p-6 max-w-md w-full shadow-2xl"
                     >
                       <div className="flex justify-between items-center pb-4 border-b">
-                        <span className="text-sm font-bold text-[#111827]">Initiate Payout</span>
+                        <span className="text-sm font-bold text-[#001135]">Initiate Payout</span>
                         <button onClick={() => setShowPayoutModal(false)} className="text-[#6B7280] hover:text-slate-600">✕</button>
                       </div>
                       {payoutStatus !== 'idle' ? (
                         <div className="py-10 text-center">
-                          <Loader2 className="w-8 h-8 text-[#3B82F6] animate-spin mx-auto mb-3" />
+                          <Loader2 className="w-8 h-8 text-[#124191] animate-spin mx-auto mb-3" />
                           <p className="text-xs font-semibold text-slate-600">
                             {payoutStatus === 'verifying' ? 'Verifying bank details...' : 'Processing payment...'}
                           </p>
@@ -5255,7 +5255,7 @@ export default function OasisWorkplace() {
                             <select
                               value={payoutDelegateId}
                               onChange={(e) => setPayoutDelegateId(e.target.value)}
-                              className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                              className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                               required
                             >
                               <option value="">-- Select Recipient --</option>
@@ -5270,7 +5270,7 @@ export default function OasisWorkplace() {
                               <select
                                 value={payoutAward}
                                 onChange={(e) => setPayoutAward(e.target.value)}
-                                className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                                className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                               >
                                 <option>Best Delegate</option>
                                 <option>High Commendation</option>
@@ -5283,12 +5283,12 @@ export default function OasisWorkplace() {
                                 type="number"
                                 value={payoutAmount || ''}
                                 onChange={(e) => setPayoutAmount(Number(e.target.value))}
-                                className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                                className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                                 required
                               />
                             </div>
                           </div>
-                          <div className="bg-[#F9FAFB] rounded-xl p-3 space-y-2">
+                          <div className="bg-[#F2F4F7] rounded-none p-3 space-y-2">
                             <p className="text-[9px] font-bold text-[#6B7280] uppercase">Bank Details</p>
                             <div className="grid grid-cols-2 gap-2">
                               <input
@@ -5323,7 +5323,7 @@ export default function OasisWorkplace() {
                           </div>
                           <button
                             onClick={handleInitiatePayoutSim}
-                            className="w-full bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold py-2.5 rounded-xl transition-all"
+                            className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold py-2.5 rounded-none transition-all"
                           >
                             Process Payment
                           </button>
@@ -5348,12 +5348,12 @@ export default function OasisWorkplace() {
               >
                 <div className="flex justify-between items-center">
                   <div>
-                    <h2 className="text-xl font-bold text-[#111827] tracking-tight">Coupon Engine</h2>
+                    <h2 className="text-xl font-bold text-[#001135] tracking-tight">Coupon Engine</h2>
                     <p className="text-xs text-[#6B7280] mt-1">Manage discount campaigns and partner codes</p>
                   </div>
                   <button
                     onClick={() => setShowCouponModal(true)}
-                    className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all"
+                    className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all"
                   >
                     <Ticket className="w-3.5 h-3.5" /> Create Coupon
                   </button>
@@ -5365,10 +5365,10 @@ export default function OasisWorkplace() {
                       key={coupon.id}
                       initial={{ opacity: 0, scale: 0.95 }}
                       animate={{ opacity: 1, scale: 1 }}
-                      className="bg-white rounded-xl border border-[#E5E7EB] p-5 shadow-sm hover:shadow-md transition-all"
+                      className="bg-white rounded-none border border-[#CBD5E1] p-5 shadow-sm hover:shadow-md transition-all"
                     >
                       <div className="flex justify-between items-start mb-3">
-                        <span className="font-mono bg-[#EFF6FF] text-[#2563EB] px-2 py-1 rounded text-xs font-bold">
+                        <span className="font-mono bg-[#EEF2F8] text-[#0c2d6b] px-2 py-1 rounded text-xs font-bold">
                           {coupon.code}
                         </span>
                         <span className={`text-[9px] px-2 py-0.5 rounded-full font-bold ${coupon.isUsed ? 'bg-[#F3F4F6] text-[#6B7280]' : 'bg-emerald-100 text-[#10B981]'
@@ -5376,10 +5376,10 @@ export default function OasisWorkplace() {
                           {coupon.isUsed ? 'Used' : 'Active'}
                         </span>
                       </div>
-                      <h4 className="font-bold text-[#111827] text-sm">{coupon.title}</h4>
+                      <h4 className="font-bold text-[#001135] text-sm">{coupon.title}</h4>
                       <p className="text-[11px] text-[#6B7280] mt-1">{coupon.description}</p>
-                      <div className="mt-3 pt-3 border-t border-[#E5E7EB] flex justify-between items-center">
-                        <span className="text-lg font-black text-[#3B82F6]">{coupon.discount}</span>
+                      <div className="mt-3 pt-3 border-t border-[#CBD5E1] flex justify-between items-center">
+                        <span className="text-lg font-black text-[#124191]">{coupon.discount}</span>
                         <span className="text-[9px] text-[#6B7280]">Expires: {coupon.expiry}</span>
                       </div>
                     </motion.div>
@@ -5393,10 +5393,10 @@ export default function OasisWorkplace() {
                       initial={{ scale: 0.9, opacity: 0 }}
                       animate={{ scale: 1, opacity: 1 }}
                       exit={{ scale: 0.9, opacity: 0 }}
-                      className="bg-white rounded-[12px] p-6 max-w-md w-full shadow-2xl"
+                      className="bg-white rounded-none p-6 max-w-md w-full shadow-2xl"
                     >
                       <div className="flex justify-between items-center pb-4 border-b">
-                        <span className="text-sm font-bold text-[#111827]">Create Coupon</span>
+                        <span className="text-sm font-bold text-[#001135]">Create Coupon</span>
                         <button onClick={() => setShowCouponModal(false)} className="text-[#6B7280] hover:text-slate-600">✕</button>
                       </div>
                       <form onSubmit={handleCreateCoupon} className="space-y-4 mt-4">
@@ -5407,7 +5407,7 @@ export default function OasisWorkplace() {
                               type="text"
                               value={newCoupon.code}
                               onChange={(e) => setNewCoupon(prev => ({ ...prev, code: e.target.value.toUpperCase() }))}
-                              className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none font-mono"
+                              className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none font-mono"
                               placeholder="SAVE20"
                               required
                             />
@@ -5418,7 +5418,7 @@ export default function OasisWorkplace() {
                               type="text"
                               value={newCoupon.title}
                               onChange={(e) => setNewCoupon(prev => ({ ...prev, title: e.target.value }))}
-                              className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                              className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                               placeholder="20% Off"
                               required
                             />
@@ -5430,7 +5430,7 @@ export default function OasisWorkplace() {
                             type="text"
                             value={newCoupon.description}
                             onChange={(e) => setNewCoupon(prev => ({ ...prev, description: e.target.value }))}
-                            className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                            className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                             placeholder="Discount for campus ambassadors"
                             required
                           />
@@ -5442,7 +5442,7 @@ export default function OasisWorkplace() {
                               type="text"
                               value={newCoupon.discount}
                               onChange={(e) => setNewCoupon(prev => ({ ...prev, discount: e.target.value }))}
-                              className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                              className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                               placeholder="20% off"
                               required
                             />
@@ -5453,12 +5453,12 @@ export default function OasisWorkplace() {
                               type="date"
                               value={newCoupon.expiry}
                               onChange={(e) => setNewCoupon(prev => ({ ...prev, expiry: e.target.value }))}
-                              className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                              className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                               required
                             />
                           </div>
                         </div>
-                        <button type="submit" className="w-full bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold py-2.5 rounded-xl transition-all">
+                        <button type="submit" className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold py-2.5 rounded-none transition-all">
                           Create Coupon
                         </button>
                       </form>
@@ -5479,25 +5479,25 @@ export default function OasisWorkplace() {
               >
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-6">
                   <div>
-                    <h2 className="text-xl font-bold text-[#111827] tracking-tight flex items-center gap-2">
-                      <Award className="w-5 h-5 text-[#3B82F6]" />
+                    <h2 className="text-xl font-bold text-[#001135] tracking-tight flex items-center gap-2">
+                      <Award className="w-5 h-5 text-[#124191]" />
                       Cash Prize Tracking
                     </h2>
                     <p className="text-xs text-[#6B7280] mt-1">Generate and monitor tracking codes for delegate payouts</p>
                   </div>
                   <button
                     onClick={() => setShowPrizeTrackingModal(true)}
-                    className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all"
+                    className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all"
                   >
                     <Plus className="w-3.5 h-3.5" /> Generate Tracking Code
                   </button>
                 </div>
 
-                <div className="bg-white rounded-xl border border-[#E5E7EB] overflow-hidden shadow-sm">
+                <div className="bg-white rounded-none border border-[#CBD5E1] overflow-hidden shadow-sm">
                   <div className="overflow-x-auto">
                     <Table className="w-full text-left border-collapse text-sm">
                       <TableHeader>
-                        <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider">
+                        <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider">
                           <TableHead className="py-3 px-4">Tracking ID</TableHead>
                           <TableHead className="py-3 px-4">Beneficiary</TableHead>
                           <TableHead className="py-3 px-4">Award</TableHead>
@@ -5513,9 +5513,9 @@ export default function OasisWorkplace() {
                           </TableRow>
                         ) : (
                           dbPrizeTracking.map(t => (
-                            <TableRow key={t.id} className="hover:bg-[#F9FAFB] transition-all">
-                              <TableCell className="py-3 px-4 font-mono font-bold text-[#3B82F6]">{t.id}</TableCell>
-                              <TableCell className="py-3 px-4 font-semibold text-[#111827]">{t.beneficiary}</TableCell>
+                            <TableRow key={t.id} className="hover:bg-[#F2F4F7] transition-all">
+                              <TableCell className="py-3 px-4 font-mono font-bold text-[#124191]">{t.id}</TableCell>
+                              <TableCell className="py-3 px-4 font-semibold text-[#001135]">{t.beneficiary}</TableCell>
                               <TableCell className="py-3 px-4 text-slate-600">{t.award}</TableCell>
                               <TableCell className="py-3 px-4 text-right font-bold text-[#10B981]">{formatINR(t.amount)}</TableCell>
                               <TableCell className="py-3 px-4 text-center">
@@ -5539,10 +5539,10 @@ export default function OasisWorkplace() {
                       initial={{ scale: 0.9, opacity: 0 }}
                       animate={{ scale: 1, opacity: 1 }}
                       exit={{ scale: 0.9, opacity: 0 }}
-                      className="bg-white rounded-[12px] p-6 max-w-md w-full shadow-2xl"
+                      className="bg-white rounded-none p-6 max-w-md w-full shadow-2xl"
                     >
                       <div className="flex justify-between items-center pb-4 border-b">
-                        <span className="text-sm font-bold text-[#111827]">Generate Prize Tracking Code</span>
+                        <span className="text-sm font-bold text-[#001135]">Generate Prize Tracking Code</span>
                         <button onClick={() => setShowPrizeTrackingModal(false)} className="text-[#6B7280] hover:text-slate-600">✕</button>
                       </div>
                       <form onSubmit={handleCreatePrizeTracking} className="space-y-4 mt-4">
@@ -5552,7 +5552,7 @@ export default function OasisWorkplace() {
                             type="text"
                             value={newPrizeTracking.beneficiary}
                             onChange={(e) => setNewPrizeTracking(prev => ({ ...prev, beneficiary: e.target.value }))}
-                            className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                            className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                             required
                             placeholder="John Doe"
                           />
@@ -5563,7 +5563,7 @@ export default function OasisWorkplace() {
                             type="text"
                             value={newPrizeTracking.award}
                             onChange={(e) => setNewPrizeTracking(prev => ({ ...prev, award: e.target.value }))}
-                            className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                            className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                             required
                             placeholder="Best Delegate - UNGA"
                           />
@@ -5574,7 +5574,7 @@ export default function OasisWorkplace() {
                             type="text"
                             value={newPrizeTracking.phone}
                             onChange={(e) => setNewPrizeTracking(prev => ({ ...prev, phone: e.target.value }))}
-                            className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                            className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                             placeholder="9999999999"
                           />
                         </div>
@@ -5585,7 +5585,7 @@ export default function OasisWorkplace() {
                               type="number"
                               value={newPrizeTracking.amount || ''}
                               onChange={(e) => setNewPrizeTracking(prev => ({ ...prev, amount: Number(e.target.value) }))}
-                              className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                              className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                               required
                               placeholder="5000"
                             />
@@ -5595,7 +5595,7 @@ export default function OasisWorkplace() {
                             <select
                               value={newPrizeTracking.status}
                               onChange={(e) => setNewPrizeTracking(prev => ({ ...prev, status: e.target.value }))}
-                              className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                              className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                             >
                               <option value="Processing">Processing</option>
                               <option value="Completed">Completed</option>
@@ -5609,13 +5609,13 @@ export default function OasisWorkplace() {
                             type="text"
                             value={newPrizeTracking.transactionRef}
                             onChange={(e) => setNewPrizeTracking(prev => ({ ...prev, transactionRef: e.target.value }))}
-                            className="w-full bg-[#F9FAFB] border rounded-xl px-3 py-2 text-sm outline-none"
+                            className="w-full bg-[#F2F4F7] border rounded-none px-3 py-2 text-sm outline-none"
                             placeholder="Txn ID or notes"
                           />
                         </div>
                         <button
                           type="submit"
-                          className="w-full bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold py-2.5 rounded-xl transition-all"
+                          className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold py-2.5 rounded-none transition-all"
                         >
                           Generate Tracking Code
                         </button>
@@ -5636,10 +5636,10 @@ export default function OasisWorkplace() {
                 className="space-y-6"
               >
                 {/* Header */}
-                <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 bg-white p-5 rounded-[12px] border border-[#E5E7EB] shadow-xs">
+                <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 bg-white p-5 rounded-none border border-[#CBD5E1] shadow-xs">
                   <div>
-                    <h2 className="text-xl font-bold text-[#111827] tracking-tight flex items-center gap-2">
-                      <Sliders className="w-5 h-5 text-[#3B82F6]" />
+                    <h2 className="text-xl font-bold text-[#001135] tracking-tight flex items-center gap-2">
+                      <Sliders className="w-5 h-5 text-[#124191]" />
                       Registry Manager
                     </h2>
                     <p className="text-xs text-[#6B7280] mt-1">Manage database records for committees, country portfolios, and EB members</p>
@@ -5648,7 +5648,7 @@ export default function OasisWorkplace() {
                     {selectedRegistryCommitteeId && (
                       <button
                         onClick={() => setSelectedRegistryCommitteeId(null)}
-                        className="bg-white hover:bg-[#F9FAFB] text-slate-700 border border-[#E5E7EB] font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all cursor-pointer"
+                        className="bg-white hover:bg-[#F2F4F7] text-slate-700 border border-[#CBD5E1] font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all cursor-pointer"
                       >
                         ← Back to Committees
                       </button>
@@ -5660,7 +5660,7 @@ export default function OasisWorkplace() {
                           setDbCommitteeForm({ id: '', name: '', description: '', category: 'Premium Single', topics: '', backgroundGuide: '', rules: '', studyGuide: '', image: '', target: 30, fee: 1000 })
                           setShowDbCommitteeModal(true)
                         }}
-                        className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all cursor-pointer shadow-xs"
+                        className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all cursor-pointer shadow-xs"
                       >
                         <Plus className="w-3.5 h-3.5" /> Add Committee
                       </button>
@@ -5672,7 +5672,7 @@ export default function OasisWorkplace() {
                             setDbPortfolioForm({ id: '', country: '', countryCode: '', isDoubleDelAllowed: false, isVacant: true, minExperience: 0, email: '' })
                             setShowDbPortfolioModal(true)
                           }}
-                          className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all cursor-pointer shadow-xs"
+                          className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all cursor-pointer shadow-xs"
                         >
                           <Plus className="w-3.5 h-3.5" /> Add Portfolio
                         </button>
@@ -5683,7 +5683,7 @@ export default function OasisWorkplace() {
                             setDbEbForm({ id: '', name: '', role: 'Chairperson', email: '', photourl: '', instagram: '', bio: '' })
                             setShowDbEbModal(true)
                           }}
-                          className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 transition-all cursor-pointer shadow-xs"
+                          className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4 py-2.5 rounded-none flex items-center gap-2 transition-all cursor-pointer shadow-xs"
                         >
                           <Plus className="w-3.5 h-3.5" /> Add EB Member
                         </button>
@@ -5695,8 +5695,8 @@ export default function OasisWorkplace() {
                 {/* Sub-sections rendering */}
                 {!selectedRegistryCommitteeId ? (
                   /* --- 1. COMMITTEES LISTING --- */
-                  <div className="bg-white rounded-[12px] border border-[#E5E7EB] shadow-xs overflow-hidden">
-                    <div className="p-4 bg-[#F9FAFB] border-b border-[#E5E7EB] flex items-center justify-between">
+                  <div className="bg-white rounded-none border border-[#CBD5E1] shadow-xs overflow-hidden">
+                    <div className="p-4 bg-[#F2F4F7] border-b border-[#CBD5E1] flex items-center justify-between">
                       <span className="text-xs font-bold uppercase tracking-wider text-[#6B7280]">Database Committees ({dbCommittees.length})</span>
                       <div className="relative w-64">
                         <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-[#6B7280]" />
@@ -5705,14 +5705,14 @@ export default function OasisWorkplace() {
                           placeholder="Search committees..."
                           value={searchQuery}
                           onChange={(e) => setSearchQuery(e.target.value)}
-                          className="w-full bg-[#F9FAFB] border rounded-xl pl-9 pr-4 py-1.5 text-xs outline-none"
+                          className="w-full bg-[#F2F4F7] border rounded-none pl-9 pr-4 py-1.5 text-xs outline-none"
                         />
                       </div>
                     </div>
                     <div className="overflow-x-auto">
                       <Table className="w-full text-left border-collapse text-xs">
                         <TableHeader>
-                          <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider">
+                          <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider">
                             <TableHead className="py-3 px-4 font-bold">ID / Slug</TableHead>
                             <TableHead className="py-3 px-4 font-bold">Classification</TableHead>
                             <TableHead className="py-3 px-4 font-bold">Committee Name</TableHead>
@@ -5729,21 +5729,21 @@ export default function OasisWorkplace() {
                               const portfoliosCount = c.portfolios ? c.portfolios.length : 0
                               const ebCount = c.eb ? Object.keys(c.eb).length : 0
                               return (
-                                <TableRow key={c.id} className="hover:bg-[#EFF6FF] transition-all group">
+                                <TableRow key={c.id} className="hover:bg-[#EEF2F8] transition-all group">
                                   <TableCell className="py-3.5 px-4 text-[#6B7280] font-mono font-bold">{c.id}</TableCell>
                                   <TableCell className="py-3.5 px-4">
-                                    <span className="bg-[#EFF6FF] text-[#2563EB] px-2 py-0.5 rounded border border-[#DBEAFE] text-[9px] font-bold">
+                                    <span className="bg-[#EEF2F8] text-[#0c2d6b] px-2 py-0.5 rounded border border-[#DBEAFE] text-[9px] font-bold">
                                       {c.category}
                                     </span>
                                   </TableCell>
-                                  <TableCell className="py-3.5 px-4 font-semibold text-[#111827] text-sm">{c.name}</TableCell>
+                                  <TableCell className="py-3.5 px-4 font-semibold text-[#001135] text-sm">{c.name}</TableCell>
                                   <TableCell className="py-3.5 px-4 text-center">
                                     <button
                                       onClick={() => {
                                         setSelectedRegistryCommitteeId(c.id)
                                         setRegistryTab('portfolios')
                                       }}
-                                      className="font-bold text-[#3B82F6] hover:underline cursor-pointer"
+                                      className="font-bold text-[#124191] hover:underline cursor-pointer"
                                     >
                                       {portfoliosCount} slots
                                     </button>
@@ -5793,14 +5793,14 @@ export default function OasisWorkplace() {
                                           })
                                           setShowDbCommitteeModal(true)
                                         }}
-                                        className="p-1.5 bg-white border border-[#E5E7EB] text-slate-650 hover:bg-[#EFF6FF] hover:border-indigo-300 rounded-lg transition-all cursor-pointer"
+                                        className="p-1.5 bg-white border border-[#CBD5E1] text-slate-650 hover:bg-[#EEF2F8] hover:border-indigo-300 rounded-lg transition-all cursor-pointer"
                                         title="Edit Committee"
                                       >
                                         <Edit2 className="w-3.5 h-3.5" />
                                       </button>
                                       <button
                                         onClick={() => setDeleteConfirm({ type: 'db_committees', id: c.id, name: c.name })}
-                                        className="p-1.5 bg-white border border-[#E5E7EB] text-[#6B7280] hover:bg-[#FEF2F2] hover:border-rose-200 hover:text-[#EF4444] rounded-lg transition-all cursor-pointer"
+                                        className="p-1.5 bg-white border border-[#CBD5E1] text-[#6B7280] hover:bg-[#FEF2F2] hover:border-rose-200 hover:text-[#EF4444] rounded-lg transition-all cursor-pointer"
                                         title="Delete Committee"
                                       >
                                         <Trash2 className="w-3.5 h-3.5" />
@@ -5822,12 +5822,12 @@ export default function OasisWorkplace() {
                       const comm = dbCommittees.find(c => c.id === selectedRegistryCommitteeId)
                       if (!comm) return null
                       return (
-                        <div className="bg-slate-900 text-white p-6 rounded-[12px] shadow-sm relative overflow-hidden">
+                        <div className="bg-slate-900 text-white p-6 rounded-none shadow-sm relative overflow-hidden">
                           <div className="absolute right-0 top-0 translate-x-1/4 -translate-y-1/4 w-64 h-64 bg-indigo-500/10 rounded-full blur-2xl pointer-events-none" />
                           <div className="relative z-10 flex flex-col md:flex-row justify-between md:items-center gap-4">
                             <div>
                               <div className="flex items-center gap-2">
-                                <span className="bg-[#3B82F6] text-indigo-100 text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider">{comm.id}</span>
+                                <span className="bg-[#124191] text-indigo-100 text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider">{comm.id}</span>
                                 <span className="text-slate-450 text-xs font-semibold">{comm.category}</span>
                               </div>
                               <h3 className="text-xl font-bold mt-1 text-white">{comm.name}</h3>
@@ -5852,7 +5852,7 @@ export default function OasisWorkplace() {
                                   })
                                   setShowDbCommitteeModal(true)
                                 }}
-                                className="bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-xs px-3.5 py-2 rounded-xl transition-all flex items-center gap-1.5 cursor-pointer"
+                                className="bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-xs px-3.5 py-2 rounded-none transition-all flex items-center gap-1.5 cursor-pointer"
                               >
                                 <Edit2 className="w-3.5 h-3.5 text-indigo-400" /> Edit Committee
                               </button>
@@ -5863,11 +5863,11 @@ export default function OasisWorkplace() {
                     })()}
 
                     {/* Sub-tab navigation */}
-                    <div className="flex border-b border-[#E5E7EB]">
+                    <div className="flex border-b border-[#CBD5E1]">
                       <button
                         onClick={() => setRegistryTab('portfolios')}
                         className={`py-3 px-6 text-sm font-bold border-b-2 transition-all cursor-pointer ${registryTab === 'portfolios'
-                          ? 'border-indigo-600 text-[#3B82F6]'
+                          ? 'border-indigo-600 text-[#124191]'
                           : 'border-transparent text-[#6B7280] hover:text-slate-850'
                           }`}
                       >
@@ -5876,7 +5876,7 @@ export default function OasisWorkplace() {
                       <button
                         onClick={() => setRegistryTab('eb')}
                         className={`py-3 px-6 text-sm font-bold border-b-2 transition-all cursor-pointer ${registryTab === 'eb'
-                          ? 'border-indigo-600 text-[#3B82F6]'
+                          ? 'border-indigo-600 text-[#124191]'
                           : 'border-transparent text-[#6B7280] hover:text-slate-850'
                           }`}
                       >
@@ -5886,13 +5886,13 @@ export default function OasisWorkplace() {
 
                     {/* --- PORTFOLIOS LIST --- */}
                     {registryTab === 'portfolios' && (
-                      <div className="bg-white rounded-[12px] border border-[#E5E7EB] shadow-xs overflow-hidden">
+                      <div className="bg-white rounded-none border border-[#CBD5E1] shadow-xs overflow-hidden">
                         {(() => {
                           const comm = dbCommittees.find(c => c.id === selectedRegistryCommitteeId)
                           const portfolios = comm?.portfolios || []
                           return (
                             <>
-                              <div className="p-4 bg-[#F9FAFB] border-b border-[#E5E7EB] flex items-center justify-between">
+                              <div className="p-4 bg-[#F2F4F7] border-b border-[#CBD5E1] flex items-center justify-between">
                                 <span className="text-xs font-bold uppercase tracking-wider text-[#6B7280]">Portfolios ({portfolios.length})</span>
                                 <div className="relative w-64">
                                   <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-[#6B7280]" />
@@ -5901,14 +5901,14 @@ export default function OasisWorkplace() {
                                     placeholder="Search portfolios..."
                                     value={searchQuery}
                                     onChange={(e) => setSearchQuery(e.target.value)}
-                                    className="w-full bg-[#F9FAFB] border rounded-xl pl-9 pr-4 py-1.5 text-xs outline-none"
+                                    className="w-full bg-[#F2F4F7] border rounded-none pl-9 pr-4 py-1.5 text-xs outline-none"
                                   />
                                 </div>
                               </div>
                               <div className="overflow-x-auto">
                                 <Table className="w-full text-left border-collapse text-xs">
                                   <TableHeader>
-                                    <TableRow className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider">
+                                    <TableRow className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider">
                                       <TableHead className="py-3 px-4 font-bold">Portfolio ID / Slug</TableHead>
                                       <TableHead className="py-3 px-4 font-bold">Country / Position</TableHead>
                                       <TableHead className="py-3 px-4 text-center">Flag</TableHead>
@@ -5928,9 +5928,9 @@ export default function OasisWorkplace() {
                                       portfolios
                                         .filter((p: any) => p.country.toLowerCase().includes(searchQuery.toLowerCase()) || p.id.toLowerCase().includes(searchQuery.toLowerCase()))
                                         .map((p: any) => (
-                                          <TableRow key={p.id} className="hover:bg-[#F9FAFB] transition-all group">
+                                          <TableRow key={p.id} className="hover:bg-[#F2F4F7] transition-all group">
                                             <TableCell className="py-3 px-4 text-[#6B7280] font-mono font-bold">{p.id}</TableCell>
-                                            <TableCell className="py-3 px-4 font-semibold text-[#111827]">{p.country}</TableCell>
+                                            <TableCell className="py-3 px-4 font-semibold text-[#001135]">{p.country}</TableCell>
                                             <TableCell className="py-3 px-4 text-center font-mono text-slate-650">{p.countryCode || '-'}</TableCell>
                                             <TableCell className="py-3 px-4 text-center">
                                               <span className={`inline-block w-2.5 h-2.5 rounded-full ${p.isDoubleDelAllowed ? 'bg-indigo-500' : 'bg-slate-200'}`} title={p.isDoubleDelAllowed ? 'Allowed' : 'Single Only'} />
@@ -5958,13 +5958,13 @@ export default function OasisWorkplace() {
                                                     })
                                                     setShowDbPortfolioModal(true)
                                                   }}
-                                                  className="p-1.5 bg-white border border-[#E5E7EB] text-slate-650 hover:bg-[#EFF6FF] hover:border-indigo-300 rounded-lg transition-all cursor-pointer"
+                                                  className="p-1.5 bg-white border border-[#CBD5E1] text-slate-650 hover:bg-[#EEF2F8] hover:border-indigo-300 rounded-lg transition-all cursor-pointer"
                                                 >
                                                   <Edit2 className="w-3.5 h-3.5" />
                                                 </button>
                                                 <button
                                                   onClick={() => setDeleteConfirm({ type: 'db_portfolios', id: selectedRegistryCommitteeId, name: p.country, subId: p.id })}
-                                                  className="p-1.5 bg-white border border-[#E5E7EB] text-[#6B7280] hover:bg-[#FEF2F2] hover:border-rose-200 hover:text-[#EF4444] rounded-lg transition-all cursor-pointer"
+                                                  className="p-1.5 bg-white border border-[#CBD5E1] text-[#6B7280] hover:bg-[#FEF2F2] hover:border-rose-200 hover:text-[#EF4444] rounded-lg transition-all cursor-pointer"
                                                 >
                                                   <Trash2 className="w-3.5 h-3.5" />
                                                 </button>
@@ -5991,7 +5991,7 @@ export default function OasisWorkplace() {
 
                           if (ebMembers.length === 0) {
                             return (
-                              <div className="bg-white rounded-[12px] border border-[#E5E7EB] p-8 text-center text-[#6B7280]">
+                              <div className="bg-white rounded-none border border-[#CBD5E1] p-8 text-center text-[#6B7280]">
                                 No Executive Board members registered for this committee. Click "Add EB Member" to create one.
                               </div>
                             )
@@ -6004,10 +6004,10 @@ export default function OasisWorkplace() {
                                   key={member.id}
                                   initial={{ opacity: 0, scale: 0.95 }}
                                   animate={{ opacity: 1, scale: 1 }}
-                                  className="bg-white rounded-[12px] border border-[#E5E7EB] p-5 shadow-xs flex gap-4 relative group"
+                                  className="bg-white rounded-none border border-[#CBD5E1] p-5 shadow-xs flex gap-4 relative group"
                                 >
                                   {/* Profile Photo */}
-                                  <div className="w-16 h-16 rounded-full border border-[#E5E7EB] overflow-hidden shrink-0 bg-[#F9FAFB] flex items-center justify-center">
+                                  <div className="w-16 h-16 rounded-full border border-[#CBD5E1] overflow-hidden shrink-0 bg-[#F2F4F7] flex items-center justify-center">
                                     {member.photourl ? (
                                       <img src={member.photourl} alt={member.name} className="w-full h-full object-cover" />
                                     ) : (
@@ -6017,7 +6017,7 @@ export default function OasisWorkplace() {
 
                                   {/* Info */}
                                   <div className="space-y-1 min-w-0 flex-1">
-                                    <h4 className="font-bold text-[#111827] text-sm truncate">{member.name}</h4>
+                                    <h4 className="font-bold text-[#001135] text-sm truncate">{member.name}</h4>
                                     <p className="text-indigo-650 font-bold text-[10px] uppercase tracking-wider">{member.role}</p>
                                     <p className="text-[11px] text-[#6B7280] font-mono truncate">{member.email}</p>
                                     {member.instagram && (
@@ -6026,7 +6026,7 @@ export default function OasisWorkplace() {
                                       </p>
                                     )}
                                     {member.bio && (
-                                      <p className="text-[11px] text-[#6B7280] line-clamp-2 mt-2 italic border-t pt-1.5 border-[#E5E7EB]">
+                                      <p className="text-[11px] text-[#6B7280] line-clamp-2 mt-2 italic border-t pt-1.5 border-[#CBD5E1]">
                                         "{member.bio}"
                                       </p>
                                     )}
@@ -6048,13 +6048,13 @@ export default function OasisWorkplace() {
                                         })
                                         setShowDbEbModal(true)
                                       }}
-                                      className="p-1 bg-white border border-[#E5E7EB] text-slate-650 hover:bg-[#F9FAFB] hover:text-[#3B82F6] rounded-md transition-all cursor-pointer shadow-xs"
+                                      className="p-1 bg-white border border-[#CBD5E1] text-slate-650 hover:bg-[#F2F4F7] hover:text-[#124191] rounded-md transition-all cursor-pointer shadow-xs"
                                     >
                                       <Edit2 className="w-3 h-3" />
                                     </button>
                                     <button
                                       onClick={() => setDeleteConfirm({ type: 'db_eb', id: selectedRegistryCommitteeId, name: member.name, subId: member.id })}
-                                      className="p-1 bg-white border border-[#E5E7EB] text-slate-505 hover:bg-[#FEF2F2] hover:text-[#EF4444] rounded-md transition-all cursor-pointer shadow-xs"
+                                      className="p-1 bg-white border border-[#CBD5E1] text-slate-505 hover:bg-[#FEF2F2] hover:text-[#EF4444] rounded-md transition-all cursor-pointer shadow-xs"
                                     >
                                       <Trash2 className="w-3 h-3" />
                                     </button>
@@ -6243,7 +6243,7 @@ export default function OasisWorkplace() {
                                       onClick={() => setSelectedDele(d)}
                                       className={`cursor-pointer transition-all border-b border-[#E2E8F0] ${isSelected
                                         ? 'bg-[#3C50E0]/5 font-semibold text-[#3C50E0]'
-                                        : 'hover:bg-[#F9FAFB] text-[#1C2434]'
+                                        : 'hover:bg-[#F2F4F7] text-[#1C2434]'
                                         }`}
                                     >
                                       <TableCell className="py-2.5 px-3">
@@ -6354,7 +6354,7 @@ export default function OasisWorkplace() {
                               <div className="pt-2 space-y-2">
                                 <button
                                   onClick={() => handleGenerateIDCard(selectedDele)}
-                                  className="w-full flex items-center justify-center gap-1.5 px-4 py-2.5 bg-[#3B82F6] hover:bg-[#2563EB] text-white text-[11px] rounded-[4px] transition-colors border-none uppercase font-bold cursor-pointer"
+                                  className="w-full flex items-center justify-center gap-1.5 px-4 py-2.5 bg-[#124191] hover:bg-[#0c2d6b] text-white text-[11px] rounded-[4px] transition-colors border-none uppercase font-bold cursor-pointer"
                                 >
                                   <QrCode className="w-3.5 h-3.5" /> Generate ID Card
                                 </button>
@@ -6367,7 +6367,7 @@ export default function OasisWorkplace() {
                                 {isBanned ? (
                                   <button
                                     onClick={() => handleRemoveBlacklistDelegate(selectedDele)}
-                                    className="w-full flex items-center justify-center gap-1.5 px-4 py-2 bg-white hover:bg-[#F9FAFB] text-[#1C2434] text-[11px] rounded-[4px] transition-colors border border-[#E5E7EB] uppercase font-bold cursor-pointer"
+                                    className="w-full flex items-center justify-center gap-1.5 px-4 py-2 bg-white hover:bg-[#F2F4F7] text-[#1C2434] text-[11px] rounded-[4px] transition-colors border border-[#CBD5E1] uppercase font-bold cursor-pointer"
                                   >
                                     <ShieldCheck className="w-3.5 h-3.5 text-[#10B981]" /> Remove Blacklist
                                   </button>
@@ -6427,7 +6427,7 @@ export default function OasisWorkplace() {
 
                 <div className="space-y-6">
                   {dbSchedule.map((day, dayIndex) => (
-                    <div key={day.id} className="bg-white rounded-xl border border-[#E2E8F0] shadow-sm overflow-hidden">
+                    <div key={day.id} className="bg-white rounded-none border border-[#E2E8F0] shadow-sm overflow-hidden">
                       <div className="p-4 border-b border-[#E2E8F0] bg-[#F8FAFC] flex justify-between items-center">
                         <div className="flex gap-4 items-center w-full max-w-2xl">
                           <input
@@ -6464,7 +6464,7 @@ export default function OasisWorkplace() {
                               newSchedule[dayIndex].events.push({ id: newId, time: '', title: 'New Event', description: '', location: '' });
                               set(ref(firebaseDb, 'schedule'), newSchedule);
                             }}
-                            className="text-[#3C50E0] hover:bg-[#EFF6FF]"
+                            className="text-[#3C50E0] hover:bg-[#EEF2F8]"
                           >
                             <PlusCircle className="w-4 h-4 mr-1" /> Event
                           </Button>
@@ -6594,7 +6594,7 @@ export default function OasisWorkplace() {
                     </div>
                   ))}
                   {dbSchedule.length === 0 && (
-                    <div className="text-center py-16 bg-white rounded-xl border border-dashed border-[#E2E8F0]">
+                    <div className="text-center py-16 bg-white rounded-none border border-dashed border-[#E2E8F0]">
                       <Calendar className="w-12 h-12 text-[#AEB7C0] mx-auto mb-3" />
                       <h3 className="text-lg font-semibold text-[#1C2434]">No Schedule Found</h3>
                       <p className="text-[#64748B] text-sm mt-1 mb-4">Create your first conference day to get started.</p>
@@ -6643,7 +6643,7 @@ export default function OasisWorkplace() {
                   </div>
                 </div>
 
-                <div className="bg-white rounded-xl border border-[#E2E8F0] shadow-sm overflow-hidden">
+                <div className="bg-white rounded-none border border-[#E2E8F0] shadow-sm overflow-hidden">
                   <div className="p-5 border-b border-[#E2E8F0] flex justify-between items-center">
                     <h3 className="font-bold text-[#1C2434] flex items-center gap-2">
                       <MapPin className="w-5 h-5 text-[#3C50E0]" />
@@ -6742,7 +6742,7 @@ export default function OasisWorkplace() {
                 </div>
 
                 {/* Transport Opt-ins Table */}
-                <div className="bg-white rounded-xl border border-[#E2E8F0] shadow-sm overflow-hidden mt-6">
+                <div className="bg-white rounded-none border border-[#E2E8F0] shadow-sm overflow-hidden mt-6">
                   <div className="p-5 border-b border-[#E2E8F0]">
                     <h3 className="font-bold text-[#1C2434] flex items-center gap-2">
                       <Users className="w-5 h-5 text-[#3C50E0]" />
@@ -6843,15 +6843,15 @@ export default function OasisWorkplace() {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {/* Maintenance & Security */}
-                  <div className="bg-white rounded-[10px] shadow-sm border border-[#E2E8F0] overflow-hidden">
-                    <div className="px-6 py-4 border-b border-[#E2E8F0] bg-[#F9FAFB] flex items-center gap-3">
-                      <Shield className="w-5 h-5 text-[#3B82F6]" />
-                      <h3 className="text-md font-bold text-[#111827]">Security & Access</h3>
+                  <div className="bg-white rounded-none shadow-sm border border-[#E2E8F0] overflow-hidden">
+                    <div className="px-6 py-4 border-b border-[#E2E8F0] bg-[#F2F4F7] flex items-center gap-3">
+                      <Shield className="w-5 h-5 text-[#124191]" />
+                      <h3 className="text-md font-bold text-[#001135]">Security & Access</h3>
                     </div>
                     <div className="p-6 space-y-6">
                       <div className="flex items-center justify-between">
                         <div>
-                          <h4 className="text-sm font-semibold text-[#111827]">Maintenance Mode</h4>
+                          <h4 className="text-sm font-semibold text-[#001135]">Maintenance Mode</h4>
                           <p className="text-xs text-[#6B7280]">Brings down the landing page with a maintenance message.</p>
                         </div>
                         <label className="relative inline-flex items-center cursor-pointer">
@@ -6865,7 +6865,7 @@ export default function OasisWorkplace() {
 
                       <div className="flex items-center justify-between">
                         <div>
-                          <h4 className="text-sm font-semibold text-[#111827]">Lock Marks Entry</h4>
+                          <h4 className="text-sm font-semibold text-[#001135]">Lock Marks Entry</h4>
                           <p className="text-xs text-[#6B7280]">Prevents EBs from adding or editing marks.</p>
                         </div>
                         <label className="relative inline-flex items-center cursor-pointer">
@@ -6873,7 +6873,7 @@ export default function OasisWorkplace() {
                             update(ref(firebaseDb, 'site_settings'), { marksEntryLocked: e.target.checked })
                             triggerNotification('Marks entry lock updated')
                           }} />
-                          <div className="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#3B82F6]"></div>
+                          <div className="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#124191]"></div>
                         </label>
                       </div>
 
@@ -6892,9 +6892,9 @@ export default function OasisWorkplace() {
                       </div>
 
                       <div>
-                        <h4 className="text-sm font-semibold text-[#111827] mb-2">Registration Mode</h4>
+                        <h4 className="text-sm font-semibold text-[#001135] mb-2">Registration Mode</h4>
                         <select
-                          className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-[#3B82F6]"
+                          className="w-full px-3 py-2 bg-white border border-[#CBD5E1] rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-[#124191]"
                           value={dbSiteSettings?.registrationMode || 'Auto'}
                           onChange={(e) => {
                             update(ref(firebaseDb, 'site_settings'), { registrationMode: e.target.value })
@@ -6911,9 +6911,9 @@ export default function OasisWorkplace() {
                       </div>
 
                       <div>
-                        <h4 className="text-sm font-semibold text-[#111827] mb-2">OC Application Mode</h4>
+                        <h4 className="text-sm font-semibold text-[#001135] mb-2">OC Application Mode</h4>
                         <select
-                          className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-[#3B82F6]"
+                          className="w-full px-3 py-2 bg-white border border-[#CBD5E1] rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-[#124191]"
                           value={dbSiteSettings?.ocApplicationStatus || 'Open'}
                           onChange={(e) => {
                             update(ref(firebaseDb, 'site_settings'), { ocApplicationStatus: e.target.value })
@@ -6928,9 +6928,9 @@ export default function OasisWorkplace() {
                       </div>
 
                       <div>
-                        <h4 className="text-sm font-semibold text-[#111827] mb-2">EB Application Mode</h4>
+                        <h4 className="text-sm font-semibold text-[#001135] mb-2">EB Application Mode</h4>
                         <select
-                          className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-[#3B82F6]"
+                          className="w-full px-3 py-2 bg-white border border-[#CBD5E1] rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-[#124191]"
                           value={dbSiteSettings?.ebApplicationStatus || 'Open'}
                           onChange={(e) => {
                             update(ref(firebaseDb, 'site_settings'), { ebApplicationStatus: e.target.value })
@@ -6948,18 +6948,18 @@ export default function OasisWorkplace() {
                   </div>
 
                   {/* Data Management */}
-                  <div className="bg-white rounded-[10px] shadow-sm border border-[#E2E8F0] overflow-hidden mb-6">
-                    <div className="px-6 py-4 border-b border-[#E2E8F0] bg-[#F9FAFB] flex items-center gap-3">
-                      <Upload className="w-5 h-5 text-[#3B82F6]" />
-                      <h3 className="text-md font-bold text-[#111827]">Data Management</h3>
+                  <div className="bg-white rounded-none shadow-sm border border-[#E2E8F0] overflow-hidden mb-6">
+                    <div className="px-6 py-4 border-b border-[#E2E8F0] bg-[#F2F4F7] flex items-center gap-3">
+                      <Upload className="w-5 h-5 text-[#124191]" />
+                      <h3 className="text-md font-bold text-[#001135]">Data Management</h3>
                     </div>
                     <div className="p-6">
                       <div className="flex items-center justify-between">
                         <div>
-                          <h4 className="text-sm font-semibold text-[#111827]">Master Timeline Import (CSV)</h4>
+                          <h4 className="text-sm font-semibold text-[#001135]">Master Timeline Import (CSV)</h4>
                           <p className="text-xs text-[#6B7280]">Upload a master CSV to automatically create and distribute tasks to all departments.</p>
                         </div>
-                        <label className="cursor-pointer px-4 py-2 bg-[#EFF6FF] hover:bg-indigo-100 text-[#3B82F6] rounded-md text-sm font-semibold transition-colors flex items-center gap-2 border border-[#BFDBFE]">
+                        <label className="cursor-pointer px-4 py-2 bg-[#EEF2F8] hover:bg-indigo-100 text-[#124191] rounded-md text-sm font-semibold transition-colors flex items-center gap-2 border border-[#BFDBFE]">
                           <Upload className="w-4 h-4" />
                           <span>Upload CSV</span>
                           <input type="file" accept=".csv" className="hidden" onChange={handleImportTasksCsv} />
@@ -6969,27 +6969,27 @@ export default function OasisWorkplace() {
                   </div>
 
                   {/* Site Info */}
-                  <div className="bg-white rounded-[10px] shadow-sm border border-[#E2E8F0] overflow-hidden">
-                    <div className="px-6 py-4 border-b border-[#E2E8F0] bg-[#F9FAFB] flex items-center gap-3">
-                      <Globe className="w-5 h-5 text-[#3B82F6]" />
-                      <h3 className="text-md font-bold text-[#111827]">Event Information</h3>
+                  <div className="bg-white rounded-none shadow-sm border border-[#E2E8F0] overflow-hidden">
+                    <div className="px-6 py-4 border-b border-[#E2E8F0] bg-[#F2F4F7] flex items-center gap-3">
+                      <Globe className="w-5 h-5 text-[#124191]" />
+                      <h3 className="text-md font-bold text-[#001135]">Event Information</h3>
                     </div>
                     <div className="p-6 space-y-4">
                       <div>
                         <label className="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1">Event Date</label>
-                        <input type="text" className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md text-sm" value={dbSiteSettings?.eventDate || ''} onChange={(e) => update(ref(firebaseDb, 'site_settings'), { eventDate: e.target.value })} />
+                        <input type="text" className="w-full px-3 py-2 bg-white border border-[#CBD5E1] rounded-md text-sm" value={dbSiteSettings?.eventDate || ''} onChange={(e) => update(ref(firebaseDb, 'site_settings'), { eventDate: e.target.value })} />
                       </div>
                       <div>
                         <label className="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1">Event Duration</label>
-                        <input type="text" className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md text-sm" value={dbSiteSettings?.eventDuration || ''} onChange={(e) => update(ref(firebaseDb, 'site_settings'), { eventDuration: e.target.value })} />
+                        <input type="text" className="w-full px-3 py-2 bg-white border border-[#CBD5E1] rounded-md text-sm" value={dbSiteSettings?.eventDuration || ''} onChange={(e) => update(ref(firebaseDb, 'site_settings'), { eventDuration: e.target.value })} />
                       </div>
                       <div>
                         <label className="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1">Event Venue</label>
-                        <input type="text" className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md text-sm" value={dbSiteSettings?.eventVenue || ''} onChange={(e) => update(ref(firebaseDb, 'site_settings'), { eventVenue: e.target.value })} />
+                        <input type="text" className="w-full px-3 py-2 bg-white border border-[#CBD5E1] rounded-md text-sm" value={dbSiteSettings?.eventVenue || ''} onChange={(e) => update(ref(firebaseDb, 'site_settings'), { eventVenue: e.target.value })} />
                       </div>
                       <div>
                         <label className="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1">Attendance Target</label>
-                        <input type="text" className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md text-sm" value={dbSiteSettings?.attendanceTarget || ''} onChange={(e) => update(ref(firebaseDb, 'site_settings'), { attendanceTarget: e.target.value })} />
+                        <input type="text" className="w-full px-3 py-2 bg-white border border-[#CBD5E1] rounded-md text-sm" value={dbSiteSettings?.attendanceTarget || ''} onChange={(e) => update(ref(firebaseDb, 'site_settings'), { attendanceTarget: e.target.value })} />
                       </div>
                     </div>
                   </div>
@@ -7007,14 +7007,14 @@ export default function OasisWorkplace() {
               >
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                   <div>
-                    <h2 className="text-xl font-bold text-[#111827] tracking-tight">System Activity Logs</h2>
+                    <h2 className="text-xl font-bold text-[#001135] tracking-tight">System Activity Logs</h2>
                     <p className="text-xs text-slate-505 mt-1">Audit trail for all administrative actions.</p>
                   </div>
                 </div>
-                <div className="bg-white rounded-xl border border-[#E5E7EB] overflow-hidden shadow-sm">
+                <div className="bg-white rounded-none border border-[#CBD5E1] overflow-hidden shadow-sm">
                   <div className="overflow-x-auto max-h-[600px] overflow-y-auto">
                     <Table className="w-full text-left border-collapse text-xs relative">
-                      <TableHeader className="sticky top-0 bg-[#F9FAFB] z-10 shadow-sm border-b border-[#E5E7EB] text-[#6B7280] uppercase text-[9px] tracking-wider font-semibold">
+                      <TableHeader className="sticky top-0 bg-[#F2F4F7] z-10 shadow-sm border-b border-[#CBD5E1] text-[#6B7280] uppercase text-[9px] tracking-wider font-semibold">
                         <TableRow>
                           <TableHead className="py-3 px-4">Timestamp</TableHead>
                           <TableHead className="py-3 px-4">User</TableHead>
@@ -7029,13 +7029,13 @@ export default function OasisWorkplace() {
                           </TableRow>
                         ) : (
                           dbActivityLogs.map(log => (
-                            <TableRow key={log.id} className="hover:bg-[#F9FAFB] transition-all">
+                            <TableRow key={log.id} className="hover:bg-[#F2F4F7] transition-all">
                               <TableCell className="py-3 px-4 text-[#6B7280] font-mono whitespace-nowrap">
                                 {new Date(log.timestamp).toLocaleString()}
                               </TableCell>
-                              <TableCell className="py-3 px-4 font-semibold text-[#111827]">{log.userEmail}</TableCell>
+                              <TableCell className="py-3 px-4 font-semibold text-[#001135]">{log.userEmail}</TableCell>
                               <TableCell className="py-3 px-4">
-                                <span className="bg-[#F3F4F6] text-slate-600 px-2 py-0.5 rounded text-[9px] font-bold uppercase border border-[#E5E7EB]">
+                                <span className="bg-[#F3F4F6] text-slate-600 px-2 py-0.5 rounded text-[9px] font-bold uppercase border border-[#CBD5E1]">
                                   {log.actionType}
                                 </span>
                               </TableCell>
@@ -7062,7 +7062,7 @@ export default function OasisWorkplace() {
               >
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                   <div>
-                    <h2 className="text-xl font-bold text-[#111827] tracking-tight">Oasis Help & Documentation</h2>
+                    <h2 className="text-xl font-bold text-[#001135] tracking-tight">Oasis Help & Documentation</h2>
                     <p className="text-xs text-slate-505 mt-1">
                       Quickstart reference material, glossary details, and FAQs for operations and finance management.
                     </p>
@@ -7071,7 +7071,7 @@ export default function OasisWorkplace() {
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                     onClick={() => { setTourStep(0); setActiveMenuTab('dashboard'); }}
-                    className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs px-4.5 py-2.5 rounded-xl flex items-center gap-1.5 cursor-pointer shadow-lg shadow-indigo-500/20 transition-all"
+                    className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs px-4.5 py-2.5 rounded-none flex items-center gap-1.5 cursor-pointer shadow-lg shadow-indigo-500/20 transition-all"
                   >
                     <Sparkles className="w-3.5 h-3.5" />
                     Replay Guided Tour
@@ -7093,9 +7093,9 @@ export default function OasisWorkplace() {
                         <button
                           key={tab.id}
                           onClick={() => setDocSubTab(tab.id as any)}
-                          className={`w-full px-3.5 py-2.5 rounded-xl text-xs font-bold transition-all flex items-center gap-2.5 cursor-pointer ${isSelected
-                            ? 'bg-[#EFF6FF] text-[#2563EB] border border-[#DBEAFE] shadow-xs'
-                            : 'text-[#6B7280] hover:text-[#111827] hover:bg-[#F3F4F6]/50'
+                          className={`w-full px-3.5 py-2.5 rounded-none text-xs font-bold transition-all flex items-center gap-2.5 cursor-pointer ${isSelected
+                            ? 'bg-[#EEF2F8] text-[#0c2d6b] border border-[#DBEAFE] shadow-xs'
+                            : 'text-[#6B7280] hover:text-[#001135] hover:bg-[#F3F4F6]/50'
                             }`}
                         >
                           <Icon className="w-4 h-4 shrink-0" />
@@ -7106,11 +7106,11 @@ export default function OasisWorkplace() {
                   </div>
 
                   {/* Doc content */}
-                  <div className="lg:col-span-3 bg-white border border-[#E5E7EB] p-6 rounded-[12px] shadow-sm space-y-4 min-h-[400px]">
+                  <div className="lg:col-span-3 bg-white border border-[#CBD5E1] p-6 rounded-none shadow-sm space-y-4 min-h-[400px]">
                     {docSubTab === 'quickstart' && (
                       <div className="space-y-4">
-                        <h3 className="text-sm font-bold text-[#111827] border-b pb-2 flex items-center gap-2">
-                          <ClipboardList className="w-4 h-4 text-[#3B82F6]" />
+                        <h3 className="text-sm font-bold text-[#001135] border-b pb-2 flex items-center gap-2">
+                          <ClipboardList className="w-4 h-4 text-[#124191]" />
                           Operations Quickstart Roadmap
                         </h3>
                         <p className="text-xs text-[#6B7280] leading-relaxed">
@@ -7125,11 +7125,11 @@ export default function OasisWorkplace() {
                             { step: '5', title: 'Disburse Prizes & Payouts', text: 'Administrators process payouts in the Coupons & Payouts tabs to distribute merit awards and cash rebates.' }
                           ].map(item => (
                             <div key={item.step} className="flex gap-3 items-start">
-                              <span className="w-5 h-5 rounded-full bg-[#EFF6FF] text-[#2563EB] border border-[#DBEAFE] text-[10px] font-black flex items-center justify-center shrink-0 mt-0.5">
+                              <span className="w-5 h-5 rounded-full bg-[#EEF2F8] text-[#0c2d6b] border border-[#DBEAFE] text-[10px] font-black flex items-center justify-center shrink-0 mt-0.5">
                                 {item.step}
                               </span>
                               <div>
-                                <h4 className="text-xs font-bold text-[#111827]">{item.title}</h4>
+                                <h4 className="text-xs font-bold text-[#001135]">{item.title}</h4>
                                 <p className="text-[11px] text-[#6B7280] leading-relaxed mt-0.5">{item.text}</p>
                               </div>
                             </div>
@@ -7140,8 +7140,8 @@ export default function OasisWorkplace() {
 
                     {docSubTab === 'metrics' && (
                       <div className="space-y-4">
-                        <h3 className="text-sm font-bold text-[#111827] border-b pb-2 flex items-center gap-2">
-                          <Activity className="w-4 h-4 text-[#3B82F6]" />
+                        <h3 className="text-sm font-bold text-[#001135] border-b pb-2 flex items-center gap-2">
+                          <Activity className="w-4 h-4 text-[#124191]" />
                           Dashboard Metrics Glossary
                         </h3>
                         <p className="text-xs text-[#6B7280] leading-relaxed">
@@ -7154,8 +7154,8 @@ export default function OasisWorkplace() {
                             { name: 'Contingency Buffer', desc: 'An automatic markup (between 0% and 50%) applied to budgeted expenditures to account for emergency or unforeseen operational expenses.' },
                             { name: 'Break-Even Seats', desc: 'The number of paid registrations required to offset the event\'s total fixed overhead liabilities (convention hall, conventional light setups, EB allowances).' }
                           ].map((item, index) => (
-                            <div key={index} className="p-3.5 bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl space-y-1">
-                              <span className="text-[10px] font-black uppercase text-[#3B82F6] tracking-wider">{item.name}</span>
+                            <div key={index} className="p-3.5 bg-[#F2F4F7] border border-[#CBD5E1] rounded-none space-y-1">
+                              <span className="text-[10px] font-black uppercase text-[#124191] tracking-wider">{item.name}</span>
                               <p className="text-[11px] text-[#6B7280] leading-relaxed">{item.desc}</p>
                             </div>
                           ))}
@@ -7165,17 +7165,17 @@ export default function OasisWorkplace() {
 
                     {docSubTab === 'finance' && (
                       <div className="space-y-4">
-                        <h3 className="text-sm font-bold text-[#111827] border-b pb-2 flex items-center gap-2">
-                          <FileSpreadsheet className="w-4 h-4 text-[#3B82F6]" />
+                        <h3 className="text-sm font-bold text-[#001135] border-b pb-2 flex items-center gap-2">
+                          <FileSpreadsheet className="w-4 h-4 text-[#124191]" />
                           Financial Forecasting Framework
                         </h3>
                         <p className="text-xs text-[#6B7280] leading-relaxed">
                           The Financial Operations Workstation helps plan event finances. Here are the core formulas and toggles:
                         </p>
                         <div className="space-y-4 pt-2">
-                          <div className="p-4 bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl space-y-1">
+                          <div className="p-4 bg-[#F2F4F7] border border-[#CBD5E1] rounded-none space-y-1">
                             <span className="text-[10px] font-black uppercase text-[#6B7280]">Break-Even Model Formula</span>
-                            <div className="font-mono text-xs text-[#2563EB] py-1.5">
+                            <div className="font-mono text-xs text-[#0c2d6b] py-1.5">
                               Required Seats = Fixed Costs / (Average Seat Fee - Variable Cost per Delegate)
                             </div>
                             <p className="text-[10px] text-[#6B7280] leading-relaxed">
@@ -7183,7 +7183,7 @@ export default function OasisWorkplace() {
                             </p>
                           </div>
                           <div className="space-y-1">
-                            <h4 className="text-xs font-bold text-[#111827] flex items-center gap-1.5">
+                            <h4 className="text-xs font-bold text-[#001135] flex items-center gap-1.5">
                               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                               No Sponsors Mode (Pure Delegate Funded Model)
                             </h4>
@@ -7197,8 +7197,8 @@ export default function OasisWorkplace() {
 
                     {docSubTab === 'faq' && (
                       <div className="space-y-4">
-                        <h3 className="text-sm font-bold text-[#111827] border-b pb-2 flex items-center gap-2">
-                          <Shield className="w-4 h-4 text-[#3B82F6]" />
+                        <h3 className="text-sm font-bold text-[#001135] border-b pb-2 flex items-center gap-2">
+                          <Shield className="w-4 h-4 text-[#124191]" />
                           Oasis Operations FAQs
                         </h3>
                         <div className="space-y-3.5 divide-y divide-slate-100">
@@ -7209,8 +7209,8 @@ export default function OasisWorkplace() {
                             { q: 'Can we configure new discount coupons?', a: 'Yes. Administrators can open the Coupons engine tab, set custom discount values, partner programs, and codes, and sync them immediately.' }
                           ].map((item, index) => (
                             <div key={index} className={`${index > 0 ? 'pt-3.5' : ''} space-y-1`}>
-                              <h4 className="text-xs font-extrabold text-[#111827] flex items-start gap-1">
-                                <span className="text-[#3B82F6] font-black">Q:</span>
+                              <h4 className="text-xs font-extrabold text-[#001135] flex items-start gap-1">
+                                <span className="text-[#124191] font-black">Q:</span>
                                 <span>{item.q}</span>
                               </h4>
                               <p className="text-xs text-[#6B7280] leading-relaxed pl-3.5">{item.a}</p>
@@ -7231,7 +7231,7 @@ export default function OasisWorkplace() {
         </div>
 
         {/* Mobile Bottom Navigation Bar */}
-        <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#FFFFFF] border-t border-[#E5E7EB] pb-safe shadow-[0_-2px_8px_rgba(0,0,0,0.04)]">
+        <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#FFFFFF] border-t border-[#CBD5E1] pb-safe shadow-[0_-2px_8px_rgba(0,0,0,0.04)]">
           <div className="flex justify-around items-center px-2 py-2.5">
             {[
               { id: 'dashboard', label: 'Home', icon: Activity },
@@ -7251,7 +7251,7 @@ export default function OasisWorkplace() {
                       setSidebarOpen(false);
                     }
                   }}
-                  className={`flex flex-col items-center justify-center w-16 min-h-[36px] gap-1 transition-colors ${isSelected ? 'text-[#3B82F6]' : 'text-[#6B7280] hover:text-[#111827]'}`}
+                  className={`flex flex-col items-center justify-center w-16 min-h-[36px] gap-1 transition-colors ${isSelected ? 'text-[#124191]' : 'text-[#6B7280] hover:text-[#001135]'}`}
                 >
                   <item.icon className={`w-5 h-5 ${isSelected ? 'stroke-[2.25px]' : 'stroke-[1.75px]'}`} />
                   <span className={`text-[10px] ${isSelected ? 'font-bold' : 'font-medium'}`}>{item.label}</span>
@@ -7269,7 +7269,7 @@ export default function OasisWorkplace() {
           <motion.div
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-lg overflow-hidden my-8"
+            className="bg-white rounded-none shadow-2xl w-full max-w-lg overflow-hidden my-8"
           >
             <div className="bg-gradient-to-r from-indigo-600 to-indigo-700 px-6 py-4 flex items-center justify-between">
               <div>
@@ -7287,7 +7287,7 @@ export default function OasisWorkplace() {
                     value={dbCommitteeForm.id}
                     onChange={e => setDbCommitteeForm(p => ({ ...p, id: e.target.value }))}
                     placeholder="e.g. UNSC"
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6] disabled:opacity-50 disabled:bg-[#F3F4F6] uppercase"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191] disabled:opacity-50 disabled:bg-[#F3F4F6] uppercase"
                     disabled={!!editingDbCommittee}
                     required
                   />
@@ -7297,7 +7297,7 @@ export default function OasisWorkplace() {
                   <select
                     value={dbCommitteeForm.category}
                     onChange={e => setDbCommitteeForm(p => ({ ...p, category: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6] cursor-pointer"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191] cursor-pointer"
                     required
                   >
                     <option value="" disabled>Select Type</option>
@@ -7317,7 +7317,7 @@ export default function OasisWorkplace() {
                   value={dbCommitteeForm.name}
                   onChange={e => setDbCommitteeForm(p => ({ ...p, name: e.target.value }))}
                   placeholder="e.g. United Nations Security Council"
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   required
                 />
               </div>
@@ -7329,7 +7329,7 @@ export default function OasisWorkplace() {
                   onChange={e => setDbCommitteeForm(p => ({ ...p, topics: e.target.value }))}
                   placeholder="e.g. Cyber Warfare threats, Militarization of Outer Space"
                   rows={2}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-sm outline-none focus:border-[#3B82F6] resize-none"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-sm outline-none focus:border-[#124191] resize-none"
                 />
               </div>
 
@@ -7343,9 +7343,9 @@ export default function OasisWorkplace() {
                       value={dbCommitteeForm.backgroundGuide}
                       onChange={e => setDbCommitteeForm(p => ({ ...p, backgroundGuide: e.target.value }))}
                       placeholder="https://..."
-                      className="flex-1 bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-xs outline-none focus:border-[#3B82F6]"
+                      className="flex-1 bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-xs outline-none focus:border-[#124191]"
                     />
-                    <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-xl text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
+                    <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-none text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
                       Upload
                       <input type="file" accept="application/pdf" className="hidden" onChange={(e) => handleDbFileUpload(e, 'bg_guide')} disabled={isUploadingFile} />
                     </label>
@@ -7360,9 +7360,9 @@ export default function OasisWorkplace() {
                       value={dbCommitteeForm.rules}
                       onChange={e => setDbCommitteeForm(p => ({ ...p, rules: e.target.value }))}
                       placeholder="https://..."
-                      className="flex-1 bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-xs outline-none focus:border-[#3B82F6]"
+                      className="flex-1 bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-xs outline-none focus:border-[#124191]"
                     />
-                    <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-xl text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
+                    <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-none text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
                       Upload
                       <input type="file" accept="application/pdf" className="hidden" onChange={(e) => handleDbFileUpload(e, 'rules')} disabled={isUploadingFile} />
                     </label>
@@ -7377,9 +7377,9 @@ export default function OasisWorkplace() {
                       value={dbCommitteeForm.studyGuide}
                       onChange={e => setDbCommitteeForm(p => ({ ...p, studyGuide: e.target.value }))}
                       placeholder="https://..."
-                      className="flex-1 bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-xs outline-none focus:border-[#3B82F6]"
+                      className="flex-1 bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-xs outline-none focus:border-[#124191]"
                     />
-                    <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-xl text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
+                    <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-none text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
                       Upload
                       <input type="file" accept="application/pdf" className="hidden" onChange={(e) => handleDbFileUpload(e, 'study_guide')} disabled={isUploadingFile} />
                     </label>
@@ -7394,7 +7394,7 @@ export default function OasisWorkplace() {
                     type="number"
                     value={dbCommitteeForm.target}
                     onChange={e => setDbCommitteeForm(p => ({ ...p, target: Number(e.target.value) }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   />
                 </div>
                 <div>
@@ -7403,7 +7403,7 @@ export default function OasisWorkplace() {
                     type="number"
                     value={dbCommitteeForm.fee}
                     onChange={e => setDbCommitteeForm(p => ({ ...p, fee: Number(e.target.value) }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   />
                 </div>
               </div>
@@ -7416,9 +7416,9 @@ export default function OasisWorkplace() {
                     value={dbCommitteeForm.image}
                     onChange={e => setDbCommitteeForm(p => ({ ...p, image: e.target.value }))}
                     placeholder="https://..."
-                    className="flex-1 bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                    className="flex-1 bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   />
-                  <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-xl text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
+                  <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-none text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
                     Upload Photo
                     <input type="file" accept="image/*" className="hidden" onChange={(e) => handleDbFileUpload(e, 'comm_photo')} disabled={isUploadingFile} />
                   </label>
@@ -7432,20 +7432,20 @@ export default function OasisWorkplace() {
                   onChange={e => setDbCommitteeForm(p => ({ ...p, description: e.target.value }))}
                   placeholder="Provide a brief introductory description..."
                   rows={3}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-sm outline-none focus:border-[#3B82F6] resize-none"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-sm outline-none focus:border-[#124191] resize-none"
                 />
               </div>
 
               {isUploadingFile && (
                 <div className="text-xs text-indigo-650 font-bold flex items-center gap-1.5 animate-pulse">
-                  <Loader2 className="w-3.5 h-3.5 animate-spin text-[#3B82F6]" /> Uploading document to Firebase Storage...
+                  <Loader2 className="w-3.5 h-3.5 animate-spin text-[#124191]" /> Uploading document to Firebase Storage...
                 </div>
               )}
 
               <button
                 type="submit"
                 disabled={isUploadingFile}
-                className="w-full bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold py-3 rounded-xl transition-all cursor-pointer shadow-xs disabled:opacity-50"
+                className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold py-3 rounded-none transition-all cursor-pointer shadow-xs disabled:opacity-50"
               >
                 {editingDbCommittee ? 'Save Changes' : 'Create Committee'}
               </button>
@@ -7460,7 +7460,7 @@ export default function OasisWorkplace() {
           <motion.div
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-md overflow-hidden"
+            className="bg-white rounded-none shadow-2xl w-full max-w-md overflow-hidden"
           >
             <div className="bg-gradient-to-r from-indigo-600 to-indigo-700 px-6 py-4 flex items-center justify-between">
               <div>
@@ -7478,7 +7478,7 @@ export default function OasisWorkplace() {
                     value={dbPortfolioForm.id}
                     onChange={e => setDbPortfolioForm(p => ({ ...p, id: e.target.value }))}
                     placeholder="e.g. usa"
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6] disabled:opacity-50 disabled:bg-[#F3F4F6]"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191] disabled:opacity-50 disabled:bg-[#F3F4F6]"
                     disabled={!!editingDbPortfolio}
                     required
                   />
@@ -7491,7 +7491,7 @@ export default function OasisWorkplace() {
                     onChange={e => setDbPortfolioForm(p => ({ ...p, countryCode: e.target.value }))}
                     placeholder="e.g. US"
                     maxLength={2}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6] uppercase"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191] uppercase"
                   />
                 </div>
               </div>
@@ -7503,7 +7503,7 @@ export default function OasisWorkplace() {
                   value={dbPortfolioForm.country}
                   onChange={e => setDbPortfolioForm(p => ({ ...p, country: e.target.value }))}
                   placeholder="e.g. United States of America"
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   required
                 />
               </div>
@@ -7517,7 +7517,7 @@ export default function OasisWorkplace() {
                     onChange={e => setDbPortfolioForm(p => ({ ...p, minExperience: Number(e.target.value) }))}
                     placeholder="e.g. 0"
                     min={0}
-                    className="w-full bg-[#F9FAFB] border border-slate-250 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#F2F4F7] border border-slate-250 rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   />
                 </div>
                 <div>
@@ -7527,7 +7527,7 @@ export default function OasisWorkplace() {
                     value={dbPortfolioForm.email}
                     onChange={e => setDbPortfolioForm(p => ({ ...p, email: e.target.value }))}
                     placeholder="deleg@email.com"
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   />
                 </div>
               </div>
@@ -7538,7 +7538,7 @@ export default function OasisWorkplace() {
                     type="checkbox"
                     checked={dbPortfolioForm.isDoubleDelAllowed}
                     onChange={e => setDbPortfolioForm(p => ({ ...p, isDoubleDelAllowed: e.target.checked }))}
-                    className="w-4 h-4 rounded text-[#3B82F6] focus:ring-[#3B82F6]"
+                    className="w-4 h-4 rounded text-[#124191] focus:ring-[#124191]"
                   />
                   Double Delegate Allowed
                 </label>
@@ -7547,7 +7547,7 @@ export default function OasisWorkplace() {
                     type="checkbox"
                     checked={dbPortfolioForm.isVacant}
                     onChange={e => setDbPortfolioForm(p => ({ ...p, isVacant: e.target.checked }))}
-                    className="w-4 h-4 rounded text-[#3B82F6] focus:ring-[#3B82F6]"
+                    className="w-4 h-4 rounded text-[#124191] focus:ring-[#124191]"
                   />
                   Vacant Slot
                 </label>
@@ -7555,7 +7555,7 @@ export default function OasisWorkplace() {
 
               <button
                 type="submit"
-                className="w-full bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold py-3 rounded-xl transition-all cursor-pointer shadow-xs"
+                className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold py-3 rounded-none transition-all cursor-pointer shadow-xs"
               >
                 {editingDbPortfolio ? 'Save Changes' : 'Create Portfolio'}
               </button>
@@ -7570,7 +7570,7 @@ export default function OasisWorkplace() {
           <motion.div
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-md overflow-hidden my-8"
+            className="bg-white rounded-none shadow-2xl w-full max-w-md overflow-hidden my-8"
           >
             <div className="bg-gradient-to-r from-indigo-600 to-indigo-700 px-6 py-4 flex items-center justify-between">
               <div>
@@ -7588,7 +7588,7 @@ export default function OasisWorkplace() {
                     value={dbEbForm.name}
                     onChange={e => setDbEbForm(p => ({ ...p, name: e.target.value }))}
                     placeholder="e.g. John Doe"
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                     required
                   />
                 </div>
@@ -7599,7 +7599,7 @@ export default function OasisWorkplace() {
                     value={dbEbForm.role}
                     onChange={e => setDbEbForm(p => ({ ...p, role: e.target.value }))}
                     placeholder="e.g. Chairperson"
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                     required
                   />
                 </div>
@@ -7613,7 +7613,7 @@ export default function OasisWorkplace() {
                     value={dbEbForm.email}
                     onChange={e => setDbEbForm(p => ({ ...p, email: e.target.value }))}
                     placeholder="eb.member@kimun.com"
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                     required
                   />
                 </div>
@@ -7624,7 +7624,7 @@ export default function OasisWorkplace() {
                     value={dbEbForm.instagram}
                     onChange={e => setDbEbForm(p => ({ ...p, instagram: e.target.value }))}
                     placeholder="e.g. johndoe_mun"
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   />
                 </div>
               </div>
@@ -7637,9 +7637,9 @@ export default function OasisWorkplace() {
                     value={dbEbForm.photourl}
                     onChange={e => setDbEbForm(p => ({ ...p, photourl: e.target.value }))}
                     placeholder="https://..."
-                    className="flex-1 bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-xs outline-none focus:border-[#3B82F6]"
+                    className="flex-1 bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-xs outline-none focus:border-[#124191]"
                   />
-                  <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-xl text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
+                  <label className="bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-none text-xs font-bold border border-slate-250 cursor-pointer flex items-center justify-center shrink-0">
                     Upload
                     <input type="file" accept="image/*" className="hidden" onChange={(e) => handleDbFileUpload(e, 'eb_photo')} disabled={isUploadingFile} />
                   </label>
@@ -7653,7 +7653,7 @@ export default function OasisWorkplace() {
                   onChange={e => setDbEbForm(p => ({ ...p, bio: e.target.value }))}
                   placeholder="Enter short bio describing their MUN credentials..."
                   rows={3}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-sm outline-none focus:border-[#3B82F6] resize-none"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-sm outline-none focus:border-[#124191] resize-none"
                 />
               </div>
 
@@ -7666,7 +7666,7 @@ export default function OasisWorkplace() {
               <button
                 type="submit"
                 disabled={isUploadingFile}
-                className="w-full bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold py-3 rounded-xl transition-all cursor-pointer shadow-xs disabled:opacity-50"
+                className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold py-3 rounded-none transition-all cursor-pointer shadow-xs disabled:opacity-50"
               >
                 {editingDbEb ? 'Save Changes' : 'Create EB Member'}
               </button>
@@ -7682,7 +7682,7 @@ export default function OasisWorkplace() {
             initial={{ scale: 0.95, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.95, opacity: 0 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-4xl overflow-hidden flex flex-col my-8 max-h-[90vh]"
+            className="bg-white rounded-none shadow-2xl w-full max-w-4xl overflow-hidden flex flex-col my-8 max-h-[90vh]"
           >
             {/* Modal Header */}
             <div className="bg-gradient-to-r from-violet-600 to-indigo-700 px-6 py-4 flex items-center justify-between">
@@ -7708,32 +7708,32 @@ export default function OasisWorkplace() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 
                 {/* Left Column: OC Application Data */}
-                <div className="space-y-6 border-r border-[#E5E7EB] pr-0 md:pr-6 text-left">
+                <div className="space-y-6 border-r border-[#CBD5E1] pr-0 md:pr-6 text-left">
                   <div>
-                    <h3 className="text-xs font-bold text-[#3B82F6] uppercase tracking-wider mb-3 flex items-center gap-1.5">
+                    <h3 className="text-xs font-bold text-[#124191] uppercase tracking-wider mb-3 flex items-center gap-1.5">
                       <User className="w-4 h-4" /> Application Details
                     </h3>
-                    <div className="bg-[#F9FAFB] rounded-xl p-4 space-y-3 border border-[#E5E7EB]">
+                    <div className="bg-[#F2F4F7] rounded-none p-4 space-y-3 border border-[#CBD5E1]">
                       <div className="grid grid-cols-2 gap-3 text-xs">
                         <div>
                           <span className="text-[#6B7280] block font-medium">Contact Phone</span>
-                          <span className="font-bold text-[#111827]">{selectedApplicant.phone || 'N/A'}</span>
+                          <span className="font-bold text-[#001135]">{selectedApplicant.phone || 'N/A'}</span>
                         </div>
                         <div>
                           <span className="text-[#6B7280] block font-medium">Application Status</span>
-                          <span className="font-bold text-[#111827] capitalize">{selectedApplicant.status}</span>
+                          <span className="font-bold text-[#001135] capitalize">{selectedApplicant.status}</span>
                         </div>
                         <div className="col-span-2">
                           <span className="text-[#6B7280] block font-medium">College/Institution</span>
-                          <span className="font-bold text-[#111827]">{selectedApplicant.college || 'N/A'}</span>
+                          <span className="font-bold text-[#001135]">{selectedApplicant.college || 'N/A'}</span>
                         </div>
                         <div>
                           <span className="text-[#6B7280] block font-medium">Course/Degree</span>
-                          <span className="font-bold text-[#111827]">{selectedApplicant.course || 'N/A'}</span>
+                          <span className="font-bold text-[#001135]">{selectedApplicant.course || 'N/A'}</span>
                         </div>
                         <div>
                           <span className="text-[#6B7280] block font-medium">Year of Study</span>
-                          <span className="font-bold text-[#111827]">{selectedApplicant.year || 'N/A'}</span>
+                          <span className="font-bold text-[#001135]">{selectedApplicant.year || 'N/A'}</span>
                         </div>
                         <div>
                           <span className="text-[#6B7280] block font-medium">First Preference</span>
@@ -7743,12 +7743,12 @@ export default function OasisWorkplace() {
                         </div>
                         <div>
                           <span className="text-[#6B7280] block font-medium">Second Preference</span>
-                          <span className="font-bold text-[#2563EB] bg-[#EFF6FF] px-2 py-0.5 rounded-md border border-[#DBEAFE]">
+                          <span className="font-bold text-[#0c2d6b] bg-[#EEF2F8] px-2 py-0.5 rounded-md border border-[#DBEAFE]">
                             {recruitmentView === 'eb' ? `${selectedApplicant.committeePref2} (${selectedApplicant.rolePref2})` : selectedApplicant.pref2 || 'N/A'}
                           </span>
                         </div>
                         {selectedApplicant.status === 'welcomed' && recruitmentView === 'oc' && (
-                          <div className="col-span-2 pt-2 border-t border-[#E5E7EB]">
+                          <div className="col-span-2 pt-2 border-t border-[#CBD5E1]">
                             <span className="text-[#6B7280] block font-medium mb-1">Earned Points</span>
                             <div className="flex items-center gap-2">
                               <span className="font-bold text-[#F59E0B] bg-[#FFFBEB] px-3 py-1 rounded-md border border-amber-200 shadow-sm flex items-center gap-1.5">
@@ -7760,14 +7760,14 @@ export default function OasisWorkplace() {
                             </div>
                           </div>
                         )}
-                        <div className="col-span-2 pt-2 border-t border-[#E5E7EB]">
+                        <div className="col-span-2 pt-2 border-t border-[#CBD5E1]">
                           <span className="text-[#6B7280] block font-medium mb-1">Assigned Unit (Overwrite)</span>
                           {recruitmentView === 'eb' ? (
                             <div className="flex gap-2">
                               <select
                                 value={selectedApplicant.assignedCommittee || ''}
                                 onChange={(e) => handleUpdateAssignment(selectedApplicant.uid, 'assignedCommittee', e.target.value)}
-                                className="w-full bg-white border border-[#E5E7EB] rounded-lg px-2 py-1.5 text-xs font-bold text-slate-700 outline-none"
+                                className="w-full bg-white border border-[#CBD5E1] rounded-lg px-2 py-1.5 text-xs font-bold text-slate-700 outline-none"
                               >
                                 <option value="">No Committee Assigned</option>
                                 <option value="UNHRC">UNHRC</option>
@@ -7779,7 +7779,7 @@ export default function OasisWorkplace() {
                               <select
                                 value={selectedApplicant.assignedRole || ''}
                                 onChange={(e) => handleUpdateAssignment(selectedApplicant.uid, 'assignedRole', e.target.value)}
-                                className="w-full bg-white border border-[#E5E7EB] rounded-lg px-2 py-1.5 text-xs font-bold text-slate-700 outline-none"
+                                className="w-full bg-white border border-[#CBD5E1] rounded-lg px-2 py-1.5 text-xs font-bold text-slate-700 outline-none"
                               >
                                 <option value="">No Role Assigned</option>
                                 <option value="Chairperson">Chairperson</option>
@@ -7792,7 +7792,7 @@ export default function OasisWorkplace() {
                             <select
                               value={selectedApplicant.pref1 || ''}
                               onChange={(e) => handleUpdateAssignment(selectedApplicant.uid, 'pref1', e.target.value)}
-                              className="w-full bg-white border border-[#E5E7EB] rounded-lg px-2 py-1.5 text-xs font-bold text-slate-700 outline-none"
+                              className="w-full bg-white border border-[#CBD5E1] rounded-lg px-2 py-1.5 text-xs font-bold text-slate-700 outline-none"
                             >
                               <option value="" disabled>Select Primary Preference</option>
                               {DEPARTMENTS.slice(1).map(d => (
@@ -7811,7 +7811,7 @@ export default function OasisWorkplace() {
                       <h4 className="text-[10px] font-bold text-[#10B981] uppercase tracking-wider mb-1 flex items-center gap-1.5">
                         <CheckCircle2 className="w-3.5 h-3.5" /> AI Interview Evaluation
                       </h4>
-                      <div className="bg-[#ECFDF5] border border-emerald-100 rounded-xl p-3.5 text-xs text-emerald-900 leading-relaxed space-y-2">
+                      <div className="bg-[#ECFDF5] border border-emerald-100 rounded-none p-3.5 text-xs text-emerald-900 leading-relaxed space-y-2">
                         <div className="flex items-center gap-2">
                           <span className="font-bold">AI Score:</span>
                           <span className="bg-emerald-200 text-emerald-800 px-2 py-0.5 rounded-md font-bold">{selectedApplicant.interviewScore}/10</span>
@@ -7827,7 +7827,7 @@ export default function OasisWorkplace() {
                   {/* Prior Experience */}
                   <div>
                     <h4 className="text-[10px] font-bold text-[#6B7280] uppercase tracking-wider mb-1">Prior Experience</h4>
-                    <div className="bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl p-3.5 text-xs text-slate-700 max-h-32 overflow-y-auto leading-relaxed">
+                    <div className="bg-[#F2F4F7] border border-[#CBD5E1] rounded-none p-3.5 text-xs text-slate-700 max-h-32 overflow-y-auto leading-relaxed">
                       {selectedApplicant.experience ? (
                         <p className="whitespace-pre-line">{selectedApplicant.experience}</p>
                       ) : (
@@ -7839,7 +7839,7 @@ export default function OasisWorkplace() {
                   {/* SOP */}
                   <div>
                     <h4 className="text-[10px] font-bold text-[#6B7280] uppercase tracking-wider mb-1">Statement of Purpose</h4>
-                    <div className="bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl p-3.5 text-xs text-slate-700 max-h-32 overflow-y-auto leading-relaxed italic">
+                    <div className="bg-[#F2F4F7] border border-[#CBD5E1] rounded-none p-3.5 text-xs text-slate-700 max-h-32 overflow-y-auto leading-relaxed italic">
                       {selectedApplicant.statement ? (
                         <p className="whitespace-pre-line">"{selectedApplicant.statement}"</p>
                       ) : (
@@ -7850,11 +7850,11 @@ export default function OasisWorkplace() {
 
                   {/* Resume Link */}
                   {selectedApplicant.resume && (
-                    <div className="flex items-center justify-between bg-[#EFF6FF] border border-[#DBEAFE] rounded-xl p-3">
+                    <div className="flex items-center justify-between bg-[#EEF2F8] border border-[#DBEAFE] rounded-none p-3">
                       <div className="flex items-center gap-2">
-                        <FileText className="w-4 h-4 text-[#3B82F6]" />
+                        <FileText className="w-4 h-4 text-[#124191]" />
                         <div>
-                          <span className="text-xs font-bold text-[#111827]">Resume/CV URL</span>
+                          <span className="text-xs font-bold text-[#001135]">Resume/CV URL</span>
                           <span className="text-[10px] text-[#6B7280] block truncate max-w-[200px]">{selectedApplicant.resume}</span>
                         </div>
                       </div>
@@ -7862,7 +7862,7 @@ export default function OasisWorkplace() {
                         href={selectedApplicant.resume}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-[11px] px-3.5 py-1.5 rounded-lg transition-all"
+                        className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-[11px] px-3.5 py-1.5 rounded-lg transition-all"
                       >
                         Open Link
                       </a>
@@ -7871,10 +7871,10 @@ export default function OasisWorkplace() {
 
                   {/* Onboarding Documents & NDA Signed */}
                   <div>
-                    <h3 className="text-xs font-bold text-[#3B82F6] uppercase tracking-wider mb-3 flex items-center gap-1.5">
+                    <h3 className="text-xs font-bold text-[#124191] uppercase tracking-wider mb-3 flex items-center gap-1.5">
                       <ShieldCheck className="w-4 h-4" /> Onboarding & Verification Status
                     </h3>
-                    <div className="bg-[#F9FAFB] rounded-xl p-4 space-y-3.5 border border-[#E5E7EB]">
+                    <div className="bg-[#F2F4F7] rounded-none p-4 space-y-3.5 border border-[#CBD5E1]">
                       {/* Documents */}
                       <div>
                         <span className="text-[10px] font-bold text-[#6B7280] uppercase block mb-1.5">Submitted Documents</span>
@@ -7885,7 +7885,7 @@ export default function OasisWorkplace() {
                                 href={selectedApplicant.documents.collegeId}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="bg-white border border-[#E5E7EB] hover:border-indigo-400 rounded-lg p-2 text-center text-[10px] font-bold text-[#3B82F6] truncate block transition-all"
+                                className="bg-white border border-[#CBD5E1] hover:border-indigo-400 rounded-lg p-2 text-center text-[10px] font-bold text-[#124191] truncate block transition-all"
                                 title="College ID"
                               >
                                 🆔 College ID
@@ -7896,7 +7896,7 @@ export default function OasisWorkplace() {
                                 href={selectedApplicant.documents.aadhar}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="bg-white border border-[#E5E7EB] hover:border-indigo-400 rounded-lg p-2 text-center text-[10px] font-bold text-[#3B82F6] truncate block transition-all"
+                                className="bg-white border border-[#CBD5E1] hover:border-indigo-400 rounded-lg p-2 text-center text-[10px] font-bold text-[#124191] truncate block transition-all"
                                 title="Aadhar Card"
                               >
                                 💳 Aadhar Card
@@ -7907,7 +7907,7 @@ export default function OasisWorkplace() {
                                 href={selectedApplicant.documents.photo}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="bg-white border border-[#E5E7EB] hover:border-indigo-400 rounded-lg p-2 text-center text-[10px] font-bold text-[#3B82F6] truncate block transition-all"
+                                className="bg-white border border-[#CBD5E1] hover:border-indigo-400 rounded-lg p-2 text-center text-[10px] font-bold text-[#124191] truncate block transition-all"
                                 title="Passport Photo"
                               >
                                 📷 Photo Image
@@ -7923,7 +7923,7 @@ export default function OasisWorkplace() {
                       </div>
 
                       {/* NDA Sign */}
-                      <div className="border-t border-[#E5E7EB] pt-3 flex items-center justify-between text-xs">
+                      <div className="border-t border-[#CBD5E1] pt-3 flex items-center justify-between text-xs">
                         <div>
                           <span className="text-[10px] font-bold text-[#6B7280] uppercase block">NDA Contract</span>
                           <span className="font-semibold text-slate-700">
@@ -7945,7 +7945,7 @@ export default function OasisWorkplace() {
                           type="button"
                           onClick={() => handleDownloadContractPDF(selectedApplicant)}
                           disabled={downloadingContract}
-                          className="w-full mt-3 flex items-center justify-center gap-1.5 px-4 py-2 bg-[#3B82F6] hover:bg-[#2563EB] text-white text-[11px] rounded-[4px] transition-colors border-none uppercase font-bold cursor-pointer disabled:opacity-50"
+                          className="w-full mt-3 flex items-center justify-center gap-1.5 px-4 py-2 bg-[#124191] hover:bg-[#0c2d6b] text-white text-[11px] rounded-[4px] transition-colors border-none uppercase font-bold cursor-pointer disabled:opacity-50"
                         >
                           {downloadingContract ? (
                             <>
@@ -7965,17 +7965,17 @@ export default function OasisWorkplace() {
                 {/* Right Column: Supabase Legacy Delegate Database Lookup */}
                 <div className="space-y-6 text-left">
                   <div>
-                    <h3 className="text-xs font-bold text-[#3B82F6] uppercase tracking-wider mb-3 flex items-center gap-1.5">
+                    <h3 className="text-xs font-bold text-[#124191] uppercase tracking-wider mb-3 flex items-center gap-1.5">
                       <Globe className="w-4 h-4" /> Supabase Legacy Check
                     </h3>
 
                     {fetchingLegacyProfile ? (
-                      <div className="bg-[#F9FAFB] border border-[#E5E7EB] rounded-[12px] p-12 text-center flex flex-col items-center justify-center">
-                        <Loader2 className="w-6 h-6 text-[#3B82F6] animate-spin mb-2" />
+                      <div className="bg-[#F2F4F7] border border-[#CBD5E1] rounded-none p-12 text-center flex flex-col items-center justify-center">
+                        <Loader2 className="w-6 h-6 text-[#124191] animate-spin mb-2" />
                         <span className="text-xs font-semibold text-[#6B7280]">Retrieving legacy delegate profile...</span>
                       </div>
                     ) : legacyProfileError ? (
-                      <div className="bg-[#FEF2F2] border border-rose-100 text-rose-800 rounded-xl p-4 text-xs space-y-1">
+                      <div className="bg-[#FEF2F2] border border-rose-100 text-rose-800 rounded-none p-4 text-xs space-y-1">
                         <div className="font-bold flex items-center gap-1.5">
                           <AlertCircle className="w-4 h-4 text-[#EF4444]" /> Error Loading Legacy Profile
                         </div>
@@ -7991,7 +7991,7 @@ export default function OasisWorkplace() {
                         return (
                           <div className="space-y-4">
                             {/* Success badge */}
-                            <div className="bg-[#ECFDF5] border border-emerald-100 text-emerald-800 rounded-xl p-3.5 flex items-center gap-2.5">
+                            <div className="bg-[#ECFDF5] border border-emerald-100 text-emerald-800 rounded-none p-3.5 flex items-center gap-2.5">
                               <CheckCircle2 className="w-5 h-5 text-[#10B981] shrink-0" />
                               <div className="text-xs">
                                 <span className="font-extrabold block">Legacy Delegate Found</span>
@@ -8003,7 +8003,7 @@ export default function OasisWorkplace() {
 
                             {/* Blacklist banner */}
                             {isBlacklisted ? (
-                              <div className="bg-[#FEF2F2] border border-rose-200 text-rose-900 rounded-xl p-4 space-y-2">
+                              <div className="bg-[#FEF2F2] border border-rose-200 text-rose-900 rounded-none p-4 space-y-2">
                                 <div className="font-bold flex items-center gap-1.5 text-xs text-[#EF4444] uppercase tracking-wide">
                                   <Ban className="w-4 h-4 text-[#EF4444]" /> Security Alert: Blacklisted / Banned
                                 </div>
@@ -8023,63 +8023,63 @@ export default function OasisWorkplace() {
                                 </div>
                               </div>
                             ) : (
-                              <div className="bg-[#ECFDF5]/50 border border-emerald-100 text-emerald-900 rounded-xl p-3 flex items-center gap-2 text-xs">
+                              <div className="bg-[#ECFDF5]/50 border border-emerald-100 text-emerald-900 rounded-none p-3 flex items-center gap-2 text-xs">
                                 <Shield className="w-4 h-4 text-[#10B981]" />
                                 <span className="font-bold text-emerald-800">Security Pass: No legacy blacklist or ban record detected.</span>
                               </div>
                             )}
 
                             {/* Delegate particulars */}
-                            <div className="bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl p-4 space-y-3 text-xs">
+                            <div className="bg-[#F2F4F7] border border-[#CBD5E1] rounded-none p-4 space-y-3 text-xs">
                               <span className="text-[10px] font-bold text-[#6B7280] uppercase block mb-1">Legacy Registration Details</span>
                               <div className="grid grid-cols-2 gap-3">
                                 <div>
                                   <span className="text-[#6B7280] block font-medium">Primary Delegate Name</span>
-                                  <span className="font-bold text-[#111827]">{legacyProfile.full_name || 'N/A'}</span>
+                                  <span className="font-bold text-[#001135]">{legacyProfile.full_name || 'N/A'}</span>
                                 </div>
                                 <div>
                                   <span className="text-[#6B7280] block font-medium">Primary Email</span>
-                                  <span className="font-bold text-[#111827] truncate block max-w-[150px]" title={legacyProfile.email}>{legacyProfile.email || 'N/A'}</span>
+                                  <span className="font-bold text-[#001135] truncate block max-w-[150px]" title={legacyProfile.email}>{legacyProfile.email || 'N/A'}</span>
                                 </div>
                                 {legacyProfile.joint_delegate_name && (
                                   <>
                                     <div>
                                       <span className="text-[#6B7280] block font-medium">Joint Delegate Name</span>
-                                      <span className="font-bold text-[#111827]">{legacyProfile.joint_delegate_name}</span>
+                                      <span className="font-bold text-[#001135]">{legacyProfile.joint_delegate_name}</span>
                                     </div>
                                     <div>
                                       <span className="text-[#6B7280] block font-medium">Joint Email</span>
-                                      <span className="font-bold text-[#111827] truncate block max-w-[150px]" title={legacyProfile.joint_delegate_email}>{legacyProfile.joint_delegate_email || 'N/A'}</span>
+                                      <span className="font-bold text-[#001135] truncate block max-w-[150px]" title={legacyProfile.joint_delegate_email}>{legacyProfile.joint_delegate_email || 'N/A'}</span>
                                     </div>
                                   </>
                                 )}
                                 <div>
                                   <span className="text-[#6B7280] block font-medium">Institution</span>
-                                  <span className="font-bold text-[#111827]">{legacyProfile.institution || 'N/A'}</span>
+                                  <span className="font-bold text-[#001135]">{legacyProfile.institution || 'N/A'}</span>
                                 </div>
                                 <div>
                                   <span className="text-[#6B7280] block font-medium">Location</span>
-                                  <span className="font-bold text-[#111827]">{legacyProfile.city ? `${legacyProfile.city}, ` : ''}{legacyProfile.country || 'N/A'}</span>
+                                  <span className="font-bold text-[#001135]">{legacyProfile.city ? `${legacyProfile.city}, ` : ''}{legacyProfile.country || 'N/A'}</span>
                                 </div>
                                 <div>
                                   <span className="text-[#6B7280] block font-medium">Conference</span>
-                                  <span className="font-bold text-[#111827]">{legacyProfile.conference_name || 'KIMUN'} ({legacyProfile.year})</span>
+                                  <span className="font-bold text-[#001135]">{legacyProfile.conference_name || 'KIMUN'} ({legacyProfile.year})</span>
                                 </div>
                                 <div>
                                   <span className="text-[#6B7280] block font-medium">Allocated Committee</span>
-                                  <span className="font-bold text-[#111827]">{legacyProfile.committee || 'N/A'}</span>
+                                  <span className="font-bold text-[#001135]">{legacyProfile.committee || 'N/A'}</span>
                                 </div>
                                 <div>
                                   <span className="text-[#6B7280] block font-medium">Allocated Portfolio</span>
-                                  <span className="font-bold text-[#111827]">{legacyProfile.portfolio || 'N/A'}</span>
+                                  <span className="font-bold text-[#001135]">{legacyProfile.portfolio || 'N/A'}</span>
                                 </div>
                                 <div>
                                   <span className="text-[#6B7280] block font-medium">MUNs Attended</span>
-                                  <span className="font-bold text-[#111827]">{legacyProfile.number_of_mun_attended ?? 'N/A'}</span>
+                                  <span className="font-bold text-[#001135]">{legacyProfile.number_of_mun_attended ?? 'N/A'}</span>
                                 </div>
                                 <div className="col-span-2">
                                   <span className="text-[#6B7280] block font-medium">Awards Received</span>
-                                  <span className="font-bold text-[#2563EB] bg-[#EFF6FF] border border-[#DBEAFE] rounded-md px-2 py-0.5 inline-block mt-0.5">
+                                  <span className="font-bold text-[#0c2d6b] bg-[#EEF2F8] border border-[#DBEAFE] rounded-md px-2 py-0.5 inline-block mt-0.5">
                                     {legacyProfile.awards || 'None'}
                                   </span>
                                 </div>
@@ -8089,7 +8089,7 @@ export default function OasisWorkplace() {
                         )
                       })()
                     ) : (
-                      <div className="bg-[#F9FAFB] border border-[#E5E7EB] border-dashed rounded-xl p-8 text-center text-xs text-[#6B7280]">
+                      <div className="bg-[#F2F4F7] border border-[#CBD5E1] border-dashed rounded-none p-8 text-center text-xs text-[#6B7280]">
                         <Info className="w-5 h-5 text-slate-300 mx-auto mb-1.5" />
                         <span>No legacy delegate record found in Supabase for this applicant's credentials (email or phone). First-time attendee.</span>
                       </div>
@@ -8101,7 +8101,7 @@ export default function OasisWorkplace() {
             </div>
 
             {/* Modal Footer */}
-            <div className="bg-[#F9FAFB] border-t border-[#E5E7EB] px-6 py-4 flex items-center justify-between gap-3">
+            <div className="bg-[#F2F4F7] border-t border-[#CBD5E1] px-6 py-4 flex items-center justify-between gap-3">
               <div className="text-[10px] text-[#6B7280] font-bold uppercase">
                 Submitted: {selectedApplicant.submittedAt ? new Date(selectedApplicant.submittedAt).toLocaleDateString() : 'N/A'}
               </div>
@@ -8109,7 +8109,7 @@ export default function OasisWorkplace() {
                   {(selectedApplicant.status === 'welcomed') && (
                     <button
                       onClick={() => handleGenerateIDCard(selectedApplicant)}
-                      className="bg-[#3B82F6] hover:bg-[#2563EB] text-white border border-transparent font-bold text-xs px-4 py-2 rounded-xl transition-all cursor-pointer flex items-center gap-1.5"
+                      className="bg-[#124191] hover:bg-[#0c2d6b] text-white border border-transparent font-bold text-xs px-4 py-2 rounded-none transition-all cursor-pointer flex items-center gap-1.5"
                     >
                       <QrCode className="w-3.5 h-3.5" /> Generate ID Card
                     </button>
@@ -8120,7 +8120,7 @@ export default function OasisWorkplace() {
                       handleUpdateApplicationStatus(selectedApplicant.uid, 'rejected', selectedApplicant.email, selectedApplicant.name)
                       setSelectedApplicant(prev => prev ? { ...prev, status: 'rejected' } : null)
                     }}
-                    className="bg-[#FEF2F2] hover:bg-rose-100 text-[#EF4444] border border-rose-200 font-bold text-xs px-4 py-2 rounded-xl transition-all cursor-pointer"
+                    className="bg-[#FEF2F2] hover:bg-rose-100 text-[#EF4444] border border-rose-200 font-bold text-xs px-4 py-2 rounded-none transition-all cursor-pointer"
                   >
                     Reject Applicant
                   </button>
@@ -8131,7 +8131,7 @@ export default function OasisWorkplace() {
                       handleUpdateApplicationStatus(selectedApplicant.uid, 'welcomed', selectedApplicant.email, selectedApplicant.name)
                       setSelectedApplicant(prev => prev ? { ...prev, status: 'welcomed' } : null)
                     }}
-                    className="bg-[#10B981] hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2 rounded-xl transition-all cursor-pointer shadow-sm shadow-emerald-600/10"
+                    className="bg-[#10B981] hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2 rounded-none transition-all cursor-pointer shadow-sm shadow-emerald-600/10"
                   >
                     Approve & Welcome
                   </button>
@@ -8141,7 +8141,7 @@ export default function OasisWorkplace() {
                     setShowAppDetailsModal(false)
                     setSelectedApplicant(null)
                   }}
-                  className="bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-xs px-4 py-2 rounded-xl transition-all cursor-pointer"
+                  className="bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-xs px-4 py-2 rounded-none transition-all cursor-pointer"
                 >
                   Close
                 </button>
@@ -8158,7 +8158,7 @@ export default function OasisWorkplace() {
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-lg overflow-hidden"
+            className="bg-white rounded-none shadow-2xl w-full max-w-lg overflow-hidden"
           >
             <div className="bg-gradient-to-r from-indigo-600 to-indigo-700 px-6 py-4 flex items-center justify-between">
               <div>
@@ -8174,7 +8174,7 @@ export default function OasisWorkplace() {
                   type="text"
                   value={committeeForm.name}
                   onChange={e => setCommitteeForm(p => ({ ...p, name: e.target.value }))}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   required
                 />
               </div>
@@ -8185,7 +8185,7 @@ export default function OasisWorkplace() {
                     type="number"
                     value={committeeForm.target}
                     onChange={e => setCommitteeForm(p => ({ ...p, target: parseInt(e.target.value) || 1 }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                     required
                   />
                 </div>
@@ -8195,7 +8195,7 @@ export default function OasisWorkplace() {
                     type="number"
                     value={committeeForm.fee || ''}
                     onChange={e => setCommitteeForm(p => ({ ...p, fee: parseFloat(e.target.value) || 0 }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                     required
                   />
                 </div>
@@ -8205,7 +8205,7 @@ export default function OasisWorkplace() {
                 <select
                   value={committeeForm.category}
                   onChange={e => setCommitteeForm(p => ({ ...p, category: e.target.value }))}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                 >
                   <option>Premium Single</option>
                   <option>Double/Single</option>
@@ -8214,8 +8214,8 @@ export default function OasisWorkplace() {
                 </select>
               </div>
               <div className="flex gap-3 pt-2">
-                <button type="button" onClick={() => setShowCommitteeModal(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-xl transition-all">Cancel</button>
-                <button type="submit" className="flex-1 bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold py-2.5 rounded-xl transition-all">
+                <button type="button" onClick={() => setShowCommitteeModal(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-none transition-all">Cancel</button>
+                <button type="submit" className="flex-1 bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold py-2.5 rounded-none transition-all">
                   {editingCommittee ? 'Save' : 'Add'}
                 </button>
               </div>
@@ -8231,7 +8231,7 @@ export default function OasisWorkplace() {
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-lg overflow-hidden"
+            className="bg-white rounded-none shadow-2xl w-full max-w-lg overflow-hidden"
           >
             <div className="bg-gradient-to-r from-rose-600 to-rose-700 px-6 py-4 flex items-center justify-between">
               <div>
@@ -8247,7 +8247,7 @@ export default function OasisWorkplace() {
                   <select
                     value={expenseForm.dept}
                     onChange={e => setExpenseForm(p => ({ ...p, dept: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   >
                     {DEPARTMENTS.slice(1).map(d => <option key={d.name}>{d.name}</option>)}
                   </select>
@@ -8257,7 +8257,7 @@ export default function OasisWorkplace() {
                   <select
                     value={expenseForm.status}
                     onChange={e => setExpenseForm(p => ({ ...p, status: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   >
                     <option>Pending</option><option>Paid</option><option>Ordered</option>
                   </select>
@@ -8269,7 +8269,7 @@ export default function OasisWorkplace() {
                   type="text"
                   value={expenseForm.item}
                   onChange={e => setExpenseForm(p => ({ ...p, item: e.target.value }))}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   required
                 />
               </div>
@@ -8280,7 +8280,7 @@ export default function OasisWorkplace() {
                     value={expenseForm.qty}
                     onChange={e => setExpenseForm(p => ({ ...p, qty: parseInt(e.target.value) || 1 }))}
                     disabled={expenseForm.isPerDelegate}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-center disabled:opacity-50"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-center disabled:opacity-50"
                   />
                 </div>
                 <div>
@@ -8288,7 +8288,7 @@ export default function OasisWorkplace() {
                   <input type="number"
                     value={expenseForm.unitCost || ''}
                     onChange={e => setExpenseForm(p => ({ ...p, unitCost: parseFloat(e.target.value) || 0 }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-right"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-right"
                   />
                 </div>
                 <div>
@@ -8296,7 +8296,7 @@ export default function OasisWorkplace() {
                   <input type="number"
                     value={expenseForm.actualCost || ''}
                     onChange={e => setExpenseForm(p => ({ ...p, actualCost: parseFloat(e.target.value) || 0 }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-right"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-right"
                   />
                 </div>
               </div>
@@ -8305,8 +8305,8 @@ export default function OasisWorkplace() {
                 <span className="text-xs font-semibold text-slate-600">Per-delegate scaling</span>
               </label>
               <div className="flex gap-3 pt-2">
-                <button type="button" onClick={() => setShowExpenseModal(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-xl transition-all">Cancel</button>
-                <button type="submit" className="flex-1 bg-[#EF4444] hover:bg-[#DC2626] text-white font-bold py-2.5 rounded-xl transition-all">
+                <button type="button" onClick={() => setShowExpenseModal(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-none transition-all">Cancel</button>
+                <button type="submit" className="flex-1 bg-[#EF4444] hover:bg-[#DC2626] text-white font-bold py-2.5 rounded-none transition-all">
                   {editingExpense ? 'Save' : 'Add'}
                 </button>
               </div>
@@ -8322,7 +8322,7 @@ export default function OasisWorkplace() {
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-lg overflow-hidden"
+            className="bg-white rounded-none shadow-2xl w-full max-w-lg overflow-hidden"
           >
             <div className="bg-gradient-to-r from-emerald-600 to-emerald-700 px-6 py-4 flex items-center justify-between">
               <div>
@@ -8338,7 +8338,7 @@ export default function OasisWorkplace() {
                   <select
                     value={revenueForm.category}
                     onChange={e => setRevenueForm(p => ({ ...p, category: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   >
                     <option>Sponsorships</option><option>Grants</option>
                   </select>
@@ -8348,7 +8348,7 @@ export default function OasisWorkplace() {
                   <select
                     value={revenueForm.status}
                     onChange={e => setRevenueForm(p => ({ ...p, status: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   >
                     <option>In Progress</option><option>Partially Received</option><option>Completed</option>
                   </select>
@@ -8360,7 +8360,7 @@ export default function OasisWorkplace() {
                   type="text"
                   value={revenueForm.source}
                   onChange={e => setRevenueForm(p => ({ ...p, source: e.target.value }))}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   required
                 />
               </div>
@@ -8370,7 +8370,7 @@ export default function OasisWorkplace() {
                   <input type="number"
                     value={revenueForm.target || ''}
                     onChange={e => setRevenueForm(p => ({ ...p, target: parseFloat(e.target.value) || 0 }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-right"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-right"
                   />
                 </div>
                 <div>
@@ -8378,13 +8378,13 @@ export default function OasisWorkplace() {
                   <input type="number"
                     value={revenueForm.actual || ''}
                     onChange={e => setRevenueForm(p => ({ ...p, actual: parseFloat(e.target.value) || 0 }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-right"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-right"
                   />
                 </div>
               </div>
               <div className="flex gap-3 pt-2">
-                <button type="button" onClick={() => setShowRevenueModal(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-xl transition-all">Cancel</button>
-                <button type="submit" className="flex-1 bg-[#10B981] hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl transition-all">
+                <button type="button" onClick={() => setShowRevenueModal(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-none transition-all">Cancel</button>
+                <button type="submit" className="flex-1 bg-[#10B981] hover:bg-emerald-700 text-white font-bold py-2.5 rounded-none transition-all">
                   {editingRevenue ? 'Save' : 'Add'}
                 </button>
               </div>
@@ -8417,11 +8417,11 @@ export default function OasisWorkplace() {
             
             <form onSubmit={handleVerifyTask} className="p-6 space-y-5">
               <div className="space-y-4">
-                <div className="bg-[#F9FAFB] p-4 rounded-xl border border-[#E5E7EB]">
-                  <h4 className="font-bold text-[#111827] text-sm mb-1">{awardingPointsTask.title}</h4>
+                <div className="bg-[#F2F4F7] p-4 rounded-none border border-[#CBD5E1]">
+                  <h4 className="font-bold text-[#001135] text-sm mb-1">{awardingPointsTask.title}</h4>
                   <p className="text-xs text-[#6B7280] line-clamp-2">{awardingPointsTask.description}</p>
-                  <div className="flex gap-2 mt-3 pt-3 border-t border-[#E5E7EB]">
-                    <span className="text-[10px] font-bold bg-indigo-100 text-[#2563EB] px-2 py-1 rounded">Assignee: {awardingPointsTask.assignee === 'ALL' ? 'Whole Department' : awardingPointsTask.assignee}</span>
+                  <div className="flex gap-2 mt-3 pt-3 border-t border-[#CBD5E1]">
+                    <span className="text-[10px] font-bold bg-indigo-100 text-[#0c2d6b] px-2 py-1 rounded">Assignee: {awardingPointsTask.assignee === 'ALL' ? 'Whole Department' : awardingPointsTask.assignee}</span>
                     <span className="text-[10px] font-bold bg-emerald-100 text-[#10B981] px-2 py-1 rounded">Max Points: {awardingPointsTask.maxPoints || 0}</span>
                   </div>
                 </div>
@@ -8432,7 +8432,7 @@ export default function OasisWorkplace() {
                     type="number"
                     min="0"
                     max={awardingPointsTask.maxPoints || 1000}
-                    className="w-full px-4 py-3 bg-white border border-[#E5E7EB] rounded-xl text-lg font-bold text-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#3B82F6]"
+                    className="w-full px-4 py-3 bg-white border border-[#CBD5E1] rounded-none text-lg font-bold text-[#0c2d6b] focus:outline-none focus:ring-2 focus:ring-[#124191]"
                     value={pointsToAward}
                     onChange={(e) => setPointsToAward(parseInt(e.target.value) || 0)}
                     required
@@ -8445,8 +8445,8 @@ export default function OasisWorkplace() {
                 <button type="button" onClick={() => {
                   setAwardingPointsTask(null)
                   setPointsToAward(0)
-                }} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-3 rounded-xl transition-all">Cancel</button>
-                <button type="submit" className="flex-1 bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold py-3 rounded-xl transition-all shadow-md shadow-indigo-200">
+                }} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-3 rounded-none transition-all">Cancel</button>
+                <button type="submit" className="flex-1 bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold py-3 rounded-none transition-all shadow-md shadow-indigo-200">
                   Verify & Award
                 </button>
               </div>
@@ -8461,7 +8461,7 @@ export default function OasisWorkplace() {
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-lg overflow-hidden"
+            className="bg-white rounded-none shadow-2xl w-full max-w-lg overflow-hidden"
           >
             <div className="bg-gradient-to-r from-indigo-600 to-indigo-700 px-6 py-4 flex items-center justify-between">
               <div>
@@ -8477,7 +8477,7 @@ export default function OasisWorkplace() {
                   type="text"
                   value={taskForm.title}
                   onChange={(e) => setTaskForm(prev => ({ ...prev, title: e.target.value }))}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                   required
                 />
               </div>
@@ -8486,7 +8486,7 @@ export default function OasisWorkplace() {
                 <textarea
                   value={taskForm.description}
                   onChange={(e) => setTaskForm(prev => ({ ...prev, description: e.target.value }))}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-sm outline-none focus:border-[#3B82F6] h-20 resize-none"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-sm outline-none focus:border-[#124191] h-20 resize-none"
                   required
                 />
               </div>
@@ -8497,7 +8497,7 @@ export default function OasisWorkplace() {
                     value={taskForm.notes}
                     onChange={(e) => setTaskForm(prev => ({ ...prev, notes: e.target.value }))}
                     placeholder="Internal notes..."
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-sm outline-none focus:border-[#3B82F6] h-16 resize-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-sm outline-none focus:border-[#124191] h-16 resize-none"
                   />
                 </div>
                 <div>
@@ -8506,7 +8506,7 @@ export default function OasisWorkplace() {
                     value={taskForm.remarks}
                     onChange={(e) => setTaskForm(prev => ({ ...prev, remarks: e.target.value }))}
                     placeholder="Final remarks..."
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-sm outline-none focus:border-[#3B82F6] h-16 resize-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-sm outline-none focus:border-[#124191] h-16 resize-none"
                   />
                 </div>
               </div>
@@ -8517,7 +8517,7 @@ export default function OasisWorkplace() {
                   value={taskForm.attachments}
                   onChange={(e) => setTaskForm(prev => ({ ...prev, attachments: e.target.value }))}
                   placeholder="https://drive.google.com/..."
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-[#3B82F6]"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-[#124191]"
                 />
               </div>
               <div className="grid grid-cols-2 gap-4">
@@ -8526,7 +8526,7 @@ export default function OasisWorkplace() {
                   <select
                     value={taskForm.department}
                     onChange={(e) => setTaskForm(prev => ({ ...prev, department: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   >
                     {DEPARTMENTS.slice(1).map(d => (
                       <option key={d.name} value={d.name}>{d.name}</option>
@@ -8539,7 +8539,7 @@ export default function OasisWorkplace() {
                     type="date"
                     value={taskForm.dueDate}
                     onChange={(e) => setTaskForm(prev => ({ ...prev, dueDate: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                     required
                   />
                 </div>
@@ -8550,7 +8550,7 @@ export default function OasisWorkplace() {
                   <select
                     value={taskForm.priority}
                     onChange={(e) => setTaskForm(prev => ({ ...prev, priority: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   >
                     <option value="low">Low</option>
                     <option value="medium">Medium</option>
@@ -8560,13 +8560,13 @@ export default function OasisWorkplace() {
                 <div>
                   <label className="text-[10px] font-bold text-[#6B7280] uppercase block mb-1">Assignees</label>
                   {role === 'admin' ? (
-                    <div className="bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl p-3 max-h-40 overflow-y-auto space-y-2">
-                      <label className="flex items-center gap-2 text-sm cursor-pointer border-b border-[#E5E7EB] pb-2 mb-2">
+                    <div className="bg-[#F2F4F7] border border-[#CBD5E1] rounded-none p-3 max-h-40 overflow-y-auto space-y-2">
+                      <label className="flex items-center gap-2 text-sm cursor-pointer border-b border-[#CBD5E1] pb-2 mb-2">
                         <input type="checkbox" checked={taskForm.assignee === 'ALL'} onChange={(e) => {
                            if (e.target.checked) setTaskForm(prev => ({ ...prev, assignee: 'ALL' }))
                            else setTaskForm(prev => ({ ...prev, assignee: '' }))
                         }} className="rounded cursor-pointer" />
-                        <span className="font-bold text-[#2563EB]">All (Whole Department)</span>
+                        <span className="font-bold text-[#0c2d6b]">All (Whole Department)</span>
                       </label>
                       {dbApplications.filter(a => a.status === 'welcomed' && (a.pref1 === taskForm.department || a.department === taskForm.department)).length === 0 && (
                         <p className="text-xs text-[#6B7280] italic py-1">No welcomed members in this department yet.</p>
@@ -8593,14 +8593,14 @@ export default function OasisWorkplace() {
                       value={taskForm.assignee}
                       onChange={(e) => setTaskForm(prev => ({ ...prev, assignee: e.target.value }))}
                       placeholder="Optional Assignee Names (comma separated)"
-                      className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                      className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                     />
                   )}
                 </div>
               </div>
               <div className="flex gap-3 pt-2">
-                <button type="button" onClick={() => setShowTaskForm(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-xl transition-all">Cancel</button>
-                <button type="submit" className="flex-1 bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold py-2.5 rounded-xl transition-all">
+                <button type="button" onClick={() => setShowTaskForm(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-none transition-all">Cancel</button>
+                <button type="submit" className="flex-1 bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold py-2.5 rounded-none transition-all">
                   {editingTask ? 'Save Changes' : 'Create Task'}
                 </button>
               </div>
@@ -8616,7 +8616,7 @@ export default function OasisWorkplace() {
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-lg overflow-hidden"
+            className="bg-white rounded-none shadow-2xl w-full max-w-lg overflow-hidden"
           >
             <div className="bg-gradient-to-r from-teal-600 to-teal-700 px-6 py-4 flex items-center justify-between">
               <div>
@@ -8632,7 +8632,7 @@ export default function OasisWorkplace() {
                   type="text"
                   value={assetForm.name}
                   onChange={(e) => setAssetForm(prev => ({ ...prev, name: e.target.value }))}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-teal-500"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-teal-500"
                   required
                 />
               </div>
@@ -8644,7 +8644,7 @@ export default function OasisWorkplace() {
                     min="1"
                     value={assetForm.quantity}
                     onChange={(e) => setAssetForm(prev => ({ ...prev, quantity: parseInt(e.target.value) || 1 }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                     required
                   />
                 </div>
@@ -8655,7 +8655,7 @@ export default function OasisWorkplace() {
                     min="0"
                     value={assetForm.cost || ''}
                     onChange={(e) => setAssetForm(prev => ({ ...prev, cost: parseFloat(e.target.value) || 0 }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                     required
                   />
                 </div>
@@ -8666,7 +8666,7 @@ export default function OasisWorkplace() {
                   <select
                     value={assetForm.department}
                     onChange={(e) => setAssetForm(prev => ({ ...prev, department: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   >
                     {DEPARTMENTS.slice(1).map(d => (
                       <option key={d.name} value={d.name}>{d.name}</option>
@@ -8678,7 +8678,7 @@ export default function OasisWorkplace() {
                   <select
                     value={assetForm.status}
                     onChange={(e) => setAssetForm(prev => ({ ...prev, status: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   >
                     <option value="acquired">Acquired</option>
                     <option value="pending">Pending</option>
@@ -8687,8 +8687,8 @@ export default function OasisWorkplace() {
                 </div>
               </div>
               <div className="flex gap-3 pt-2">
-                <button type="button" onClick={() => setShowAssetForm(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-xl transition-all">Cancel</button>
-                <button type="submit" className="flex-1 bg-teal-600 hover:bg-teal-700 text-white font-bold py-2.5 rounded-xl transition-all">
+                <button type="button" onClick={() => setShowAssetForm(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-none transition-all">Cancel</button>
+                <button type="submit" className="flex-1 bg-teal-600 hover:bg-teal-700 text-white font-bold py-2.5 rounded-none transition-all">
                   {editingAsset ? 'Save Asset' : 'Add Asset'}
                 </button>
               </div>
@@ -8704,7 +8704,7 @@ export default function OasisWorkplace() {
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-lg overflow-hidden"
+            className="bg-white rounded-none shadow-2xl w-full max-w-lg overflow-hidden"
           >
             <div className="bg-gradient-to-r from-orange-500 to-orange-600 px-6 py-4 flex items-center justify-between">
               <div>
@@ -8720,7 +8720,7 @@ export default function OasisWorkplace() {
                   type="text"
                   value={announcementForm.title}
                   onChange={(e) => setAnnouncementForm(prev => ({ ...prev, title: e.target.value }))}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none focus:border-orange-500"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none focus:border-orange-500"
                   required
                 />
               </div>
@@ -8729,7 +8729,7 @@ export default function OasisWorkplace() {
                 <textarea
                   value={announcementForm.content}
                   onChange={(e) => setAnnouncementForm(prev => ({ ...prev, content: e.target.value }))}
-                  className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2 text-sm outline-none focus:border-orange-500 h-24 resize-none"
+                  className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2 text-sm outline-none focus:border-orange-500 h-24 resize-none"
                   required
                 />
               </div>
@@ -8739,7 +8739,7 @@ export default function OasisWorkplace() {
                   <select
                     value={announcementForm.department}
                     onChange={(e) => setAnnouncementForm(prev => ({ ...prev, department: e.target.value }))}
-                    className="w-full bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl px-3 py-2.5 text-sm outline-none"
+                    className="w-full bg-[#F2F4F7] border border-[#CBD5E1] rounded-none px-3 py-2.5 text-sm outline-none"
                   >
                     {DEPARTMENTS.slice(1).map(d => (
                       <option key={d.name} value={d.name}>{d.name}</option>
@@ -8752,14 +8752,14 @@ export default function OasisWorkplace() {
                     id="pinAnnouncementForm"
                     checked={announcementForm.isPinned}
                     onChange={(e) => setAnnouncementForm(prev => ({ ...prev, isPinned: e.target.checked }))}
-                    className="rounded text-orange-500 focus:ring-orange-500 bg-[#F9FAFB]"
+                    className="rounded text-orange-500 focus:ring-orange-500 bg-[#F2F4F7]"
                   />
                   <label htmlFor="pinAnnouncementForm" className="text-xs font-semibold text-slate-600 cursor-pointer">Pin to top</label>
                 </div>
               </div>
               <div className="flex gap-3 pt-2">
-                <button type="button" onClick={() => setShowAnnouncementForm(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-xl transition-all">Cancel</button>
-                <button type="submit" className="flex-1 bg-orange-600 hover:bg-orange-700 text-white font-bold py-2.5 rounded-xl transition-all">
+                <button type="button" onClick={() => setShowAnnouncementForm(false)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-none transition-all">Cancel</button>
+                <button type="submit" className="flex-1 bg-orange-600 hover:bg-orange-700 text-white font-bold py-2.5 rounded-none transition-all">
                   {editingAnnouncement ? 'Save Changes' : 'Broadcast'}
                 </button>
               </div>
@@ -8774,22 +8774,22 @@ export default function OasisWorkplace() {
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
-            className="bg-white rounded-[12px] shadow-2xl w-full max-w-sm overflow-hidden"
+            className="bg-white rounded-none shadow-2xl w-full max-w-sm overflow-hidden"
           >
             <div className="bg-[#FEF2F2] px-6 py-4 flex items-center gap-3">
               <div className="w-10 h-10 rounded-full bg-rose-100 flex items-center justify-center">
                 <Trash2 className="w-5 h-5 text-[#EF4444]" />
               </div>
               <div>
-                <h2 className="font-bold text-[#111827] text-sm">Confirm Delete</h2>
+                <h2 className="font-bold text-[#001135] text-sm">Confirm Delete</h2>
                 <p className="text-[#6B7280] text-xs">This action cannot be undone</p>
               </div>
             </div>
             <div className="p-6">
-              <p className="text-slate-600 text-sm">Remove <span className="font-bold text-[#111827]">{deleteConfirm.name}</span> permanently?</p>
+              <p className="text-slate-600 text-sm">Remove <span className="font-bold text-[#001135]">{deleteConfirm.name}</span> permanently?</p>
               <div className="flex gap-3 mt-5">
-                <button onClick={() => setDeleteConfirm(null)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2 rounded-xl transition-all">Cancel</button>
-                <button onClick={handleConfirmDelete} className="flex-1 bg-[#EF4444] hover:bg-[#DC2626] text-white font-bold py-2 rounded-xl transition-all">Delete</button>
+                <button onClick={() => setDeleteConfirm(null)} className="flex-1 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 font-bold py-2 rounded-none transition-all">Cancel</button>
+                <button onClick={handleConfirmDelete} className="flex-1 bg-[#EF4444] hover:bg-[#DC2626] text-white font-bold py-2 rounded-none transition-all">Delete</button>
               </div>
             </div>
           </motion.div>
@@ -8802,13 +8802,13 @@ export default function OasisWorkplace() {
           <motion.div
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
-            className="bg-white border border-[#E5E7EB] p-6 rounded-[12px] shadow-2xl max-w-sm w-full text-center space-y-4"
+            className="bg-white border border-[#CBD5E1] p-6 rounded-none shadow-2xl max-w-sm w-full text-center space-y-4"
           >
-            <div className="mx-auto w-12 h-12 rounded-full bg-[#EFF6FF] text-[#3B82F6] flex items-center justify-center border border-[#DBEAFE]">
+            <div className="mx-auto w-12 h-12 rounded-full bg-[#EEF2F8] text-[#124191] flex items-center justify-center border border-[#DBEAFE]">
               <Sparkles className="w-6 h-6" />
             </div>
             <div className="space-y-1">
-              <h3 className="text-sm font-bold text-[#111827]">Welcome to Oasis Command Center</h3>
+              <h3 className="text-sm font-bold text-[#001135]">Welcome to Oasis Command Center</h3>
               <p className="text-xs text-[#6B7280] leading-relaxed">Would you like a quick 2-minute guided tour of the dashboard features and settings?</p>
             </div>
             <div className="flex gap-2">
@@ -8817,7 +8817,7 @@ export default function OasisWorkplace() {
                   localStorage.setItem('oasis_tour_completed', 'true')
                   setTourStep(-1)
                 }}
-                className="flex-1 py-2 bg-[#F3F4F6] hover:bg-slate-200 text-slate-650 font-bold text-xs rounded-xl transition-all cursor-pointer border border-[#E5E7EB]"
+                className="flex-1 py-2 bg-[#F3F4F6] hover:bg-slate-200 text-slate-650 font-bold text-xs rounded-none transition-all cursor-pointer border border-[#CBD5E1]"
               >
                 Skip
               </button>
@@ -8826,7 +8826,7 @@ export default function OasisWorkplace() {
                   setTourStep(0)
                   setActiveMenuTab('dashboard')
                 }}
-                className="flex-1 py-2 bg-[#3B82F6] hover:bg-[#2563EB] text-white font-bold text-xs rounded-xl transition-all cursor-pointer shadow-lg shadow-indigo-150"
+                className="flex-1 py-2 bg-[#124191] hover:bg-[#0c2d6b] text-white font-bold text-xs rounded-none transition-all cursor-pointer shadow-lg shadow-indigo-150"
               >
                 Start Tour
               </button>
@@ -8841,10 +8841,10 @@ export default function OasisWorkplace() {
           <motion.div
             initial={{ y: 50, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            className="bg-white border border-indigo-500 p-5 rounded-[12px] shadow-2xl space-y-4"
+            className="bg-white border border-indigo-500 p-5 rounded-none shadow-2xl space-y-4"
           >
             <div className="flex justify-between items-center">
-              <span className="text-[10px] font-black text-[#3B82F6] uppercase tracking-widest">
+              <span className="text-[10px] font-black text-[#124191] uppercase tracking-widest">
                 Step {tourStep + 1} of {TOUR_STEPS.length}
               </span>
               <button
@@ -8858,7 +8858,7 @@ export default function OasisWorkplace() {
               </button>
             </div>
             <div className="space-y-1">
-              <h4 className="text-xs font-bold text-[#111827]">{TOUR_STEPS[tourStep]?.title}</h4>
+              <h4 className="text-xs font-bold text-[#001135]">{TOUR_STEPS[tourStep]?.title}</h4>
               <p className="text-[11px] text-[#6B7280] leading-relaxed">{TOUR_STEPS[tourStep]?.content}</p>
             </div>
             <div className="flex justify-between items-center pt-2">
@@ -8879,7 +8879,7 @@ export default function OasisWorkplace() {
                       setTourStep(prev)
                       setActiveMenuTab(TOUR_STEPS[prev].tab as any)
                     }}
-                    className="px-2.5 py-1.5 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 text-[10px] font-bold rounded-lg transition-all cursor-pointer border border-[#E5E7EB]"
+                    className="px-2.5 py-1.5 bg-[#F3F4F6] hover:bg-slate-200 text-slate-700 text-[10px] font-bold rounded-lg transition-all cursor-pointer border border-[#CBD5E1]"
                   >
                     Back
                   </button>
@@ -8896,7 +8896,7 @@ export default function OasisWorkplace() {
                       triggerNotification('Tour completed! Welcome to Oasis.', 'success')
                     }
                   }}
-                  className="px-2.5 py-1.5 bg-[#3B82F6] hover:bg-[#2563EB] text-white text-[10px] font-bold rounded-lg transition-all cursor-pointer shadow-md shadow-indigo-150"
+                  className="px-2.5 py-1.5 bg-[#124191] hover:bg-[#0c2d6b] text-white text-[10px] font-bold rounded-lg transition-all cursor-pointer shadow-md shadow-indigo-150"
                 >
                   {tourStep === TOUR_STEPS.length - 1 ? 'Finish' : 'Next'}
                 </button>

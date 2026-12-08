@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
-import Image from "next/image"
 import { usePathname } from "next/navigation"
 import { ArrowRight, Menu, X } from "lucide-react"
 
@@ -37,25 +36,14 @@ export function SiteHeader({ dark = false }: { dark?: boolean }) {
       }`}
     >
       <div className="max-w-[1400px] mx-auto px-6 h-16 flex items-center justify-between gap-6">
-        <Link href="/" className="flex items-center gap-3 shrink-0">
-          <div className="w-8 h-8 bg-white p-1 flex items-center justify-center border border-slate-300">
-            <Image
-              src="https://kimun497636615.wordpress.com/wp-content/uploads/2025/03/kimun_logo_color.png"
-              alt="KIMUN"
-              width={24}
-              height={24}
-              className="object-contain"
-            />
-          </div>
-          <div className="leading-none">
-            <span
-              className={`font-bold tracking-tight text-[15px] block ${
-                isTransparentDark ? "text-white" : "text-[#001135]"
-              }`}
-            >
-              KALINGA INTERNATIONAL MUN
-            </span>
-          </div>
+        <Link href="/" className="flex items-center shrink-0">
+          <span
+            className={`font-bold tracking-tight text-base uppercase ${
+              isTransparentDark ? "text-white" : "text-[#001135]"
+            }`}
+          >
+            KALINGA INTERNATIONAL MUN
+          </span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-7">

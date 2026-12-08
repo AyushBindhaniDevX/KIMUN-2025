@@ -270,34 +270,35 @@ body {
 }
 
 /* ==========================================================================
-   MicroPost x SAP Business System Design Tokens (Scoped to .oasis-shell)
+   Nokia-Inspired Design Tokens (Scoped to .oasis-shell, matching landing page)
    ========================================================================== */
 .oasis-shell {
-  --mp-primary: #3B82F6;
-  --mp-primary-hover: #2563EB;
-  --mp-primary-active: #1D4ED8;
-  --mp-secondary: #6B7280;
-  --mp-tertiary: #F3F4F6;
-  --mp-bg: #F9FAFB;
+  --mp-primary: #124191;
+  --mp-primary-hover: #0c2d6b;
+  --mp-primary-active: #092252;
+  --mp-navy: #001135;
+  --mp-secondary: #475569;
+  --mp-tertiary: #F2F4F7;
+  --mp-bg: #F2F4F7;
   --mp-surface: #FFFFFF;
-  --mp-border: #E5E7EB;
-  --mp-text: #111827;
-  --mp-label: #374151;
-  --mp-placeholder: #9CA3AF;
-  --mp-success: #10B981;
+  --mp-border: #CBD5E1;
+  --mp-text: #001135;
+  --mp-label: #334155;
+  --mp-placeholder: #94A3B8;
+  --mp-success: #059669;
   --mp-success-bg: #ECFDF5;
-  --mp-warning: #F59E0B;
+  --mp-warning: #D97706;
   --mp-warning-bg: #FFFBEB;
-  --mp-error: #EF4444;
-  --mp-error-hover: #DC2626;
-  --mp-error-active: #B91C1C;
+  --mp-error: #DC2626;
+  --mp-error-hover: #B91C1C;
+  --mp-error-active: #991B1B;
   --mp-error-bg: #FEF2F2;
 
-  --mp-shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.04);
-  --mp-shadow-medium: 0 2px 8px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
-  --mp-shadow-large: 0 8px 24px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
-  --mp-shadow-overlay: 0 16px 48px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.06);
-  --mp-focus-ring: 0 0 0 2px #F9FAFB, 0 0 0 4px #3B82F6;
+  --mp-shadow-subtle: none;
+  --mp-shadow-medium: 0 2px 8px rgba(0, 17, 53, 0.06);
+  --mp-shadow-large: 0 8px 24px rgba(0, 17, 53, 0.08);
+  --mp-shadow-overlay: 0 16px 48px rgba(0, 17, 53, 0.12);
+  --mp-focus-ring: 0 0 0 2px #F2F4F7, 0 0 0 4px #124191;
 
   font-family: var(--font-dm-sans), 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--mp-bg);
@@ -360,35 +361,35 @@ body {
 .oasis-shell .mp-card {
   background-color: var(--mp-surface);
   border: 1px solid var(--mp-border);
-  border-radius: 12px;
+  border-radius: 0px;
   box-shadow: var(--mp-shadow-subtle);
-  transition: box-shadow 150ms ease, border-color 150ms ease;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
 }
 
 .oasis-shell .mp-card:hover {
-  box-shadow: var(--mp-shadow-medium);
+  border-color: #94A3B8;
 }
 
 .oasis-shell .mp-card-elevated {
   background-color: var(--mp-surface);
   border: 1px solid var(--mp-border);
-  border-radius: 12px;
+  border-radius: 0px;
   box-shadow: var(--mp-shadow-medium);
 }
 
 .oasis-shell .mp-btn-primary {
   background-color: var(--mp-primary);
   color: #FFFFFF;
-  border-radius: 9999px;
+  border-radius: 0px;
   font-size: 13px;
   font-weight: 600;
-  padding: 6px 16px;
-  min-height: 32px;
+  padding: 6px 18px;
+  min-height: 36px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  transition: background-color 150ms ease, box-shadow 150ms ease;
+  transition: background-color 150ms ease;
 }
 .oasis-shell .mp-btn-primary:hover:not(:disabled) {
   background-color: var(--mp-primary-hover);
@@ -406,24 +407,26 @@ body {
 }
 
 .oasis-shell .mp-btn-secondary {
-  background-color: var(--mp-tertiary);
-  color: var(--mp-text);
-  border-radius: 9999px;
+  background-color: #FFFFFF;
+  color: var(--mp-primary);
+  border: 1px solid var(--mp-primary);
+  border-radius: 0px;
   font-size: 13px;
   font-weight: 600;
-  padding: 6px 16px;
-  min-height: 32px;
+  padding: 6px 18px;
+  min-height: 36px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  transition: background-color 150ms ease, box-shadow 150ms ease;
+  transition: background-color 150ms ease, color 150ms ease;
 }
 .oasis-shell .mp-btn-secondary:hover:not(:disabled) {
-  background-color: #E5E7EB;
+  background-color: var(--mp-primary);
+  color: #FFFFFF;
 }
 .oasis-shell .mp-btn-secondary:active:not(:disabled) {
-  background-color: #D1D5DB;
+  background-color: var(--mp-primary-active);
 }
 .oasis-shell .mp-btn-secondary:focus-visible {
   outline: none;
@@ -433,11 +436,11 @@ body {
 .oasis-shell .mp-btn-ghost {
   background-color: transparent;
   color: var(--mp-secondary);
-  border-radius: 9999px;
+  border-radius: 0px;
   font-size: 13px;
   font-weight: 600;
-  padding: 6px 16px;
-  min-height: 32px;
+  padding: 6px 14px;
+  min-height: 36px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -452,11 +455,11 @@ body {
 .oasis-shell .mp-btn-destructive {
   background-color: var(--mp-error);
   color: #FFFFFF;
-  border-radius: 9999px;
+  border-radius: 0px;
   font-size: 13px;
   font-weight: 600;
-  padding: 6px 16px;
-  min-height: 32px;
+  padding: 6px 18px;
+  min-height: 36px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -473,7 +476,7 @@ body {
 .oasis-shell .mp-input {
   background-color: var(--mp-surface);
   border: 1px solid var(--mp-border);
-  border-radius: 12px;
+  border-radius: 0px;
   color: var(--mp-text);
   font-size: 14px;
   height: 36px;
@@ -490,9 +493,10 @@ body {
 }
 
 .oasis-shell .mp-chip-filter {
-  background-color: var(--mp-tertiary);
+  background-color: #FFFFFF;
   color: var(--mp-secondary);
-  border-radius: 9999px;
+  border: 1px solid var(--mp-border);
+  border-radius: 0px;
   font-size: 12px;
   font-weight: 600;
   padding: 4px 12px;
@@ -503,15 +507,16 @@ body {
   transition: background-color 150ms ease, color 150ms ease;
 }
 .oasis-shell .mp-chip-filter:hover {
-  background-color: #E5E7EB;
+  background-color: #E2E8F0;
 }
 .oasis-shell .mp-chip-filter[data-active="true"] {
   background-color: var(--mp-primary);
+  border-color: var(--mp-primary);
   color: #FFFFFF;
 }
 
 .oasis-shell .mp-chip-status {
-  border-radius: 9999px;
+  border-radius: 0px;
   font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;

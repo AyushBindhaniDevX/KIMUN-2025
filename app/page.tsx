@@ -208,7 +208,7 @@ export default function Home() {
     { label: "Format", value: siteSettings?.eventDuration || "2 Days" },
     { label: "Delegates", value: siteSettings?.attendanceTarget || "300+" },
     { label: "Committees", value: committeeCount },
-    { label: "Venue", value: siteSettings?.eventVenue || "ASBMU, India" },
+    { label: "Venue", value: siteSettings?.eventVenue || "Bhubaneswar, India" },
   ]
 
   return (

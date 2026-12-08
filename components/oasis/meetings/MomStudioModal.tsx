@@ -324,12 +324,12 @@ export function MomStudioModal({
         initial={{ opacity: 0, scale: 0.96, y: 15 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.96, y: 15 }}
-        className="bg-white rounded-[12px] shadow-2xl border border-[#E5E7EB] w-full max-w-4xl max-h-[92vh] flex flex-col overflow-hidden text-[#111827]"
+        className="bg-white rounded-none shadow-2xl border border-[#CBD5E1] w-full max-w-4xl max-h-[92vh] flex flex-col overflow-hidden text-[#001135]"
       >
         {/* Modal Header */}
         <div className="px-6 py-5 bg-gradient-to-r from-emerald-950 via-teal-900 to-slate-900 text-white flex items-center justify-between border-b border-teal-800/40">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-300">
+            <div className="p-2.5 rounded-none bg-emerald-500/20 border border-emerald-400/30 text-emerald-300">
               <FileText className="w-5 h-5" />
             </div>
             <div>
@@ -373,7 +373,7 @@ export function MomStudioModal({
         )}
 
         {/* Tab Navigation */}
-        <div className="px-6 border-b border-[#E5E7EB] bg-[#F9FAFB] flex items-center justify-between gap-4">
+        <div className="px-6 border-b border-[#CBD5E1] bg-[#F2F4F7] flex items-center justify-between gap-4">
           <div className="flex gap-2 pt-2">
             {[
               { id: 'summary', label: 'Summary & Decisions', count: decisions.length },
@@ -386,7 +386,7 @@ export function MomStudioModal({
                 className={`px-4 py-2.5 text-xs font-bold border-b-2 transition flex items-center gap-2 ${
                   activeTab === tab.id
                     ? 'border-emerald-600 text-[#10B981] bg-white rounded-t-lg'
-                    : 'border-transparent text-slate-600 hover:text-[#111827]'
+                    : 'border-transparent text-slate-600 hover:text-[#001135]'
                 }`}
               >
                 <span>{tab.label}</span>
@@ -437,7 +437,7 @@ export function MomStudioModal({
                   value={summary}
                   onChange={e => setSummary(e.target.value)}
                   placeholder="Provide an overview of the key proceedings, updates presented, and strategic directions decided..."
-                  className="w-full p-3 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition leading-relaxed"
+                  className="w-full p-3 border border-slate-300 rounded-none text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition leading-relaxed"
                 />
               </div>
 
@@ -452,13 +452,13 @@ export function MomStudioModal({
                     value={recordedBy}
                     onChange={e => setRecordedBy(e.target.value)}
                     placeholder="e.g. Ayush Bindhani (Secretariat)"
-                    className="w-full px-3.5 py-2 border border-slate-300 rounded-xl text-xs"
+                    className="w-full px-3.5 py-2 border border-slate-300 rounded-none text-xs"
                   />
                 </div>
               </div>
 
               {/* Key Decisions */}
-              <div className="space-y-3 pt-3 border-t border-[#E5E7EB]">
+              <div className="space-y-3 pt-3 border-t border-[#CBD5E1]">
                 <div className="flex items-center justify-between">
                   <label className="text-xs font-bold text-emerald-800 uppercase tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4 text-[#10B981]" /> Key Decisions Approved
@@ -472,7 +472,7 @@ export function MomStudioModal({
                   {decisions.map((dec, idx) => (
                     <div
                       key={idx}
-                      className="flex items-center justify-between p-3 rounded-xl border border-emerald-200 bg-[#ECFDF5]/50 text-xs text-emerald-950 font-medium group"
+                      className="flex items-center justify-between p-3 rounded-none border border-emerald-200 bg-[#ECFDF5]/50 text-xs text-emerald-950 font-medium group"
                     >
                       <div className="flex items-center gap-2.5">
                         <span className="w-5 h-5 rounded-full bg-emerald-200 text-emerald-800 flex items-center justify-center font-bold text-[11px] shrink-0">
@@ -517,7 +517,7 @@ export function MomStudioModal({
               </div>
 
               {/* Discussion Points */}
-              <div className="space-y-3 pt-3 border-t border-[#E5E7EB]">
+              <div className="space-y-3 pt-3 border-t border-[#CBD5E1]">
                 <div className="flex items-center justify-between">
                   <label className="text-xs font-bold text-slate-700 uppercase tracking-wider">
                     Discussion Highlights & Notes
@@ -531,7 +531,7 @@ export function MomStudioModal({
                   {keyDiscussions.map((point, idx) => (
                     <div
                       key={idx}
-                      className="flex items-center justify-between p-2.5 rounded-xl border border-[#E5E7EB] bg-[#F9FAFB] text-xs text-[#111827] group"
+                      className="flex items-center justify-between p-2.5 rounded-none border border-[#CBD5E1] bg-[#F2F4F7] text-xs text-[#001135] group"
                     >
                       <div className="flex items-center gap-2">
                         <span className="text-indigo-500 font-bold">•</span>
@@ -579,12 +579,12 @@ export function MomStudioModal({
           {/* TAB 2: ACTION ITEMS */}
           {activeTab === 'action_items' && (
             <div className="space-y-6">
-              <div className="p-4 bg-[#EFF6FF] border border-[#BFDBFE] rounded-xl flex items-center justify-between">
+              <div className="p-4 bg-[#EEF2F8] border border-[#BFDBFE] rounded-none flex items-center justify-between">
                 <div>
                   <div className="text-xs font-bold text-indigo-950">
                     Action Items & Deliverables Engine
                   </div>
-                  <div className="text-[11px] text-[#2563EB]">
+                  <div className="text-[11px] text-[#0c2d6b]">
                     Assign responsible leads, set strict deadlines, and track follow-ups directly on OASIS.
                   </div>
                 </div>
@@ -598,10 +598,10 @@ export function MomStudioModal({
                 {actionItems.map((item, idx) => (
                   <div
                     key={item.id}
-                    className={`p-3.5 rounded-xl border transition flex items-center justify-between gap-4 ${
+                    className={`p-3.5 rounded-none border transition flex items-center justify-between gap-4 ${
                       item.status === 'completed'
-                        ? 'bg-[#F9FAFB] border-[#E5E7EB] opacity-75'
-                        : 'bg-white border-[#E5E7EB] shadow-sm'
+                        ? 'bg-[#F2F4F7] border-[#CBD5E1] opacity-75'
+                        : 'bg-white border-[#CBD5E1] shadow-sm'
                     }`}
                   >
                     <div className="flex items-start gap-3">
@@ -623,7 +623,7 @@ export function MomStudioModal({
                           className={`text-xs font-bold ${
                             item.status === 'completed'
                               ? 'line-through text-[#6B7280]'
-                              : 'text-[#111827]'
+                              : 'text-[#001135]'
                           }`}
                         >
                           {item.task}
@@ -669,7 +669,7 @@ export function MomStudioModal({
               </div>
 
               {/* Add Action Item Form */}
-              <div className="p-4 bg-[#F9FAFB] border border-dashed border-slate-300 rounded-xl space-y-3">
+              <div className="p-4 bg-[#F2F4F7] border border-dashed border-slate-300 rounded-none space-y-3">
                 <div className="text-xs font-bold text-slate-700">Add New Action Item:</div>
                 <div className="grid grid-cols-1 sm:grid-cols-4 gap-2">
                   <input
@@ -705,8 +705,8 @@ export function MomStudioModal({
                           newPriority === p
                             ? p === 'High'
                               ? 'bg-[#FEF2F2] border-rose-300 text-[#EF4444]'
-                              : 'bg-[#EFF6FF] border-indigo-300 text-[#2563EB]'
-                            : 'bg-white border-[#E5E7EB] text-slate-600'
+                              : 'bg-[#EEF2F8] border-indigo-300 text-[#0c2d6b]'
+                            : 'bg-white border-[#CBD5E1] text-slate-600'
                         }`}
                       >
                         {p}
@@ -718,7 +718,7 @@ export function MomStudioModal({
                     type="button"
                     size="sm"
                     onClick={handleAddActionItem}
-                    className="bg-[#3B82F6] hover:bg-[#2563EB] text-white text-xs"
+                    className="bg-[#124191] hover:bg-[#0c2d6b] text-white text-xs"
                   >
                     <Plus className="w-3.5 h-3.5 mr-1" /> Add Action Item
                   </Button>
@@ -732,20 +732,20 @@ export function MomStudioModal({
             <div className="space-y-4">
               {/* Stats Bar */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                <div className="p-3 bg-[#ECFDF5] border border-emerald-200 rounded-xl">
+                <div className="p-3 bg-[#ECFDF5] border border-emerald-200 rounded-none">
                   <div className="text-[11px] font-bold text-[#10B981] uppercase">Present</div>
                   <div className="text-xl font-extrabold text-emerald-900">{presentCount}</div>
                 </div>
-                <div className="p-3 bg-[#FEF2F2] border border-rose-200 rounded-xl">
+                <div className="p-3 bg-[#FEF2F2] border border-rose-200 rounded-none">
                   <div className="text-[11px] font-bold text-[#EF4444] uppercase">Absent</div>
                   <div className="text-xl font-extrabold text-rose-900">{absentCount}</div>
                 </div>
-                <div className="p-3 bg-[#FFFBEB] border border-amber-200 rounded-xl">
+                <div className="p-3 bg-[#FFFBEB] border border-amber-200 rounded-none">
                   <div className="text-[11px] font-bold text-[#F59E0B] uppercase">Excused</div>
                   <div className="text-xl font-extrabold text-amber-900">{excusedCount}</div>
                 </div>
-                <div className="p-3 bg-[#EFF6FF] border border-[#BFDBFE] rounded-xl">
-                  <div className="text-[11px] font-bold text-[#2563EB] uppercase">Attendance Rate</div>
+                <div className="p-3 bg-[#EEF2F8] border border-[#BFDBFE] rounded-none">
+                  <div className="text-[11px] font-bold text-[#0c2d6b] uppercase">Attendance Rate</div>
                   <div className="text-xl font-extrabold text-indigo-900">{attendanceRate}%</div>
                 </div>
               </div>
@@ -757,7 +757,7 @@ export function MomStudioModal({
                   value={attendanceSearch}
                   onChange={e => setAttendanceSearch(e.target.value)}
                   placeholder="Search member by name or email..."
-                  className="w-full sm:w-72 px-3.5 py-2 border border-slate-300 rounded-xl text-xs"
+                  className="w-full sm:w-72 px-3.5 py-2 border border-slate-300 rounded-none text-xs"
                 />
 
                 <div className="flex items-center gap-2 self-end sm:self-auto">
@@ -779,9 +779,9 @@ export function MomStudioModal({
               </div>
 
               {/* Attendance Table */}
-              <div className="border border-[#E5E7EB] rounded-xl overflow-hidden bg-white">
+              <div className="border border-[#CBD5E1] rounded-none overflow-hidden bg-white">
                 <table className="w-full text-xs">
-                  <thead className="bg-[#F9FAFB] border-b border-[#E5E7EB] text-slate-600 font-bold">
+                  <thead className="bg-[#F2F4F7] border-b border-[#CBD5E1] text-slate-600 font-bold">
                     <tr>
                       <th className="p-3 text-left">Member Name</th>
                       <th className="p-3 text-left hidden sm:table-cell">Email / Department</th>
@@ -792,9 +792,9 @@ export function MomStudioModal({
                     {filteredAttendance.map(att => {
                       const safeKey = emailToKey(att.email);
                       return (
-                        <tr key={safeKey} className="hover:bg-[#F9FAFB] transition">
+                        <tr key={safeKey} className="hover:bg-[#F2F4F7] transition">
                           <td className="p-3">
-                            <div className="font-bold text-[#111827]">{att.name}</div>
+                            <div className="font-bold text-[#001135]">{att.name}</div>
                             <div className="text-[11px] text-[#6B7280] sm:hidden">{att.email}</div>
                           </td>
                           <td className="p-3 hidden sm:table-cell">
@@ -849,7 +849,7 @@ export function MomStudioModal({
         </div>
 
         {/* Modal Footer */}
-        <div className="px-6 py-4 bg-[#F9FAFB] border-t border-[#E5E7EB] flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div className="px-6 py-4 bg-[#F2F4F7] border-t border-[#CBD5E1] flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-2 w-full sm:w-auto">
             <Button
               type="button"

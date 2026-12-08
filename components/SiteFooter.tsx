@@ -1,5 +1,4 @@
 import Link from "next/link"
-import Image from "next/image"
 
 export function SiteFooter() {
   return (
@@ -7,24 +6,13 @@ export function SiteFooter() {
       <div className="max-w-[1400px] mx-auto px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-white/15">
           <div className="md:col-span-5 space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="w-9 h-9 bg-white p-1.5 flex items-center justify-center">
-                <Image
-                  src="https://kimun497636615.wordpress.com/wp-content/uploads/2025/03/kimun_logo_color.png"
-                  alt="Kalinga International MUN"
-                  width={26}
-                  height={26}
-                  className="object-contain"
-                />
-              </div>
-              <div>
-                <h3 className="text-base font-bold tracking-tight text-white">
-                  KALINGA INTERNATIONAL MUN
-                </h3>
-                <p className="text-[11px] uppercase tracking-[0.14em] text-slate-300 font-semibold">
-                  Diplomatic Excellence &amp; Global Leadership
-                </p>
-              </div>
+            <div>
+              <h3 className="text-base font-bold tracking-tight text-white">
+                KALINGA INTERNATIONAL MUN
+              </h3>
+              <p className="text-[11px] uppercase tracking-[0.14em] text-slate-300 font-semibold mt-1">
+                Diplomatic Excellence &amp; Global Leadership
+              </p>
             </div>
             <p className="text-sm text-slate-300 max-w-md leading-relaxed">
               An institutional Model United Nations assembly dedicated to multilateral diplomacy, policy rigor, and next-generation leadership.
@@ -62,7 +50,7 @@ export function SiteFooter() {
             <ul className="space-y-2 text-sm text-slate-300">
               <li>info@kimun.in.net</li>
               <li>+91 82499 79557</li>
-              <li>ASBM University, Bhubaneswar</li>
+              <li>Bhubaneswar, India</li>
             </ul>
             <div className="flex items-center gap-5 pt-2">
               <a href="https://www.instagram.com/kalingainternationalmun" target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-white/80 hover:text-white underline underline-offset-4 transition-colors">
