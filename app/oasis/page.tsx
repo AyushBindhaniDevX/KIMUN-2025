@@ -305,7 +305,7 @@ export default function OasisWorkplace() {
     maintenanceEnabled: false,
     registrationMode: 'Auto',
     marksEntryLocked: false,
-    eventDate: Current Session,
+    eventDate: 'Current Session',
     eventVenue: 'ASBMU, India',
     eventDuration: '2-Day Conference',
     attendanceTarget: '300+ Delegates',
