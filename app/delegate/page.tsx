@@ -1172,7 +1172,7 @@ function DelegateDashboardContent() {
                 {(schedule && schedule.length > 0 ? schedule : [
                   {
                     day: "Day 1",
-                    date: conferenceDetails?.dates?.split(' ')[0] || "July 5, 2026",
+                    date: conferenceDetails?.dates?.split(' ')[0] || "Conference Day 1",
                     events: [
                       { time: "08:00 - 09:00", title: "Registration & Kit Distribution", location: "Main Lobby" },
                       { time: "09:00 - 10:30", title: "Opening Ceremony", location: "Auditorium" },
@@ -1186,7 +1186,7 @@ function DelegateDashboardContent() {
                   },
                   {
                     day: "Day 2",
-                    date: conferenceDetails?.dates?.split(' ')[2] || "July 6, 2026",
+                    date: conferenceDetails?.dates?.split(' ')[2] || "Conference Day 2",
                     events: [
                       { time: "09:00 - 11:00", title: "Committee Session IV", location: "Committee Rooms" },
                       { time: "11:00 - 11:30", title: "Morning Coffee Break", location: "Foyer" },

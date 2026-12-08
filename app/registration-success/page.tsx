@@ -137,7 +137,7 @@ function RegistrationSuccessContent() {
             </div>
             <h1 className="text-3xl font-bold text-slate-900">Registration Complete!</h1>
             <p className="text-slate-500 mt-2">
-              Thank you for registering for KIMUN 2026. Your application has been confirmed.
+              Thank you for registering for KIMUN. Your application has been confirmed.
             </p>
             
             <div className="mt-4 flex items-center gap-2 bg-indigo-50 border border-indigo-100 text-indigo-700 px-4 py-3 rounded-lg text-sm text-left">
@@ -163,7 +163,7 @@ function RegistrationSuccessContent() {
               <div className="relative z-10">
                 <div className="flex justify-between items-start mb-6">
                   <div>
-                    <h2 className="text-2xl font-bold text-white">KIMUN 2026</h2>
+                    <h2 className="text-2xl font-bold text-white">KIMUN</h2>
                     <p className="text-indigo-200 text-sm">Delegate Digital ID</p>
                     {isOnlineCommittee && (
                       <span className="text-[10px] uppercase tracking-wider font-bold bg-white/20 text-white px-2 py-0.5 rounded-full mt-2 inline-block">

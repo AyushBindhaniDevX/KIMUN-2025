@@ -143,7 +143,7 @@ export default function MatrixPage() {
             <ArrowLeft className="h-4 w-4" /> Back to Home
           </Link>
           <div className="text-xs tracking-widest uppercase text-slate-400 font-bold">
-            KIMUN 2026 • Matrix Portal
+            KIMUN • Matrix Portal
           </div>
         </div>
       </header>
@@ -310,7 +310,7 @@ export default function MatrixPage() {
 
       {/* Corporate Light Footer */}
       <footer className="bg-white border-t border-slate-200 mt-20 py-8 text-center text-xs text-slate-400 font-semibold">
-        <p>© 2026 Kalinga International MUN Secretariat. All rights reserved.</p>
+        <p>© Kalinga International MUN Secretariat. All rights reserved.</p>
       </footer>
     </div>
   )

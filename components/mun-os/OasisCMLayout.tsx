@@ -105,7 +105,7 @@ export default function OasisCMLayout({ children, activeModule, setActiveModule,
             </div>
             <div>
               <h1 className="text-base font-black text-slate-900 leading-none">Oasis CM</h1>
-              <p className="text-[10px] text-slate-400 font-medium mt-0.5">KIMUN 2026</p>
+              <p className="text-[10px] text-slate-400 font-medium mt-0.5">KIMUN</p>
             </div>
           </div>
         </div>

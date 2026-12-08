@@ -424,7 +424,7 @@ export default function OasisPlatformPage() {
                         required
                         value={form.org}
                         onChange={e => setForm(f => ({ ...f, org: e.target.value }))}
-                        placeholder="KIMUN 2026"
+                        placeholder="KIMUN"
                         className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-indigo-500 transition-all"
                       />
                     </div>
@@ -495,10 +495,10 @@ export default function OasisPlatformPage() {
             <div>
               <span className="font-black text-white text-xl">Oasis</span>
               <span className="text-white/30 mx-2">·</span>
-              <span className="text-white/40 text-sm font-medium">KIMUN 2026</span>
+              <span className="text-white/40 text-sm font-medium">KIMUN</span>
             </div>
           </div>
-          <p className="text-sm text-white/30 font-medium">© 2026 Oasis. All rights reserved.</p>
+          <p className="text-sm text-white/30 font-medium">© Oasis. All rights reserved.</p>
           <div className="flex gap-6 text-sm text-white/40">
             <a href="/docs" className="hover:text-white transition-colors flex items-center gap-1">Docs <ExternalLink className="w-3 h-3" /></a>
 

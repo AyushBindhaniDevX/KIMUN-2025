@@ -720,7 +720,7 @@ export default function RegistrationPage() {
           </div>
           <h1 className="text-2xl font-bold text-slate-900 mb-2">Already Registered</h1>
           <p className="text-sm text-slate-500 mb-6">
-            You have already registered for KIMUN 2026 using this Google account. 
+            You have already registered for KIMUN using this Google account. 
             Delegates can only register once per account.
           </p>
           <Button onClick={() => window.location.href = '/delegate'} className="w-full bg-indigo-600 hover:bg-indigo-700 text-white">
@@ -754,7 +754,7 @@ export default function RegistrationPage() {
           ))}
         </div>
         <div className="mt-8 text-xs font-semibold text-slate-400 flex items-center gap-1.5">
-          <Clock className="w-4 h-4" /> Confirmed Event Schedule: July 2026
+          <Clock className="w-4 h-4" /> Confirmed Event Schedule: Upcoming Session
         </div>
       </div>
     )

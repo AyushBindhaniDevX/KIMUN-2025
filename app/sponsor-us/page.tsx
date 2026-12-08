@@ -105,7 +105,7 @@ export default function FriendsOfKimunPage() {
                     <MessageCircleHeart className="h-6 w-6 text-pink-400" /> The TL;DR 📌
                   </h3>
                   <p className="text-slate-300 leading-relaxed font-medium text-base relative z-10">
-                    KIMUN 2026 isn't just a conference; it's a massive cultural moment for youth leaders. By teaming up with us, you're not just buying a logo spot—you're tapping into a ridiculously engaged community of 3,000+ students who actually care about what you do.
+                    KIMUN isn't just a conference; it's a massive cultural moment for youth leaders. By teaming up with us, you're not just buying a logo spot—you're tapping into a ridiculously engaged community of 3,000+ students who actually care about what you do.
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4 pt-4 border-t border-white/10 relative z-10">
                     <Button 
@@ -189,7 +189,7 @@ export default function FriendsOfKimunPage() {
                 </p>
               </div>
               <div className="text-right bg-white/5 p-6 rounded-3xl border border-white/10 backdrop-blur-md">
-                <div className="text-sm font-bold tracking-widest uppercase text-pink-400 mb-2">Projected 2026 Reach</div>
+                <div className="text-sm font-bold tracking-widest uppercase text-pink-400 mb-2">Projected Reach</div>
                 <div className="text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-violet-400">2.5M+ <span className="text-2xl text-slate-300">Views</span></div>
               </div>
             </div>
@@ -248,7 +248,7 @@ export default function FriendsOfKimunPage() {
                   <div className="text-pink-400 font-black tracking-widest uppercase text-sm mb-3">Platinum Bestie</div>
                   <div className="text-4xl font-black text-white mb-4 flex items-center gap-2">Custom <Sparkles className="h-6 w-6 text-pink-400"/></div>
                   <p className="text-slate-300 font-medium text-sm leading-relaxed">
-                    Total brand takeover. You basically co-host KIMUN 2026. This is for brands who want to completely own the youth space.
+                    Total brand takeover. You basically co-host KIMUN. This is for brands who want to completely own the youth space.
                   </p>
                 </div>
                 
@@ -482,7 +482,7 @@ export default function FriendsOfKimunPage() {
               </div>
 
               <div className="text-slate-500 font-bold text-sm uppercase tracking-widest">
-                Made with ❤️ by the KIMUN 2026 Secretariat
+                Made with ❤️ by the KIMUN Secretariat
               </div>
             </div>
           </div>

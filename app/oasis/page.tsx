@@ -148,7 +148,7 @@ const playBeep = (type: 'success' | 'error') => {
 }
 
 
-// Indian-context master expense list for KIMUN 2026 in INR (₹)
+// Indian-context master expense list for KIMUN in INR (₹)
 const INITIAL_EXPENSES = [
   { id: 'SEC-01', dept: 'Business Relations & Corporate Strategy', item: 'Accommodation for Chief Guest (5-Star)', qty: 3, unitCost: 12000, actualCost: 36000, status: 'Paid', isPerDelegate: false },
   { id: 'SEC-02', dept: 'Business Relations & Corporate Strategy', item: 'Secretariat Custom Merch (Blazers & Lapel Pins)', qty: 25, unitCost: 3200, actualCost: 80000, status: 'Paid', isPerDelegate: false },
@@ -166,7 +166,7 @@ const INITIAL_EXPENSES = [
   { id: 'LOG-04', dept: 'Logistics', item: 'Catering - Delegate Buffet Lunch (Day 2)', qty: 300, unitCost: 650, actualCost: 195000, status: 'Paid', isPerDelegate: true },
   { id: 'LOG-05', dept: 'Logistics', item: 'Catering - Delegate Buffet Lunch (Day 3)', qty: 300, unitCost: 650, actualCost: 195000, status: 'Paid', isPerDelegate: true },
   { id: 'LOG-06', dept: 'Logistics', item: 'Premium High Tea & Snacks for EB Room', qty: 50, unitCost: 250, actualCost: 12500, status: 'Paid', isPerDelegate: false },
-  { id: 'PRM-01', dept: 'Marketing', item: 'KIMUN 2026 Website Domain & Web Hosting', qty: 1, unitCost: 8500, actualCost: 8500, status: 'Paid', isPerDelegate: false },
+  { id: 'PRM-01', dept: 'Marketing', item: 'KIMUN Website Domain & Web Hosting', qty: 1, unitCost: 8500, actualCost: 8500, status: 'Paid', isPerDelegate: false },
   { id: 'PRM-02', dept: 'Marketing', item: 'Digital Ads & Social Media PR Campaigns', qty: 1, unitCost: 15000, actualCost: 18000, status: 'Paid', isPerDelegate: false },
   { id: 'PRM-03', dept: 'Marketing', item: 'Prestige Flex Backdrops & Banners Printing', qty: 10, unitCost: 3500, actualCost: 35000, status: 'Paid', isPerDelegate: false },
   { id: 'PRM-04', dept: 'Marketing', item: 'Professional Aftermovie & Photography Crew', qty: 1, unitCost: 45000, actualCost: 45000, status: 'Pending', isPerDelegate: false },
@@ -305,7 +305,7 @@ export default function OasisWorkplace() {
     maintenanceEnabled: false,
     registrationMode: 'Auto',
     marksEntryLocked: false,
-    eventDate: '2026',
+    eventDate: Current Session,
     eventVenue: 'ASBMU, India',
     eventDuration: '2-Day Conference',
     attendanceTarget: '300+ Delegates',
@@ -1285,7 +1285,7 @@ export default function OasisWorkplace() {
   }
 
   const handleExportCSV = async () => {
-    let csv = "KIMUN 2026 - MODEL UNITED NATIONS FINANCIAL SYSTEM EXPORT\r\n"
+    let csv = "KIMUN - MODEL UNITED NATIONS FINANCIAL SYSTEM EXPORT\r\n"
     csv += `Compiled Date: ${new Date().toLocaleDateString()} - Multi-Tenant Oasis Workplace\r\n\r\n`
     csv += "--- CONSOLIDATED OVERVIEW METRICS ---\r\n"
     csv += `Seats Target,Turnout Rate (%),Calculated Turnout,Total Target Revenue (INR),Operating Expenditures (INR),Projected Operational Profit (INR)\r\n`
@@ -1333,7 +1333,7 @@ export default function OasisWorkplace() {
     doc.setTextColor(255, 255, 255)
     doc.setFont('Helvetica', 'bold')
     doc.setFontSize(14)
-    doc.text("KIMUN 2026 EXECUTIVE CONTRACT", 105, 20, { align: 'center' })
+    doc.text("KIMUN EXECUTIVE CONTRACT", 105, 20, { align: 'center' })
     doc.setFontSize(8.5)
     doc.text("ORGANIZING COMMITTEE MEMBERSHIP & NON-DISCLOSURE AGREEMENT", 105, 28, { align: 'center' })
 
@@ -1378,10 +1378,10 @@ export default function OasisWorkplace() {
     doc.setFont('Helvetica', 'normal')
     doc.setFontSize(8)
     const terms = [
-      "1. PURPOSE: The Disclosing Party (KIMUN Secretariat) is granting the Candidate access to operational frameworks, registration matrices, financial details, and delegate databases for the execution of KIMUN 2026.",
+      "1. PURPOSE: The Disclosing Party (KIMUN Secretariat) is granting the Candidate access to operational frameworks, registration matrices, financial details, and delegate databases for the execution of KIMUN.",
       "2. CONFIDENTIALITY PROTOCOLS: All materials, email lists, contact parameters, software integrations, and design files remain the exclusive property of KIMUN. The Candidate shall not reproduce, share, or disseminate any proprietary resources to third parties without prior written consent.",
       "3. CODE OF CONDUCT: Candidates must maintain a high standard of professional ethics. You are expected to deliver tasks on time as assigned under your respective department parameters. Misconduct or security leaks will result in termination of this appointment and potential legal enforcement.",
-      "4. TERM: This agreement is active from the date of digital authorization until the completion of KIMUN 2026 post-event administrative clearance."
+      "4. TERM: This agreement is active from the date of digital authorization until the completion of KIMUN post-event administrative clearance."
     ]
 
     terms.forEach(term => {
@@ -1729,7 +1729,7 @@ export default function OasisWorkplace() {
       doc.setTextColor(255, 255, 255)
       doc.setFont('Helvetica', 'bold')
       doc.setFontSize(10)
-      doc.text("KIMUN 2026", 27, 10, { align: 'center' })
+      doc.text("KIMUN", 27, 10, { align: 'center' })
       doc.setFontSize(6)
       doc.text("KALINGA INTERNATIONAL MUN", 27, 15, { align: 'center' })
 
@@ -2805,7 +2805,7 @@ export default function OasisWorkplace() {
           </button>
 
           <footer className="mp-caption text-[#9CA3AF] pt-4 border-t border-[#E5E7EB]">
-            © 2026 Kalinga International MUN Secretariat · Oasis Operations Suite
+            © Kalinga International MUN Secretariat · Oasis Operations Suite
           </footer>
         </motion.div>
       </div>
@@ -3136,7 +3136,7 @@ export default function OasisWorkplace() {
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="mp-chip-status mp-chip-success">
                         <span className="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-pulse" />
-                        Live Session — KIMUN 2026
+                        Live Session — KIMUN
                       </span>
                       {role === 'oc_member' && myApp && (
                         <span className="mp-chip-status mp-chip-warning">
@@ -3201,7 +3201,7 @@ export default function OasisWorkplace() {
                           <span className="mp-chip-status mp-chip-info">OC Member</span>
                           {myApp.pref1 && <span className="mp-chip-status bg-[#F3F4F6] text-[#374151] truncate max-w-[160px]">{myApp.pref1}</span>}
                         </div>
-                        <p className="text-[12px] text-[#6B7280]">{user.email} · {myApp.college || 'KIMUN 2026 OC'}</p>
+                        <p className="text-[12px] text-[#6B7280]">{user.email} · {myApp.college || 'KIMUN OC'}</p>
                       </div>
                       <div className="shrink-0 flex items-center gap-4 bg-[#FFFBEB] border border-[#FDE68A] rounded-[12px] px-4 py-2.5">
                         <div>
@@ -8907,7 +8907,6 @@ export default function OasisWorkplace() {
       )}
 
         </SidebarProvider>
-      </div>
     </div>
   )
 }
