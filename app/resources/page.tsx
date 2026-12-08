@@ -101,7 +101,7 @@ export default function ResourcesPage() {
         <div className="text-center p-8 bg-white rounded-2xl max-w-md border border-slate-200 shadow-sm">
           <h2 className="text-xl font-bold mb-2">Error Loading Materials</h2>
           <p className="text-sm text-slate-500 mb-6">{error}</p>
-          <Button onClick={() => window.location.reload()} className="w-full bg-indigo-600 hover:bg-indigo-700 text-white">
+          <Button onClick={() => window.location.reload()} className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white">
             Try Again
           </Button>
         </div>
@@ -110,7 +110,7 @@ export default function ResourcesPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#001135] antialiased selection:bg-[#005AFF] selection:text-white">
+    <div className="min-h-screen bg-[#F2F4F7] text-[#001135] antialiased selection:bg-[#005AFF] selection:text-white">
       <SiteHeader dark />
 
       {/* Nokia-Style Hero Header */}
@@ -142,7 +142,7 @@ export default function ResourcesPage() {
       {/* Resources Hub */}
       <section ref={ref1} className="py-16 max-w-7xl mx-auto px-6">
         <Tabs defaultValue="guides" className="w-full">
-          <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 mb-10 bg-white border border-slate-200 p-1 rounded-xl shadow-sm h-auto gap-1">
+          <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 mb-10 bg-white border border-slate-200 p-1 rounded-none shadow-sm h-auto gap-1">
             {[
               { value: "guides", label: "Study Guides" },
               { value: "rules", label: "Rules of Procedure" },
@@ -152,7 +152,7 @@ export default function ResourcesPage() {
               <TabsTrigger
                 key={tab.value}
                 value={tab.value}
-                className="text-xs font-semibold py-2.5 rounded-lg text-slate-600 data-[state=active]:bg-indigo-50 data-[state=active]:text-indigo-700 transition-all"
+                className="text-xs font-semibold py-2.5 rounded-none text-slate-600 data-[state=active]:bg-[#124191] data-[state=active]:text-white transition-all"
               >
                 {tab.label}
               </TabsTrigger>
@@ -163,11 +163,11 @@ export default function ResourcesPage() {
           <TabsContent value="guides">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {getResourcesByType('guide').map((resource) => (
-                <Card key={resource.id} className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:border-slate-300 transition-colors">
+                <Card key={resource.id} className="bg-white border border-slate-200 rounded-none overflow-hidden shadow-sm flex flex-col justify-between hover:border-slate-300 transition-colors">
                   <CardHeader className="pb-3">
                     <CardTitle className="text-base font-bold text-slate-900 leading-snug">{resource.title}</CardTitle>
                     {resource.committee && (
-                      <CardDescription className="text-xs text-indigo-600 font-semibold pt-1">
+                      <CardDescription className="text-xs text-[#124191] font-semibold pt-1">
                         {resource.committee}
                       </CardDescription>
                     )}
@@ -180,7 +180,7 @@ export default function ResourcesPage() {
                     <p className="text-xs text-slate-500 leading-relaxed">{resource.description}</p>
                   </CardContent>
                   <CardFooter className="bg-slate-50/50 border-t border-slate-100 pt-4">
-                    <Button asChild size="sm" className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-4">
+                    <Button asChild size="sm" className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white font-medium py-4">
                       <a href={resource.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-1.5">
                         <Download className="h-3.5 w-3.5" /> Download Guide
                       </a>
@@ -195,7 +195,7 @@ export default function ResourcesPage() {
           <TabsContent value="rules">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
               {getResourcesByType('rules').map((resource) => (
-                <Card key={resource.id} className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm p-6 space-y-4 flex flex-col justify-between">
+                <Card key={resource.id} className="bg-white border border-slate-200 rounded-none overflow-hidden shadow-sm p-6 space-y-4 flex flex-col justify-between">
                   <div>
                     <h3 className="text-base font-bold text-slate-900 leading-snug">{resource.title}</h3>
                     <p className="text-xs text-slate-400 mt-1 font-medium">
@@ -205,7 +205,7 @@ export default function ResourcesPage() {
                       <p className="text-xs text-slate-500 leading-relaxed mt-3">{resource.description}</p>
                     )}
                   </div>
-                  <Button asChild size="sm" className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-4 mt-2">
+                  <Button asChild size="sm" className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white font-medium py-4 mt-2">
                     <a href={resource.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-1.5">
                       <Download className="h-3.5 w-3.5" /> Download Guidelines
                     </a>
@@ -219,7 +219,7 @@ export default function ResourcesPage() {
           <TabsContent value="templates">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {getResourcesByType('template').map((resource) => (
-                <Card key={resource.id} className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+                <Card key={resource.id} className="bg-white border border-slate-200 rounded-none overflow-hidden shadow-sm flex flex-col justify-between">
                   <CardHeader className="pb-3">
                     <CardTitle className="text-base font-bold text-slate-900 leading-snug">{resource.title}</CardTitle>
                     <CardDescription className="text-xs text-slate-400">{resource.description}</CardDescription>
@@ -240,7 +240,7 @@ export default function ResourcesPage() {
                     )}
                   </CardContent>
                   <CardFooter className="bg-slate-50/50 border-t border-slate-100 pt-4">
-                    <Button asChild size="sm" className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-4">
+                    <Button asChild size="sm" className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white font-medium py-4">
                       <a href={resource.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-1.5">
                         <Download className="h-3.5 w-3.5" /> Download Template
                       </a>
@@ -255,13 +255,13 @@ export default function ResourcesPage() {
           <TabsContent value="training">
             <div className="grid grid-cols-1 gap-4 max-w-3xl">
               {getResourcesByType('training').map((resource) => (
-                <Card key={resource.id} className="bg-white border border-slate-200 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
+                <Card key={resource.id} className="bg-white border border-slate-200 rounded-none p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
                   <div className="flex items-start gap-4">
-                    <div className="bg-indigo-50 border border-indigo-100 rounded-lg p-2.5 shrink-0 mt-0.5">
+                    <div className="bg-indigo-50 border border-indigo-100 rounded-none p-2.5 shrink-0 mt-0.5">
                       {resource.format?.includes('video') ? (
-                        <Video className="text-indigo-600 h-5 w-5" />
+                        <Video className="text-[#124191] h-5 w-5" />
                       ) : (
-                        <FileText className="text-indigo-600 h-5 w-5" />
+                        <FileText className="text-[#124191] h-5 w-5" />
                       )}
                     </div>
                     <div>
@@ -286,7 +286,7 @@ export default function ResourcesPage() {
       <section ref={ref2} className="py-20 bg-white border-y border-slate-200">
         <div className="container mx-auto px-6 max-w-4xl">
           <div className="text-center space-y-2 mb-12">
-            <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest">Help Center</span>
+            <span className="text-xs font-bold text-[#124191] uppercase tracking-widest">Help Center</span>
             <h2 className="text-3xl font-bold text-slate-900 tracking-tight">Frequently Asked Questions</h2>
           </div>
 
@@ -313,8 +313,8 @@ export default function ResourcesPage() {
                 answer: "Yes, you can register committee parameters during initial onboarding. Allocations operate on a strict first-come, first-served sequence based on remaining live ledger matrix vacancies."
               }
             ].map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`} className="border border-slate-200 bg-slate-50/40 rounded-xl px-5 py-1">
-                <AccordionTrigger className="text-sm font-bold text-slate-800 hover:text-indigo-600 hover:no-underline transition-colors py-4">
+              <AccordionItem key={index} value={`item-${index}`} className="border border-slate-200 bg-slate-50/40 rounded-none px-5 py-1">
+                <AccordionTrigger className="text-sm font-bold text-slate-800 hover:text-[#124191] hover:no-underline transition-colors py-4">
                   {faq.question}
                 </AccordionTrigger>
                 <AccordionContent className="text-xs text-slate-500 leading-relaxed pb-4 border-t border-slate-200/40 pt-3">
@@ -333,7 +333,7 @@ export default function ResourcesPage() {
           <p className="text-slate-500 text-sm max-w-xl mx-auto leading-relaxed">
             If your assigned committee requires specialized documentation or you require additional clarification regarding reporting rules, please contact our support team.
           </p>
-          <Button className="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-5 rounded-lg text-xs inline-flex items-center gap-1.5 shadow-md">
+          <Button className="bg-[#124191] hover:bg-[#0c2d6b] text-white font-semibold px-6 py-5 rounded-none text-xs inline-flex items-center gap-1.5 shadow-md">
             Contact Academic Team <ChevronRight className="h-3.5 w-3.5" />
           </Button>
         </div>

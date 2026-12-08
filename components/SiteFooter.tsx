@@ -3,12 +3,12 @@ import Image from "next/image"
 
 export function SiteFooter() {
   return (
-    <footer className="bg-[#001135] text-white border-t border-white/10">
+    <footer className="bg-[#001135] text-white border-t border-white/15">
       <div className="max-w-[1400px] mx-auto px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-white/15">
           <div className="md:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-lg bg-white p-1.5 flex items-center justify-center">
+              <div className="w-9 h-9 bg-white p-1.5 flex items-center justify-center">
                 <Image
                   src="https://kimun497636615.wordpress.com/wp-content/uploads/2025/03/kimun_logo_color.png"
                   alt="Kalinga International MUN"
@@ -18,14 +18,11 @@ export function SiteFooter() {
                 />
               </div>
               <div>
-                <h3
-                  className="text-base font-bold tracking-tight text-white"
-                  style={{ fontFamily: "var(--font-space-grotesk), sans-serif" }}
-                >
+                <h3 className="text-base font-bold tracking-tight text-white">
                   KALINGA INTERNATIONAL MUN
                 </h3>
-                <p className="text-[11px] uppercase tracking-[0.16em] text-blue-400 font-semibold">
-                  Diplomatic Excellence & Global Leadership
+                <p className="text-[11px] uppercase tracking-[0.14em] text-slate-300 font-semibold">
+                  Diplomatic Excellence &amp; Global Leadership
                 </p>
               </div>
             </div>
@@ -35,7 +32,7 @@ export function SiteFooter() {
           </div>
 
           <div className="md:col-span-2 space-y-3">
-            <h4 className="text-[11px] font-bold uppercase tracking-[0.16em] text-blue-400">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">
               Conference
             </h4>
             <ul className="space-y-2.5 text-sm text-slate-300">
@@ -47,7 +44,7 @@ export function SiteFooter() {
           </div>
 
           <div className="md:col-span-2 space-y-3">
-            <h4 className="text-[11px] font-bold uppercase tracking-[0.16em] text-blue-400">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">
               Ecosystem
             </h4>
             <ul className="space-y-2.5 text-sm text-slate-300">
@@ -59,7 +56,7 @@ export function SiteFooter() {
           </div>
 
           <div className="md:col-span-3 space-y-3">
-            <h4 className="text-[11px] font-bold uppercase tracking-[0.16em] text-blue-400">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">
               Secretariat Desk
             </h4>
             <ul className="space-y-2 text-sm text-slate-300">
@@ -67,11 +64,11 @@ export function SiteFooter() {
               <li>+91 82499 79557</li>
               <li>ASBM University, Bhubaneswar</li>
             </ul>
-            <div className="flex items-center gap-4 pt-2">
-              <a href="https://www.instagram.com/kalingainternationalmun" target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-blue-300 hover:text-white transition-colors">
+            <div className="flex items-center gap-5 pt-2">
+              <a href="https://www.instagram.com/kalingainternationalmun" target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-white/80 hover:text-white underline underline-offset-4 transition-colors">
                 Instagram
               </a>
-              <a href="https://www.facebook.com/kimun24" target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-blue-300 hover:text-white transition-colors">
+              <a href="https://www.facebook.com/kimun24" target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-white/80 hover:text-white underline underline-offset-4 transition-colors">
                 Facebook
               </a>
             </div>

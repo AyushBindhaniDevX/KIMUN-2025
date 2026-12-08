@@ -130,7 +130,7 @@ export default function CommitteesPage() {
       <div className="min-h-screen bg-slate-50 flex items-center justify-center text-slate-900">
         <div className="text-center p-8">
           <div className="animate-spin flex justify-center mb-4">
-            <Loader2 className="h-8 w-8 text-indigo-600" />
+            <Loader2 className="h-8 w-8 text-[#124191]" />
           </div>
           <p className="text-xs font-bold uppercase tracking-wider text-slate-400">Loading committees system...</p>
         </div>
@@ -144,7 +144,7 @@ export default function CommitteesPage() {
         <div className="bg-white p-8 rounded-2xl max-w-md border border-slate-200 shadow-sm">
           <h2 className="text-xl font-bold mb-2">Error Loading Councils</h2>
           <p className="text-sm text-slate-500 mb-6">{error}</p>
-          <Button onClick={() => window.location.reload()} className="w-full bg-indigo-600 hover:bg-indigo-700 text-white">
+          <Button onClick={() => window.location.reload()} className="w-full bg-[#124191] hover:bg-[#0c2d6b] text-white">
             Try Again
           </Button>
         </div>
@@ -153,7 +153,7 @@ export default function CommitteesPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#001135] antialiased selection:bg-[#005AFF] selection:text-white">
+    <div className="min-h-screen bg-[#F2F4F7] text-[#001135] antialiased selection:bg-[#005AFF] selection:text-white">
       <SiteHeader dark />
 
       {/* Nokia-Style Hero Header */}
@@ -193,7 +193,7 @@ export default function CommitteesPage() {
 
               return (
                 <motion.div key={committee.id} whileHover={{ y: -4 }} transition={{ duration: 0.2 }} className="relative flex">
-                  <Card className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between w-full hover:border-slate-300 transition-colors">
+                  <Card className="bg-white border border-slate-200 rounded-none overflow-hidden shadow-sm flex flex-col justify-between w-full hover:border-slate-300 transition-colors">
                     <div>
                       <div className="relative h-40 bg-slate-100 border-b border-slate-100">
                         <Image
@@ -204,10 +204,10 @@ export default function CommitteesPage() {
                         />
                         <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-white to-transparent p-4">
                           <div className="flex justify-between items-center">
-                            <span className="text-xs font-semibold text-indigo-600 bg-white border border-slate-100 px-2 py-0.5 rounded-md shadow-sm">
+                            <span className="text-xs font-semibold text-[#124191] bg-white border border-slate-100 px-2 py-0.5 rounded-none shadow-sm">
                               {portfolios.filter(p => p.isVacant).length} of {portfolios.length} positions open
                             </span>
-                            <span className="px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase rounded-md bg-slate-100 border border-slate-200 text-slate-600">
+                            <span className="px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase rounded-none bg-slate-100 border border-slate-200 text-slate-600">
                               {committee.type}
                             </span>
                           </div>
@@ -233,7 +233,7 @@ export default function CommitteesPage() {
                           <h4 className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Executive Board</h4>
                           <div className="space-y-2">
                             {ebMembers.map((member, index) => (
-                              <div key={member.id || `${member.name}-${index}`} className="flex items-center justify-between p-2.5 bg-slate-50/70 border border-slate-200/60 rounded-lg text-xs">
+                              <div key={member.id || `${member.name}-${index}`} className="flex items-center justify-between p-2.5 bg-slate-50/70 border border-slate-200/60 rounded-none text-xs">
                                 <div className="flex items-center gap-2.5 min-w-0">
                                   <div className="relative w-7 h-7 rounded-full overflow-hidden border border-slate-200 bg-white shrink-0">
                                     {member.photourl ? (
@@ -247,13 +247,13 @@ export default function CommitteesPage() {
                                   <div className="min-w-0">
                                     <h5 className="font-bold text-slate-800 truncate">{member.name}</h5>
                                     {member.instagram && (
-                                      <a href={`https://instagram.com/${member.instagram}`} target="_blank" rel="noopener noreferrer" className="text-[10px] text-slate-400 hover:text-indigo-600 transition-colors block truncate">
+                                      <a href={`https://instagram.com/${member.instagram}`} target="_blank" rel="noopener noreferrer" className="text-[10px] text-slate-400 hover:text-[#124191] transition-colors block truncate">
                                         @{member.instagram}
                                       </a>
                                     )}
                                   </div>
                                 </div>
-                                <span className="text-[10px] font-bold text-indigo-600 bg-indigo-50/50 border border-indigo-100/50 px-2 py-0.5 rounded-md shrink-0">
+                                <span className="text-[10px] font-bold text-[#124191] bg-indigo-50/50 border border-indigo-100/50 px-2 py-0.5 rounded-none shrink-0">
                                   {member.role}
                                 </span>
                               </div>
@@ -266,12 +266,12 @@ export default function CommitteesPage() {
                     {(committee.backgroundGuide || committee.rules) && (
                       <CardFooter className="bg-slate-50/50 border-t border-slate-100 p-4 gap-2 flex-wrap">
                         {committee.backgroundGuide && (
-                          <a href={committee.backgroundGuide} target="_blank" rel="noopener noreferrer" className="flex-1 text-center text-xs font-semibold bg-white border border-slate-200 hover:border-slate-300 text-slate-700 py-2 rounded-lg shadow-sm transition-colors">
+                          <a href={committee.backgroundGuide} target="_blank" rel="noopener noreferrer" className="flex-1 text-center text-xs font-semibold bg-white border border-slate-200 hover:border-slate-300 text-slate-700 py-2 rounded-none shadow-sm transition-colors">
                             Background Guide
                           </a>
                         )}
                         {committee.rules && (
-                          <a href={committee.rules} target="_blank" rel="noopener noreferrer" className="flex-1 text-center text-xs font-semibold bg-white border border-slate-200 hover:border-slate-300 text-slate-700 py-2 rounded-lg shadow-sm transition-colors">
+                          <a href={committee.rules} target="_blank" rel="noopener noreferrer" className="flex-1 text-center text-xs font-semibold bg-white border border-slate-200 hover:border-slate-300 text-slate-700 py-2 rounded-none shadow-sm transition-colors">
                             Rules of Procedure
                           </a>
                         )}
@@ -295,12 +295,12 @@ export default function CommitteesPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center pt-4">
               <Link href="/registration">
-                <Button className="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-5 text-xs rounded-lg inline-flex items-center gap-1 shadow-sm">
+                <Button className="w-full sm:w-auto bg-[#124191] hover:bg-[#0c2d6b] text-white font-semibold px-6 py-5 text-xs rounded-none inline-flex items-center gap-1 shadow-sm">
                   Register For Council <ChevronRight className="h-4 w-4" />
                 </Button>
               </Link>
               <Link href="/resources">
-                <Button variant="outline" className="w-full sm:w-auto border-slate-200 text-slate-700 bg-white hover:bg-slate-50 font-semibold px-6 py-5 text-xs rounded-lg shadow-sm">
+                <Button variant="outline" className="w-full sm:w-auto border-slate-200 text-slate-700 bg-white hover:bg-slate-50 font-semibold px-6 py-5 text-xs rounded-none shadow-sm">
                   Access Study Materials
                 </Button>
               </Link>
